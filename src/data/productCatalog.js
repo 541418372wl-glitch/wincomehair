@@ -38,9 +38,7 @@ export const productCategories = [
   {
     slug: 'hair-claw-clips',
     shortName: 'Hair Claw Clips',
-    title: 'Custom Hair Claw Clips Manufacturer',
-    seoTitle: 'Custom Hair Claw Clips Manufacturer | WINCOME',
-    description: 'Custom hair claw clips in acetate, metal and plastic. Production MOQ: 1,000 pieces per design per color; samples and stock may be available below MOQ.',
+    title: 'Bulk Claw Clips & Custom Logo Options',
     intro: 'WINCOME manufactures custom hair claw clips for fashion, beauty and private-label brands. Choose cellulose acetate, zinc alloy, ABS or resin constructions; refine size, tooth geometry and spring performance; then add custom colors, logos and retail-ready packaging.',
     buyerNotes: [
       'Record the intended hairstyle and hair profile, then request dimensions in millimeters rather than relying on small, medium or large labels.',
@@ -56,9 +54,7 @@ export const productCategories = [
   {
     slug: 'headbands',
     shortName: 'Headbands',
-    title: 'Custom Headbands Manufacturer',
-    seoTitle: 'Custom Headbands Manufacturer & Supplier | WINCOME',
-    description: 'Custom padded, satin, velvet, knotted and pearl headbands for private-label brands. Choose cores, fabrics, logos and packaging. MOQ from 1,000 pieces.',
+    title: 'Custom Headbands for Bulk Orders',
     intro: 'WINCOME produces custom headbands across padded, knotted, braided, satin and embellished constructions. Each program can specify the core curve, width, padding, fabric, underside grip, decoration and packaging so the finished range matches its intended fit and price point.',
     buyerNotes: [
       'Padded and knotted silhouettes for fashion-led seasonal collections.',
@@ -66,17 +62,16 @@ export const productCategories = [
       'Pearl, braid and decorative applications assembled for event or gift ranges.',
     ],
     faq: [
-      { q: 'What headband styles can be private labeled?', a: 'Padded, knotted, braided, satin, velvet and pearl-embellished headbands can be customized with fabrics, colors, trims, labels and packaging.' },
-      { q: 'Can headband fit and pressure be adjusted?', a: 'Core width, curvature, end treatment, padding and underside grip can be refined during sampling. Fit should be approved across several target users.' },
-      { q: 'What is the MOQ for custom headbands?', a: 'Production MOQ is 1,000 pieces for all listed headbands, including selected styles. Samples and in-stock items may be available below the production MOQ; please inquire separately.' },
+      { q: 'Which custom headbands suit a private-label collection?', a: 'Compare padded and knotted bands for a more pronounced profile, satin or velvet finishes for different seasonal ranges, and soft stretch bands for everyday assortments. Choose the construction before confirming the cover fabric, width and decoration.' },
+      { q: 'What is the MOQ for bulk custom headbands?', a: 'Production MOQ is 1,000 pieces for all listed headbands, including selected styles. Share the quantity by design and color so the quotation can confirm the split. Ask separately about samples or available stock below the production MOQ.' },
+      { q: 'How do buyers check fit on a headband sample?', a: 'Physical sampling takes about 15 days. Check rigid bands for pressure at the tips, core curve and underside grip. Check soft fabric bands for stretch and recovery. Approve fit across the intended wearer range and confirm bulk timing separately.' },
+      { q: 'Can custom headbands carry a logo or retail packaging?', a: 'Provide the artwork and mark where a woven label, embroidery, logo plate or printed card should sit. Choose a hang card, protective sleeve or gift box, then confirm compatibility and packaging artwork on the sample.' },
     ],
   },
   {
     slug: 'scrunchies',
     shortName: 'Scrunchies',
-    title: 'Wholesale Scrunchies for Retailers and Brands',
-    seoTitle: 'Wholesale Scrunchies: Silk, Satin & Fabric | WINCOME',
-    description: 'Compare silk, polyester satin and fabric scrunchies for wholesale sourcing. Review sizes and materials, then request availability and a quote.',
+    title: 'Custom Scrunchies for Wholesale Buyers',
     intro: 'Compare scrunchie styles by fabric, finished size and decorative detail. Start with the selected styles below, then send your preferred colors, quantities and destination for an availability check and quote.',
     buyerNotes: [
       'Mulberry silk and satin for smooth premium or sleep-focused positioning.',
@@ -84,17 +79,16 @@ export const productCategories = [
       'Cotton options for everyday, kids and natural-material assortments.',
     ],
     faq: [
-      { q: 'Can scrunchie size and fullness be customized?', a: 'Yes. Fabric strip dimensions, finished diameter, elastic length, ruffle ratio and bow details are adjustable during sampling.' },
-      { q: 'What is the MOQ for custom scrunchies?', a: 'Production MOQ is 1,500 pieces for all listed scrunchies, including selected styles. Samples and in-stock items may be available below the production MOQ; please inquire separately.' },
-      { q: 'Can logos and gift packaging be added?', a: 'Brands can add woven labels, printed tags, logo cards, pouches, boxes and multi-piece gift set packaging.' },
+      { q: 'How do I specify silk or satin for wholesale scrunchies?', a: 'Silk is a fiber and satin is a weave. The selected silk style uses 100% mulberry silk, and the selected rhinestone satin style uses polyester satin. Include the fiber composition and desired finish as separate details in a purchasing brief.' },
+      { q: 'Which dimensions should I confirm on a scrunchie sample?', a: 'Record fabric width and relaxed outer diameter separately. The four listed widths of the selected mulberry silk style are 2, 4, 6 and 8 cm, with approximate outer diameters of 6, 8, 12 and 16 cm. Check the finished fullness, elastic tension and recovery on the physical sample.' },
+      { q: 'What is the MOQ for custom scrunchies?', a: 'Production MOQ is 1,500 pieces for all listed scrunchies, including selected styles. Include the proposed quantities by size and color for quotation. Ask separately about samples or available stock below the production MOQ.' },
+      { q: 'How do I sample private-label scrunchies with woven labels or hang tags?', a: 'Share the style, fabric, dimensions and color, then provide artwork and the requested label placement or card size. Allow about 15 days for physical sampling to review the label, packaging and product together. Confirm bulk timing separately.' },
     ],
   },
   {
     slug: 'hair-bows',
     shortName: 'Hair Bows',
-    title: 'Custom Hair Bows Manufacturer',
-    seoTitle: 'Custom Hair Bows Manufacturer & Supplier | WINCOME',
-    description: 'Custom satin, grosgrain, oversized and multi-layer hair bows for brands. Private-label colors, clips, logos and packaging. MOQ from 1,500 pieces.',
+    title: 'Custom Hair Bows & Wholesale Bow Clips',
     intro: 'Compare satin hair bows, grosgrain ribbon bows and clip-mounted bow directions for your retail range. Define the ribbon, finished bow dimensions and working clip or barrette separately, then prepare a brief for the design you want to source.',
     buyerNotes: [
       'Satin bows for soft shine, events and premium gifting.',
@@ -102,17 +96,16 @@ export const productCategories = [
       'Oversized and multi-layer formats for statement and social-first collections.',
     ],
     faq: [
-      { q: 'How should I compare samples of ribbon bow clips?', a: 'Use the same brief for each sample. Compare the front and back views, finished bow and clip-base dimensions, closure, ribbon attachment and edge finish. Assess the sample with the intended hairstyle rather than judging the bow from its front view alone.' },
-      { q: 'Can I send a reference for an existing style or a new design?', a: 'Identify the listed product direction you are considering, or include a reference or sketch and describe the changes you need. Ask which details can be retained and which need development. Materials, construction, sample steps and any development charges need confirmation for that specific request.' },
-      { q: 'How do I confirm order quantities and delivery timing?', a: 'Production MOQ is 1,500 pieces for all listed hair bows, including selected styles. Samples and in-stock items may be available below the production MOQ; please inquire separately. State the quantity for each design and color, destination and required delivery date so availability, production timing and shipping can be confirmed.' },
+      { q: 'Which materials and dimensions belong in a wholesale hair bow brief?', a: 'Specify the fabric and finish, such as smooth satin, ribbed grosgrain or polyester velvet. Record bow width and height, ribbon width, tail length and clip-base length separately. The selected textured bow is about 15 cm wide and 25 cm long including tails.' },
+      { q: 'What is the MOQ for custom hair bows?', a: 'Production MOQ is 1,500 pieces for all listed hair bows, including selected styles. Include each design, its color quantities, the destination and the required delivery date. Ask separately about samples or available stock below the production MOQ.' },
+      { q: 'Can wholesale hair bows have woven labels or branded display cards?', a: 'Woven labels, printed ribbon, branded cards and packaging inserts are options to discuss. Provide artwork, mark the label or print placement and specify the card dimensions and how the bow should attach for display.' },
+      { q: 'How should I sample custom ribbon bow clips?', a: 'Send a listed style or a reference sketch with requested changes. Physical sampling takes about 15 days. Compare front and back views, loop symmetry, tail and edge finish, ribbon attachment and closure on the intended hairstyle. Confirm bulk timing separately.' },
     ],
   },
   {
     slug: 'hair-clips-barrettes',
     shortName: 'Hair Clips & Barrettes',
     title: hairClipLanding.heading,
-    seoTitle: hairClipLanding.seoTitle,
-    description: hairClipLanding.metaDescription,
     intro: hairClipLanding.intro,
     quoteLabel: hairClipLanding.quoteLabel,
     buyerNotes: [

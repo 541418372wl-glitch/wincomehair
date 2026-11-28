@@ -5,6 +5,7 @@ import { scrunchieFitArticle } from './scrunchieFitArticle.js';
 // WINCOME Hair Accessories — Blog articles (structured content for /blog pages)
 import { redditArticles } from './redditArticles.js';
 import { redditTrendArticles } from './redditTrendArticles.js';
+import { wholesaleSourcingArticles } from './wholesaleSourcingArticles.js';
 
 const SOURCE_SETS = {
   sourcing: [
@@ -58,6 +59,7 @@ const SOURCE_SETS = {
 // structured tables/steps, FAQ block, internal links, and a CTA to inquiry.
 
 export const articles = [
+  ...wholesaleSourcingArticles,
   scrunchieCareArticle,
   scrunchieFitArticle,
   ...redditTrendArticles,
@@ -169,7 +171,7 @@ export const articles = [
     slug: 'claw-clip-size-guide',
     title: 'Claw Clip Size Guide: How to Choose the Right Size for Fine, Thick & Long Hair',
     date: '2026-08-04',
-    updatedDate: '2026-08-22',
+    updatedDate: '2026-11-28',
     category: 'Buying Guide',
     readTime: '7 min read',
     image: '/assets/images/blog-claw-clip-size.webp',
@@ -207,7 +209,7 @@ export const articles = [
         { q: 'How are claw clip sizes measured?', a: 'Claw clip length is measured tip-to-tip across the top of the clip. Key dimensions are clip length in mm, jaw opening width, tooth count, and spring tension. Always order by millimeters, not "small/medium/large" labels, which vary between brands.' },
         { q: 'Do claw clips come in different sizes for wholesale?', a: 'Yes. The three featured claw clips measure 9.5, 11 and 13 cm in length. Their stock MOQ is 500 pieces per style per color. Logo and packaging customization are quoted separately; new tooling requires a higher minimum to be agreed. Specify the style and quantity per color for a quote.' },
       ]},
-      { t: 'p', x: 'Not sure which size mix fits your customer base? Share your target market (e.g. "fine-hair DTC brand, mostly 25–40 women") and we will recommend a size breakdown based on what our 500+ client brands order. [Talk to us](/contact).' },
+      { t: 'p', x: 'Use the [hair accessories MOQ guide](/blog/hair-accessories-moq-guide) to plan separate quantities by style and color. When you [request a quote](/contact), share the target hairstyle and intended hair volume so the team can help scope a sample size mix.' },
     ],
   },
   {
@@ -215,7 +217,7 @@ export const articles = [
     title: 'Do Claw Clips Damage Hair? Dents, Breakage & How to Wear Them Safely',
     seoTitle: 'Do Claw Clips Damage Hair? Causes, Breakage Prevention & Safer Use | Wincome',
     date: '2026-08-04',
-    updatedDate: '2026-11-08',
+    updatedDate: '2026-11-28',
     category: 'Hair Care',
     readTime: '8 min read',
     image: '/assets/images/blog-do-claw-clips-damage.webp',
@@ -258,6 +260,7 @@ export const articles = [
       { t: 'p', x: 'Take the clip out if you feel pain, persistent scalp tenderness, burning, stinging or a headache linked to the style. Broken hairs concentrated around one placement, bumps, crusting or visible thinning also deserve attention. If symptoms persist or hair loss is developing, seek advice from a qualified dermatologist rather than relying on accessory changes alone.' },
       { t: 'h2', x: 'What This Means for Brands' },
       { t: 'p', x: 'For brands, “will this damage my hair?” is a purchase-decision question. Use evidence-based, testable language: describe polished edges, weight, usable capacity and fit testing instead of promising “zero damage.” Honest sizing and wear guidance can reduce misuse and returns. WINCOME can document these design choices for [custom claw clips](/products/category/hair-claw-clips).' },
+      { t: 'p', x: 'If you are preparing a stock assortment, compare the listed dimensions and weights of the [crossed acrylic clip](/products/long-crossed-acrylic-claw-clip), [rounded PC clip](/products/medium-rounded-pc-claw-clip) and [openwork ABS clip](/products/openwork-abs-claw-clip). Check the tooth edges and usable jaw opening on physical samples. The [MOQ and sample guide](/blog/hair-accessories-moq-guide) explains how to put quantities and inspection terms into a quote.' },
       { t: 'faq', items: [
         { q: 'Can claw clips cause hair loss?', a: 'Any style or accessory that creates prolonged, repetitive tension may contribute to traction-related hair loss. A clip is not automatically harmful, but pain, tenderness, breakage or thinning are warning signs to stop the style and seek professional advice if they continue.' },
         { q: 'Why does my hair have a dent after wearing a claw clip?', a: 'A simple crease reflects hair being held in one position and is not the same as broken strands. Reduce pressure, vary placement and avoid forcing a small clip over too much hair.' },
@@ -271,14 +274,14 @@ export const articles = [
   {
     slug: 'silk-vs-satin-scrunchies',
     title: 'Silk vs Satin Scrunchies: Which Fabric Is Better for Hair — and for Your Business?',
-    seoTitle: 'Silk vs. Satin Scrunchies: Material Difference, Benefits & Sourcing Guide | Wincome',
+    seoTitle: 'Silk vs. Satin Scrunchies (2026): Material Comparison, Care & Wholesale Guide | WINCOME',
     date: '2026-08-04',
-    updatedDate: '2026-11-08',
+    updatedDate: '2026-11-28',
     category: 'Material Guide',
     readTime: '7 min read',
     image: '/assets/images/blog-silk-vs-satin.webp',
     excerpt: 'Silk and satin both reduce friction, but they differ sharply in cost, durability, and positioning. What brands should stock — and what to specify when ordering.',
-    metaDescription: 'Compare 100% mulberry silk and polyester satin scrunchies: fiber vs weave, care, fit and sample checks. Plan specifications and request a quote.',
+    metaDescription: 'Mulberry silk vs. polyester satin scrunchies: compare fiber and weave, shine, friction and sample wash checks. Review sizing and B2B sourcing MOQs.',
     keywords: ['silk vs satin scrunchies', 'mulberry silk scrunchies', 'best scrunchies for hair', 'satin scrunchie'],
     reviewedBy: 'WINCOME product development and sourcing team',
     evidenceNote: 'Silk identifies a fiber; satin identifies a weave. Hair-friction performance depends on fiber, weave, surface finish, seams, elastic tension and use, so the article avoids claiming that every silk or satin product produces the same result.',
@@ -316,6 +319,7 @@ export const articles = [
       { t: 'ul', items: ['Fiber and fabric: identify the selected style and its declared fiber content. Record fabric weight where it is specified; do not infer a grade from the words "mulberry silk."', 'Finished dimensions: record the listed width and outer diameter for the exact option. Sizes vary by style; do not use one diameter for every scrunchie.', 'Elastic and fit: record the intended hairstyle and hair volume, then compare hold and comfort on representative samples.', 'Construction and care: inspect the casing, seams and decoration, and use the finished accessory\'s stated care instructions when planning sample checks.', 'Labeling and packaging: describe any requirements in the brief and ask which options and terms are available for the selected style.', 'Supporting evidence: identify the exact product or material covered by any proposed certification or test claim and request the relevant current documentation.'] },
       { t: 'p', x: 'Sizes belong to the individual style. The listed [Mulberry Silk Scrunchie](/products/mulberry-silk-scrunchie) pairs widths of 2, 4, 6 and 8 cm with approximate outer diameters of 6, 8, 12 and 16 cm respectively. The [Rhinestone Satin Scrunchie](/products/rhinestone-satin-scrunchie) is 100% polyester satin, with an approximate outer diameter of 12–14 cm and hot-fix rhinestone decoration. Follow its gentle cold hand-wash instructions and avoid machine washing or tumble drying.' },
       { t: 'p', x: 'Compare the selected silk, polyester satin and fabric options in our [scrunchie collection](/products/category/scrunchies). Production MOQ is 1,500 pieces for all listed scrunchies, including selected styles. Samples and in-stock items can be discussed separately. Share the selected style, size, preferred colors, quantity and destination so availability and delivery timing can be confirmed.' },
+      { t: 'p', x: 'For a private-label program, use the [wholesale scrunchie buyer guide](/blog/wholesale-scrunchies-private-label-guide) to turn your material comparison into a brief covering elastic recovery, label placement and pack format.' },
       { t: 'faq', items: [
         { q: 'Are satin scrunchies as good as silk for hair?', a: 'The label alone cannot answer that. Compare fiber content, weave, finish, seams and elastic tension. A smooth, well-finished polyester satin product may outperform a rough or poorly sewn silk product in a specific use.' },
         { q: 'Is silk or satin better for sleeping?', a: 'Satin is a weave, so first identify the fiber. Heat, moisture and friction depend on fabric weight, construction and finish; avoid claiming that all silk sleeps cooler or that both materials prevent breakage equally without product-specific testing.' },

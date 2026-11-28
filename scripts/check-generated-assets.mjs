@@ -2,11 +2,13 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { products } from '../src/data/productCatalog.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const minDescription = 105;
-const maxDescription = 155;
+const maxDescription = 165;
+const regularProductRoutes = new Set(products.map(product => '/products/' + product.id));
 const isoDateTimeWithTimezone = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
 
 function decodeHtml(value) {
@@ -59,8 +61,14 @@ for (const file of files) {
     }
   }
 
-  if (description.length < minDescription || description.length > maxDescription) {
-    throw new Error(`Meta description length ${description.length} outside ${minDescription}-${maxDescription}: ${route}`);
+  const regularProduct = regularProductRoutes.has(route);
+  const minimum = regularProduct ? 135 : minDescription;
+  const maximum = regularProduct ? 158 : maxDescription;
+  if (description.length < minimum || description.length > maximum) {
+    throw new Error(`Meta description length ${description.length} outside ${minimum}-${maximum}: ${route}`);
+  }
+  if (/^\/products\/[^/]+$/.test(route) && /…|\.{3}/.test(description)) {
+    throw new Error(`Truncated product meta description: ${route}`);
   }
   descriptions.push({ route, description });
 

@@ -1,8 +1,9 @@
 export const hairClipNamesArticle = {
   slug: 'hair-clip-types-names-closures',
   title: 'Hair Clip Types and Names: A Buyer’s Guide to Closures',
-  seoTitle: 'Hair Clip Types & Names: A Buyer’s Guide to Closures',
+  seoTitle: 'Hair Clip Types & Names (Visual Guide): Closures, Clips & B2B Spec Terms | WINCOME',
   date: '2026-11-06',
+  updatedDate: '2026-11-28',
   category: 'Hair Clip Buying Guide',
   readTime: '8 min read',
   image: '/assets/images/selected-textured-bow-barrette-reverse.webp',
@@ -11,7 +12,7 @@ export const hairClipNamesArticle = {
   imageWidth: 1920,
   imageHeight: 1920,
   excerpt: 'Identify clip closures, separate bow and backing dimensions, and prepare a buying brief with confirmed product examples and clearly marked missing details.',
-  metaDescription: 'Compare hair clip types and names, identify closures, and record bow and backing dimensions. Use confirmed examples to prepare a wholesale inquiry.',
+  metaDescription: 'Identify common hair clip and backing types, including alligator, duckbill, French barrette, snap and claw. Use sizing terms to write accurate wholesale briefs.',
   keywords: ['hair clip types', 'types of hair clips', 'barrette vs hair clip', 'hair clip names', 'spring barrette', 'duckbill clip'],
   evidenceNote: 'Community discussions illustrate naming confusion, not product performance. General closure descriptions are identification aids. The product photographs and specifications refer to the selected styles; unknown measurements are stated explicitly. Overall bow dimensions are not backing dimensions, and packaging-table entries are not used as finished-product measurements.',
   sources: [

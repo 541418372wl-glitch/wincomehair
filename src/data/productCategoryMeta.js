@@ -3,23 +3,23 @@ import { commercialLandingPages } from './commercialLandingPages.js';
 export const productCategoryMeta = {
   'hair-claw-clips': {
     shortName: 'Hair Claw Clips',
-    seoTitle: 'Custom Hair Claw Clips Manufacturer | WINCOME',
-    description: 'Custom hair claw clips in acetate, metal and plastic. Production MOQ: 1,000 pieces per design per color; samples and stock may be available below MOQ.',
+    seoTitle: 'Bulk Claw Clips & Custom Logo Claw Clip Manufacturer | WINCOME',
+    description: 'Source acetate, PC, ABS, acrylic and metal claw clips. Three stock styles start at 500 pcs per style per color. Custom MOQ: 1,000 pcs per design per color.',
   },
   headbands: {
     shortName: 'Headbands',
-    seoTitle: 'Custom Headbands Manufacturer & Supplier | WINCOME',
-    description: 'Custom padded, satin, velvet, knotted and pearl headbands for private-label brands. Choose cores, fabrics, logos and packaging. MOQ from 1,000 pieces.',
+    seoTitle: 'Custom Headbands & Bulk Wholesale Headband Manufacturer | WINCOME',
+    description: 'Source custom and bulk headbands for private-label brands: padded, knotted, satin, velvet and stretch styles. Custom colors, logos and packaging from 1,000 pcs MOQ.',
   },
   scrunchies: {
     shortName: 'Scrunchies',
-    seoTitle: 'Wholesale Scrunchies: Silk, Satin & Fabric | WINCOME',
-    description: 'Compare silk, polyester satin and fabric scrunchies for wholesale sourcing. Review sizes and materials, then request availability and a quote.',
+    seoTitle: 'Custom Scrunchies & Bulk Wholesale Silk/Satin Scrunchies | WINCOME',
+    description: 'Wholesale 100% mulberry silk, polyester satin, velvet and rhinestone scrunchies with custom labels and packaging. Compare widths/diameters; production MOQ 1,500 pcs.',
   },
   'hair-bows': {
     shortName: 'Hair Bows',
-    seoTitle: 'Custom Hair Bows Manufacturer & Supplier | WINCOME',
-    description: 'Custom satin, grosgrain, oversized and multi-layer hair bows for brands. Private-label colors, clips, logos and packaging. MOQ from 1,500 pieces.',
+    seoTitle: 'Custom Hair Bows & Wholesale Satin/Velvet Bow Clips | WINCOME',
+    description: 'Bulk and custom satin, velvet, grosgrain and long-tail hair bows on duckbill or spring barrette clips. Custom colors, logos and display cards from 1,500 pcs MOQ.',
   },
   'hair-clips-barrettes': {
     shortName: 'Hair Clips & Barrettes',

@@ -14,8 +14,8 @@ const materialsList = [
   { name: 'Zinc Alloy', use: 'Metal clips, headband frames', eco: 'Recyclable metal' },
   { name: 'Mulberry Silk', use: 'Scrunchies, hair ties, ribbons', eco: 'Natural protein fiber' },
   { name: 'Premium Satin', use: 'Bows, ribbons, headband wraps', eco: 'Polyester or silk blend' },
-  { name: 'Organic Cotton', use: 'Scrunchies, fabric headbands', eco: 'GOTS certified available' },
-  { name: 'Velvet', use: 'Scrunchies, headband covers', eco: 'OEKO-TEX certified available' },
+  { name: 'Cotton', use: 'Scrunchies, fabric headbands', eco: 'Confirm fiber content' },
+  { name: 'Velvet', use: 'Scrunchies, headband covers', eco: 'Confirm fiber content and pile' },
 ];
 
 const customSteps = [
@@ -27,7 +27,7 @@ const customSteps = [
 
 const serviceFacts = [
   { value: 'By product', label: 'Custom MOQ' },
-  { value: 'Within 24h', label: 'Initial response' },
+  { value: 'Per project', label: 'Quote and specifications' },
   { value: 'Approx. 15 days', label: 'Physical sample' },
   { value: 'Confirm separately', label: 'Production schedule' },
 ];
@@ -52,7 +52,7 @@ export default function Customization() {
     <div className="pt-24">
       <div className="container-site section-gap">
         <p className="section-label">OEM / ODM Capabilities</p>
-        <h1 className="text-[38px] leading-[1.1] sm:text-display-lg text-navy mb-4">Custom Hair Accessories Manufacturer <span className="text-gold">&amp; Wholesale Supply Partner</span></h1>
+        <h1 className="text-[38px] leading-[1.1] sm:text-display-lg text-navy mb-4">OEM/ODM Private Label Hair Accessories <span className="text-gold">&amp; Custom Packaging</span></h1>
         <p className="text-tan text-lg max-w-3xl mb-10 leading-relaxed">
           Develop custom hair clips, claw clips, headbands, scrunchies and bows with controlled materials, Pantone colors, dimensions, logos, labels and retail packaging. WINCOME supports the process from product brief and physical sample to inspected bulk production and global shipping.
         </p>

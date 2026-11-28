@@ -1,42 +1,56 @@
-// Lightweight product meta data for SEO — kept separate from ProductDetail.jsx
-// to avoid the static-import / dynamic-import conflict with Vite chunking.
+// Lightweight product metadata stays separate from the lazy product-detail template.
 
 import { selectedProducts } from './selectedProductStyles.js';
+
+const regularProducts = {
+  'claw-acetate': { name: 'Acetate Hair Claw Clips', moq: '1,000 pcs', perDesignAndColor: true, summary: 'Source 6, 8 or 11 cm cellulose acetate claw clips. Compare matte, gloss and tortoiseshell finishes for your quote.' },
+  'claw-metal': { name: 'Metal Hair Claw Clips', moq: '1,000 pcs', perDesignAndColor: true, summary: 'Source 6, 8 or 11 cm zinc alloy claw clips. Compare gold, silver, rose gold and gunmetal finishes for your range.' },
+  'claw-plastic': { name: 'Plastic Hair Claws', moq: '1,000 pcs', perDesignAndColor: true, summary: 'Source 6, 8 or 11 cm injection-molded ABS hair claws. Specify gloss or matte finish and color in your quote.' },
+  'claw-butterfly': { name: 'Butterfly Hair Claw Clips', moq: '1,000 pcs', perDesignAndColor: true, summary: 'Source 7 cm butterfly claw clips with translucent resin wings and a gold-tone frame. Confirm color and finish.' },
+  'claw-rectangular': { name: 'Rectangular Hair Claw Clips', moq: '1,000 pcs', perDesignAndColor: true, summary: 'Compare 7 and 9 cm open-frame rectangular claws in cellulose acetate or resin. Review gloss, matte and marble.' },
+  'headband-pearl': { name: 'Pearl Embellished Headbands', moq: '1,000 pcs', summary: 'Choose faux-pearl headbands on a flexible metal base with a listed 38 cm circumference. Compare gold, silver and rose gold tones.' },
+  'headband-knotted': { name: 'Knotted Fabric Headbands', moq: '1,000 pcs', summary: 'Develop knotted fabric headbands in velvet, cotton or silk. Compare the center knot and the listed 38 cm circumference on samples.' },
+  'headband-padded': { name: 'Padded Cushion Headbands', moq: '1,000 pcs', summary: 'Source foam-padded headbands with velvet or satin covers. Review the listed 38 cm circumference and specify padding and lining.' },
+  'headband-braided': { name: 'Braided Velvet Headbands', moq: '1,000 pcs', summary: 'Build a velvet headband range around a three-strand braid and a listed 38 cm circumference. Confirm the shade and braid profile.' },
+  'headband-satin': { name: 'Satin Headbands', moq: '1,000 pcs', summary: 'Source high-sheen satin headbands with a listed 38 cm circumference. Specify the preferred profile, lining and branded packaging.' },
+  'scrunchie-silk': { name: 'Silk Scrunchies', moq: '1,500 pcs', summary: 'Source mulberry silk scrunchies with a listed 12 cm diameter. Confirm the fabric specification, elastic and care on the sample.' },
+  'scrunchie-velvet': { name: 'Velvet Scrunchies', moq: '1,500 pcs', summary: 'Order 12 cm velvet scrunchies with a soft pile for your seasonal range. Specify the shade, elastic feel and display packaging.' },
+  'scrunchie-cotton': { name: 'Cotton Hair Ties', moq: '1,500 pcs', summary: 'Source cotton hair ties in a listed 10 cm diameter. Confirm knit texture, elastic tension and the pack count for the order.' },
+  'scrunchie-ruffled': { name: 'Ruffled Satin Scrunchies', moq: '1,500 pcs', summary: 'Choose 12 cm ruffled satin scrunchies with stacked gathers for a fuller silhouette. Specify the color, finish and inner elastic.' },
+  'scrunchie-bow': { name: 'Satin Bow Scrunchies', moq: '1,500 pcs', summary: 'Order 12 cm satin scrunchies with a matching fabric bow. Confirm bow proportion, color and elastic tension on finished samples.' },
+  'bow-satin': { name: 'Satin Hair Bows', moq: '1,500 pcs', summary: 'Source double-layer satin hair bows in 8, 12 or 18 cm. Choose a matte or shiny finish and confirm the clip base and display card.' },
+  'bow-grosgrain': { name: 'Grosgrain Ribbon Bows', moq: '1,500 pcs', summary: 'Compare 8, 12 and 18 cm grosgrain ribbon bows with a ribbed finish. Confirm ribbon color, tail length and backing dimensions.' },
+  'bow-clip': { name: 'Bow Hair Clips', moq: '1,500 pcs', summary: 'Source fabric bows on metal alligator clips in 6, 10 or 14 cm. Compare satin, velvet and grosgrain with the same clip base.' },
+  'bow-multilayer': { name: 'Multi-Layer Satin Bow Clips', moq: '1,500 pcs', summary: 'Source 7, 11 or 15 cm multi-layer satin bow clips. Confirm the gathered profile, finish and choice of barrette or alligator clip.' },
+  'bow-oversized': { name: 'Oversized Hair Bows', moq: '1,500 pcs', summary: 'Choose oversized satin bows in 14, 18 or 22 cm widths. Confirm the loop shape, clip support and packing for the finished bow.' },
+  'clip-pearl': { name: 'Pearl Hair Barrettes', moq: '2,000 pcs', perDesignAndColor: true, summary: 'Source 6, 9 or 12 cm faux-pearl barrettes. Compare gold and silver bases with single-row or cluster layouts.' },
+  'clip-acetate': { name: 'Acetate Hair Barrettes', moq: '2,000 pcs', perDesignAndColor: true, summary: 'Choose 7–10 cm cellulose acetate barrettes in oval, rectangle or teardrop shapes. Compare marble or tortoiseshell.' },
+  'clip-matte': { name: 'Matte Snap Hair Clips', moq: '2,000 pcs', perDesignAndColor: true, summary: 'Order 5, 7 or 9 cm matte metal snap clips. Confirm powder-coat color, backing size and preferred display card.' },
+  'clip-crystal': { name: 'Crystal Rhinestone Barrettes', moq: '2,000 pcs', perDesignAndColor: true, summary: 'Source 8 or 11 cm rhinestone barrettes on a gold-tone frame. Confirm stone layout, closure and attachment.' },
+  'clip-flower': { name: 'Flower Hair Clips', moq: '2,000 pcs', perDesignAndColor: true, summary: 'Choose 5, 7 or 9 cm floral clips with crystal petals on a gold-tone frame. Confirm the scale and clip base.' },
+  'clip-pearl-barrette': { name: 'Pearl Cluster Barrettes', moq: '2,000 pcs', perDesignAndColor: true, summary: 'Compare 5, 8 and 10 cm faux-pearl cluster barrettes. Confirm the cluster layout and gold or silver tone.' },
+  'clip-acetate-snap': { name: 'Acetate Snap Hair Clips', moq: '2,000 pcs', perDesignAndColor: true, summary: 'Order 5, 7 or 9 cm cellulose acetate snap clips in marble, tortoiseshell, pearl-effect or solid finishes.' },
+  'bow-satin-barrette': { name: 'Satin Ribbon Bow Barrettes', moq: '1,500 pcs', summary: 'Source satin ribbon bow barrettes with a listed 10 cm bow width and 15–20 cm tails. Confirm the barrette and card dimensions.' },
+  'claw-butterfly-resin': { name: 'Resin Butterfly Claw Clips', moq: '1,000 pcs', perDesignAndColor: true, summary: 'Source 7 or 9 cm resin butterfly claw clips on a gold-tone or rose-gold-tone frame. Confirm colors and accents.' },
+};
+
+function buildRegularProductDescription({ summary, moq, perDesignAndColor }) {
+  const minimum = perDesignAndColor
+    ? `Custom MOQ: ${moq} per design per color.`
+    : `Production MOQ: ${moq}.`;
+  return `${summary} ${minimum}`;
+}
 
 export const productMeta = {
   ...Object.fromEntries(selectedProducts.map(product => [product.slug, {
     name: product.title,
     seoTitle: `${product.title} | WINCOME`,
-    seoDescription: `${product.intro} View product specifications and discuss your order with WINCOME.`,
+    seoDescription: product.metaDescription,
     image: product.image,
   }])),
-  'claw-acetate':     { name: 'Acetate Hair Claw Clips',           material: 'Cellulose Acetate',  moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Premium cellulose acetate hair claw clips with spring-loaded mechanism. Available in 20+ custom colors and 3 sizes. Ideal for fashion brands, boutique retailers, and beauty subscription boxes.' },
-  'claw-metal':       { name: 'Metal Hair Claw Clips',             material: 'Zinc Alloy',          moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Durable zinc alloy hair claw clips with electroplated finishes and stainless steel springs. A premium metal option for fashion brands and boutiques that want lasting hold with a metallic look.' },
-  'claw-plastic':     { name: 'Plastic Hair Claws',                material: 'ABS Plastic',         moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'ABS plastic hair claws for budget-friendly lines. Fast injection molding, lightweight, impact-resistant and available in any color.' },
-  'claw-butterfly':   { name: 'Butterfly Hair Claw Clips',         material: 'Metal Frame + Resin', moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Butterfly claw clips pair a gold-tone metal frame and spring with translucent resin wings — a statement accessory that photographs beautifully and sells on social channels.' },
-  'claw-rectangular': { name: 'Rectangular Hair Claw Clips',       material: 'Cellulose Acetate',   moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Rectangular claw clips bring a modern, architectural silhouette to the category in cellulose acetate or resin with tortoiseshell, pearl, mint and matte black finishes.' },
-  'headband-pearl':   { name: 'Pearl Embellished Headbands',       material: 'Metal + Faux Pearl',  moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Pearl-embellished headbands combine a flexible metal band with hand-placed faux pearls in gold, silver or rose gold plating.' },
-  'headband-knotted': { name: 'Knotted Fabric Headbands',          material: 'Cotton / Silk / Velvet', moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Knotted fabric headbands feature a hand-tied center knot on a soft, stretchy base — a boho staple available in velvet, cotton and silk.' },
-  'headband-padded':  { name: 'Padded Cushion Headbands',          material: 'Fabric + Foam',       moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Padded cushion headbands built around a foam core wrapped in plush velvet or satin — the voluminous silhouette that flatters the face.' },
-  'headband-braided': { name: 'Braided Velvet Headbands',          material: 'Premium Velvet',      moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Braided velvet headbands woven from plush velvet strands into a dimensional three-strand braid with a vintage-inspired, light-catching texture.' },
-  'headband-satin':   { name: 'Satin Headbands',                   material: 'Premium Satin',       moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Satin headbands wrap a soft core in high-sheen premium satin — smooth, glossy, and hair-friendlier than velvet for daily wear.' },
-  'scrunchie-silk':   { name: 'Silk Scrunchies',                   material: 'Mulberry Silk',       moq: '1,500 pcs', leadTime: 'Production schedule on request', description: '100% grade 6A mulberry silk scrunchies — ultra-smooth natural fiber that reduces friction and breakage, OEKO-TEX certified dyes available.' },
-  'scrunchie-velvet': { name: 'Velvet Scrunchies',                 material: 'Premium Velvet',      moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Velvet scrunchies with soft matte plush pile in a rich seasonal palette — the fall/winter staple for boutique retail and gift sets.' },
-  'scrunchie-cotton': { name: 'Cotton Hair Ties',                  material: 'Organic Cotton',      moq: '1,500 pcs', leadTime: 'Production schedule on request',  description: 'Soft organic cotton hair ties for everyday wear, kids lines and subscription boxes. OEKO-TEX certified dyes available for EU and US markets.' },
-  'scrunchie-ruffled':{ name: 'Ruffled Satin Scrunchies',          material: 'Premium Satin',       moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Ruffled satin scrunchies stack multiple gathered layers into a full flower-like silhouette in high-sheen satin.' },
-  'scrunchie-bow':    { name: 'Satin Bow Scrunchies',              material: 'Premium Satin',       moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Satin bow scrunchies pair a full-volume scrunchie with a large matching satin bow — one piece, one fabric, maximum charm.' },
-  'bow-satin':        { name: 'Satin Hair Bows',                   material: 'Premium Satin',       moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Satin hair bows built with double-layer construction and reinforced stitching in high-sheen premium satin.' },
-  'bow-grosgrain':    { name: 'Grosgrain Ribbon Bows',             material: 'Grosgrain Ribbon',    moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Grosgrain ribbon bows with a crisp, ribbed texture that reads as tailored and classic — wrinkle-resistant for storage and transit.' },
-  'bow-clip':         { name: 'Bow Hair Clips',                    material: 'Fabric + Metal Clip', moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Fabric bows mounted on secure metal alligator clips — instant charm for any outfit, a fast-moving favorite for kids brands and gift sets.' },
-  'bow-multilayer':   { name: 'Multi-Layer Satin Bow Clips',       material: 'Premium Satin',       moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Multi-layer satin bow clips stack several gathered satin layers into a full, puffy silhouette on a secure barrette or alligator clip.' },
-  'bow-oversized':    { name: 'Oversized Hair Bows',               material: 'Premium Satin',       moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Oversized hair bows in wide high-sheen satin loops in 14cm, 18cm and 22cm widths — the statement piece driving social media styling.' },
-  'clip-pearl':       { name: 'Pearl Hair Barrettes',              material: 'Metal + Faux Pearl',  moq: '2,000 pcs', leadTime: 'Production schedule on request', description: 'Pearl hair barrettes pair a gold or silver metal base with hand-placed faux pearls in single-row, graduated and cluster arrangements.' },
-  'clip-acetate':     { name: 'Acetate Hair Barrettes',            material: 'Cellulose Acetate',   moq: '2,000 pcs', leadTime: 'Production schedule on request', description: 'Acetate hair barrettes bring sculptural shapes in cellulose acetate — oval cutouts, wide rectangles, tapered teardrops in marble and tortoiseshell.' },
-  'clip-matte':       { name: 'Matte Snap Hair Clips',             material: 'Coated Metal',        moq: '2,000 pcs', leadTime: 'Production schedule on request',  description: 'Matte snap clips with soft powder-coat finish in a Morandi-inspired palette — the everyday volume seller with a considered, non-cheap feel.' },
-  'clip-crystal':     { name: 'Crystal Rhinestone Barrettes',      material: 'Metal + Crystal',     moq: '2,000 pcs', leadTime: 'Production schedule on request', description: 'Crystal rhinestone barrettes with gold-tone metal frames fully paved with AAA cubic zirconia — designed for bridal and eveningwear.' },
-  'clip-flower':      { name: 'Flower Hair Clips',                 material: 'Metal + Crystal',     moq: '2,000 pcs', leadTime: 'Production schedule on request', description: 'Flower hair clips shape a gold-tone metal frame into open floral petals outlined with crystal — a delicate feminine accent for everyday and bridal.' },
-  'clip-pearl-barrette': { name: 'Pearl Cluster Barrettes',        material: 'Metal + Faux Pearl',  moq: '2,000 pcs', leadTime: 'Production schedule on request', description: 'Custom pearl cluster barrettes with gold- and silver-tone clip frames.' },
-  'clip-acetate-snap':   { name: 'Acetate Snap Hair Clips',        material: 'Cellulose Acetate',   moq: '2,000 pcs', leadTime: 'Production schedule on request', description: 'Custom acetate snap clips in marble, tortoiseshell and pearl finishes.' },
-  'bow-satin-barrette':  { name: 'Satin Ribbon Bow Barrettes',     material: 'Premium Satin',       moq: '1,500 pcs', leadTime: 'Production schedule on request', description: 'Custom satin ribbon bow barrettes in compact and long-tail formats.' },
-  'claw-butterfly-resin':{ name: 'Resin Butterfly Claw Clips',     material: 'Resin + Metal Frame', moq: '1,000 pcs', leadTime: 'Production schedule on request', description: 'Custom resin butterfly claw clips with optional pearl or crystal accents.' },
+  ...Object.fromEntries(Object.entries(regularProducts).map(([slug, product]) => [slug, {
+    name: product.name,
+    moq: product.moq,
+    seoDescription: buildRegularProductDescription(product),
+  }])),
 };
