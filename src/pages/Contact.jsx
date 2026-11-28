@@ -224,7 +224,7 @@ export default function Contact({ selectedProduct = null, presetCategory = '', f
             Request Your <span className="text-gold">Free Quote</span>
           </h1>
           <p className="text-tan text-lg text-center mb-4 max-w-xl mx-auto leading-relaxed">
-            Request wholesale pricing, per-color minimums and sample terms for your order.
+            Share your style, quantity and branding requirements to request wholesale pricing and sample terms.
           </p>
 
           <div className="mb-6 text-center">

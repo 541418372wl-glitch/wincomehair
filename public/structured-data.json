@@ -1,14 +1,10 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://wincomehair.com/#organization",
   "name": "WINCOME Hair Accessories",
   "url": "https://wincomehair.com",
   "description": "Custom hair accessories manufacturer specializing in hair clips, claw clips, headbands, scrunchies, and private-label collections with category-specific production MOQs.",
-  "foundingDate": "2010",
-  "numberOfEmployees": {
-    "@type": "QuantitativeValue",
-    "minValue": 200
-  },
   "address": {
     "@type": "PostalAddress",
     "addressCountry": "CN"
@@ -20,5 +16,34 @@
     "email": "info@wincomehair.com",
     "availableLanguage": ["English", "Chinese"]
   },
-  "sameAs": []
+  "sameAs": [],
+  "subjectOf": [
+    {
+      "@type": "Article",
+      "@id": "https://wincomehair.com/blog/custom-headbands-wholesale-buyer-guide#article",
+      "url": "https://wincomehair.com/blog/custom-headbands-wholesale-buyer-guide",
+      "headline": "Custom Headbands Wholesale Guide: Cores, Fabrics, MOQ & Private Label",
+      "datePublished": "2026-11-28",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://wincomehair.com/#organization" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://wincomehair.com/blog/bulk-claw-clips-with-custom-logo-guide#article",
+      "url": "https://wincomehair.com/blog/bulk-claw-clips-with-custom-logo-guide",
+      "headline": "Bulk Claw Clips with Custom Logo: Stock 500 MOQ vs. Custom OEM Guide",
+      "datePublished": "2026-11-28",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://wincomehair.com/#organization" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://wincomehair.com/blog/wholesale-scrunchies-private-label-guide#article",
+      "url": "https://wincomehair.com/blog/wholesale-scrunchies-private-label-guide",
+      "headline": "Wholesale & Custom Scrunchies Guide: Silk vs. Satin, Sizes, Labels & MOQ",
+      "datePublished": "2026-11-28",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://wincomehair.com/#organization" }
+    }
+  ]
 }

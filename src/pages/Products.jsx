@@ -40,7 +40,7 @@ export default function Products() {
     <div className="pt-24">
       <div className="container-site section-gap">
         <p className="section-label">Wholesale Product Catalog</p>
-        <h1 className="max-w-4xl text-display-lg text-navy mb-4">Wholesale Hair Accessories for <span className="text-gold">Brands & Retailers</span></h1>
+        <h1 className="max-w-4xl text-display-lg text-navy mb-4">Hair Accessories Wholesale Catalog <span className="text-gold">for Brands &amp; Retailers</span></h1>
         <p className="text-tan text-lg max-w-3xl mb-10 leading-relaxed">
           Explore {allProducts.length} hair clips, claw clips, headbands, scrunchies and bows. Compare selected styles and custom production directions, then open a product page for specifications and an inquiry.
         </p>

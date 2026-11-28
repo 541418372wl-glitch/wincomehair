@@ -20,10 +20,22 @@ const featuredProducts = [
 
 const homeLanding = commercialLandingPages.home;
 
+const stockClawLinks = [
+  { slug: 'long-crossed-acrylic-claw-clip', label: 'Long Crossed Acrylic Claw Clip (500 MOQ)' },
+  { slug: 'medium-rounded-pc-claw-clip', label: 'Medium Rounded PC Claw Clip (500 MOQ)' },
+  { slug: 'openwork-abs-claw-clip', label: 'Openwork ABS Claw Clip (500 MOQ)' },
+];
+
+const wholesaleCollectionLinks = [
+  { slug: 'scrunchies', label: 'Wholesale Silk & Satin Scrunchies', moq: '1,500 pcs' },
+  { slug: 'hair-bows', label: 'Custom & Wholesale Hair Bows', moq: '1,500 pcs' },
+  { slug: 'headbands', label: 'Custom & Bulk Headbands', moq: '1,000 pcs' },
+];
+
 const processSteps = [
   { step: '01', title: 'Send Requirements', desc: 'Share your product idea, reference image, or design brief. No design files needed to start.', details: ['Approx. dimensions', 'Product type & quantity', 'Target material & color'] },
-  { step: '02', title: 'Design & Quote in 24h', desc: 'Our team creates structural specs and a detailed quotation within one business day.', details: ['3D rendered mockup', 'Material & finish options', 'Itemized factory-direct price'] },
-  { step: '03', title: 'Approve Sample', desc: 'Review a physical pre-production sample before committing to bulk production.', details: ['Sampling takes about 15 days', 'Shipped via DHL/FedEx', 'Unlimited revisions'] },
+  { step: '02', title: 'Review the Design & Quote', desc: 'Confirm the construction, branding, packaging and quotation for the selected style.', details: ['Material & finish options', 'Order quantity by color', 'Sample terms'] },
+  { step: '03', title: 'Approve Sample', desc: 'Review a physical pre-production sample before committing to bulk production.', details: ['Sampling takes about 15 days', 'Confirm revision and sample freight terms'] },
   { step: '04', title: 'Production & Delivery', desc: 'We manufacture, you track. Every production milestone is documented with photo updates.', details: ['Bulk timing confirmed separately', 'Sea freight or air shipping', 'Amazon FBA direct supported'] },
 ];
 
@@ -61,7 +73,7 @@ export default function Home() {
           </p>
 
           <div className="flex flex-wrap gap-3 mb-8 md:mb-12">
-            {['Custom MOQ: By Category', 'Sampling: About 15 Days', 'Free Design Service', 'Global Shipping'].map(badge => (
+            {['Custom MOQ: By Category', 'Sampling: About 15 Days', 'Logo & Packaging Options', 'Global Shipping'].map(badge => (
               <span key={badge} className="badge !border-white/20 !bg-white/12 !text-white/90">
                 <svg className="badge-icon !text-champagne" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M20 6L9 17l-5-5"/></svg>
                 {badge}
@@ -101,42 +113,35 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="sourcing-snapshot-heading" className="border-y border-sand bg-sand/20 py-10">
-        <div className="mx-auto max-w-6xl px-6">
-          <h2 id="sourcing-snapshot-heading" className="text-xl font-semibold text-navy">
-            Wholesale Order Terms
-          </h2>
-          <div className="mt-5 grid gap-4 md:grid-cols-4 text-sm text-navy/85">
-            <div className="bg-white p-4 border border-sand">
-              <p className="text-xs uppercase tracking-wider text-tan">In-Stock Claw Clips</p>
-              <p className="mt-1 font-medium text-navy">500 pcs / style / color</p>
-              <p className="mt-1 text-xs text-bronze">Available in <Link to="/products/long-crossed-acrylic-claw-clip" className="underline">acrylic</Link>, <Link to="/products/medium-rounded-pc-claw-clip" className="underline">PC</Link> and <Link to="/products/openwork-abs-claw-clip" className="underline">ABS</Link>. Custom logos and packaging are quoted separately.</p>
+        <div className="container-site">
+          <h2 id="sourcing-snapshot-heading" className="text-display-md text-navy">Featured In-Stock &amp; Wholesale Collections</h2>
+          <div className="mt-5 grid gap-4 md:grid-cols-2">
+            <div className="bg-white p-5 border border-sand">
+              <h3 className="font-medium text-navy">In-Stock Claw Clips</h3>
+              <p className="mt-1 text-sm text-tan">500 pieces per style per color. Custom logos and packaging are quoted separately.</p>
+              <ul className="mt-4 space-y-2 text-sm text-navy">
+                {stockClawLinks.map(({ slug, label }) => (
+                  <li key={slug}><Link to={`/products/${slug}`} className="underline underline-offset-4 hover:text-gold">{label}</Link></li>
+                ))}
+              </ul>
             </div>
-            <div className="bg-white p-4 border border-sand">
-              <p className="text-xs uppercase tracking-wider text-tan">Custom OEM / ODM MOQ</p>
-              <p className="mt-1 font-medium text-navy">1,000–2,000 pcs</p>
-              <p className="mt-1 text-xs text-bronze">Claws 1,000 and barrettes 2,000 per design per color. Headbands 1,000. Scrunchies and bows 1,500.</p>
-            </div>
-            <div className="bg-white p-4 border border-sand">
-              <p className="text-xs uppercase tracking-wider text-tan">Physical Sampling</p>
-              <p className="mt-1 font-medium text-navy">Approx. 15 Days</p>
-              <p className="mt-1 text-xs text-bronze">Sample availability, freight, and bulk production timing confirmed per request.</p>
-            </div>
-            <div className="bg-white p-4 border border-sand">
-              <p className="text-xs uppercase tracking-wider text-tan">Direct Export Quote</p>
-              <p className="mt-1 font-medium text-navy">EXW / FOB &amp; Packing</p>
-              <p className="mt-1 text-xs text-bronze">Tiered unit pricing, color-split MOQ confirmation, and carton estimate in writing.</p>
+            <div className="bg-white p-5 border border-sand">
+              <h3 className="font-medium text-navy">Custom Production Collections</h3>
+              <ul className="mt-4 space-y-2 text-sm text-navy">
+                {wholesaleCollectionLinks.map(({ slug, label, moq }) => (
+                  <li key={slug}>
+                    <Link to={`/products/category/${slug}`} className="underline underline-offset-4 hover:text-gold">{label}</Link>
+                    <span className="ml-2 text-tan">· MOQ {moq}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-sm text-tan">Custom claws start at 1,000 pieces and barrettes at 2,000 pieces per design per color.</p>
             </div>
           </div>
+          <p className="mt-4 text-sm text-tan">Physical sampling takes about 15 days. Bulk lead time, carton specifications and freight are confirmed in writing per quote.</p>
           <div className="mt-5 flex flex-wrap gap-3 text-sm">
-            <Link to="/products/category/hair-claw-clips#selected-styles" className="btn-primary">
-              Compare 500-MOQ Stock Claw Clips →
-            </Link>
-            <Link to="/products/category/scrunchies" className="btn-outline">
-              Compare Wholesale Scrunchies
-            </Link>
-            <Link to="/contact" className="btn-outline">
-              Request Wholesale Price Sheet
-            </Link>
+            <Link to="/products/category/hair-claw-clips#selected-styles" className="btn-primary">Compare In-Stock Claw Clips →</Link>
+            <Link to="/contact" className="btn-outline">Request a Wholesale Quote</Link>
           </div>
         </div>
       </section>
@@ -211,8 +216,8 @@ export default function Home() {
               </p>
               <ul className="space-y-4 md:space-y-6">
                 {[
-                  { title: 'In-House Design Service', desc: 'Professional design team creates specs and artwork at no charge.' },
-                  { title: 'Certified Manufacturing', desc: 'BSCI, ISO 9001 compliant. EU & US safety standards.' },
+                  { title: 'Design Development', desc: 'Review material, construction and artwork requirements when you request a quote.' },
+                  { title: 'Product Documentation', desc: 'Discuss documentation and inspection requirements for the selected product and destination.' },
                   { title: 'Real-Time Updates', desc: 'Photo and video proof at every production milestone.' },
                   { title: 'Clear MOQ, Direct Planning', desc: 'See the production minimum for each category before sampling and quotation.' },
                 ].map(item => (
@@ -312,7 +317,7 @@ export default function Home() {
           <p className="section-label">Start Your Project</p>
                 <h2 className="text-[34px] leading-[1.15] sm:text-display-lg text-navy mb-4">Ready to Discuss <span className="text-gold">Your Requirements?</span></h2>
           <p className="text-tan text-lg mb-10 leading-relaxed">
-            Free design mockup and factory-direct quote in 24 hours. No commitment, no spam — just a conversation with our product specialist.
+            Share your preferred styles, quantities by color, branding and packaging. We can confirm sample and bulk order terms for your brief.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/contact" className="btn-primary w-full sm:w-auto justify-center text-base px-8 sm:px-12 py-5">

@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { categoryMap, categoryProducts, productCategories } from '../data/productCatalog';
 import { productCategoryContent } from '../data/productCategoryContent';
+import { productCategoryMeta } from '../data/productCategoryMeta';
 import { ORGANIZATION_ID, SITE, WEBSITE_ID } from '../components/SEO';
 import SelectedProductStyles from '../components/SelectedProductStyles';
 import BowSourcingGuide from '../components/BowSourcingGuide';
@@ -55,6 +56,7 @@ export default function ProductCategory() {
   const content = productCategoryContent[category];
   const url = SITE + '/products/category/' + category;
   const selection = selectedProductStyles[category];
+  const fabricProgram = ['headbands', 'scrunchies', 'hair-bows'].includes(category);
   const listedItems = [
     ...(selection?.items || []).map(product => ({ name: product.title, url: SITE + selectedProductPath(product) })),
     ...items.map(product => ({ name: product.name, url: SITE + '/products/' + product.id })),
@@ -65,7 +67,7 @@ export default function ProductCategory() {
       {
         '@type': 'CollectionPage',
         name: data.title,
-        description: data.description,
+        description: productCategoryMeta[category].description,
         url,
         isPartOf: { '@id': WEBSITE_ID },
         publisher: { '@id': ORGANIZATION_ID },
@@ -100,7 +102,7 @@ export default function ProductCategory() {
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-tan">{data.intro}</p>
         <p className="mt-4 max-w-3xl leading-relaxed text-bronze/80">{content.positioning}</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Link to="/contact" className="btn-primary justify-center">{data.quoteLabel || 'Request a Category Quote'}</Link>
+          <Link to={fabricProgram ? `/contact?category=${category}#stock-inquiry` : '/contact'} className="btn-primary justify-center">{data.quoteLabel || 'Request a Category Quote'}</Link>
           <Link to="/customization" className="btn-outline justify-center">Explore OEM / ODM</Link>
           {selection ? <a href="#selected-styles" className="btn-outline justify-center">View Selected Styles</a> : null}
         </div>
@@ -110,7 +112,7 @@ export default function ProductCategory() {
       <SelectedProductStyles key={category} category={category} />
 
       <section className="container-site pb-14 md:pb-20" aria-label={`${data.shortName} order facts`}>
-        {selection ? <div className="mb-5"><h2 className="text-xl text-navy">Custom Program Reference</h2><p className="mt-2 max-w-3xl text-sm text-tan">{['headbands', 'scrunchies', 'hair-bows'].includes(category) ? 'The production MOQ applies to all listed styles, including the selected styles above. Samples and in-stock items can be discussed separately.' : 'The figures below describe the existing custom collection. Confirm separate order terms for the selected styles above.'}</p></div> : null}
+        {selection ? <div className="mb-5"><h2 className="text-xl text-navy">Custom Program Reference</h2><p className="mt-2 max-w-3xl text-sm text-tan">{fabricProgram ? 'The production MOQ applies to all listed styles, including the selected styles above. Samples and in-stock items can be discussed separately.' : 'The figures below describe the existing custom collection. Confirm separate order terms for the selected styles above.'}</p></div> : null}
         <div className="grid grid-cols-2 border border-bronze/10 bg-white md:grid-cols-4">
           {content.facts.map((fact, index) => (
             <div
@@ -124,6 +126,35 @@ export default function ProductCategory() {
           ))}
         </div>
       </section>
+
+      {content.sourcingOverview ? (
+        <section className="container-site pb-14 md:pb-20" aria-labelledby="headband-sourcing-overview">
+          <h2 id="headband-sourcing-overview" className="text-display-md text-navy">Custom Headband Sourcing Overview</h2>
+          <p className="mt-5 max-w-3xl leading-relaxed text-tan">{content.sourcingOverview.intro}</p>
+          <div className="mt-8 overflow-x-auto border border-bronze/10 bg-white" role="region" aria-labelledby="headband-sourcing-overview" tabIndex={0}>
+            <table className="w-full min-w-[38rem] border-collapse text-left text-sm leading-relaxed">
+              <caption className="sr-only">Compare five wholesale headband styles by construction, assortment and sample checks.</caption>
+              <thead className="bg-sand/40 text-navy">
+                <tr>
+                  <th scope="col" className="p-4 font-medium">Style</th>
+                  <th scope="col" className="p-4 font-medium">Construction</th>
+                  <th scope="col" className="p-4 font-medium">Assortment and sample checks</th>
+                </tr>
+              </thead>
+              <tbody>
+                {content.sourcingOverview.styles.map(row => (
+                  <tr key={row.style} className="border-t border-bronze/10 align-top">
+                    <th scope="row" className="p-4 font-medium text-navy">{row.style}</th>
+                    <td className="p-4 text-tan">{row.construction}</td>
+                    <td className="p-4 text-tan">{row.fit}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 max-w-3xl leading-relaxed text-tan">{content.sourcingOverview.branding}</p>
+        </section>
+      ) : null}
 
       <section className="border-y border-bronze/10 bg-sand/40">
         <div className="container-site py-10 md:py-14">

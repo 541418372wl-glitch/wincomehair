@@ -82,8 +82,9 @@ assert.deepEqual(
 );
 assert.match(categoryMap['hair-claw-clips'].faq[0].a, /1,000 pieces per design per color/i);
 assert.match(categoryMap['hair-clips-barrettes'].faq[3].a, /2,000 pieces per design per color/i);
-assert.match(productCategoryMeta['hair-claw-clips'].description, /1,000 pieces per design per color/i);
-assert.match(commercialLandingPages.hairClips.metaDescription, /2,000 pieces per design per color/i);
+assert.match(productCategoryMeta['hair-claw-clips'].description, /500 pcs per style per color/i);
+assert.match(productCategoryMeta['hair-claw-clips'].description, /1,000 (?:pieces|pcs) per design per color/i);
+assert.match(commercialLandingPages.hairClips.metaDescription, /2,000 (?:pieces|pcs) per design per color/i);
 
 const contactSource = fs.readFileSync(path.join(projectRoot, 'src/pages/Contact.jsx'), 'utf8');
 for (const required of [

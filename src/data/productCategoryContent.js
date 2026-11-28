@@ -44,6 +44,7 @@ export const productCategoryContent = {
       { title: 'Subscription & gift programs', text: 'Combine selected styles into themed sets with cards, pouches or gift boxes.' },
     ],
     relatedGuides: [
+      { slug: 'bulk-claw-clips-with-custom-logo-guide', title: 'Bulk Claw Clips with Custom Logo', text: 'Compare stock orders of 500 pieces per style per color with custom production, then plan a logo and sample brief.' },
       { slug: 'flexible-vs-rigid-claw-clips', title: 'Flexible vs Rigid Claw Clips', text: 'Compare material identity, flex recovery, spring hold, testing and responsible product claims.' },
       { slug: 'acetate-vs-plastic-claw-clips', title: 'Acetate vs Plastic Claw Clips', text: 'Compare finish, durability, tooling and price positioning before selecting a material.' },
       { slug: 'claw-clip-size-guide', title: 'Claw Clip Size Guide', text: 'Match clip capacity, tooth depth and jaw opening to the target hairstyle.' },
@@ -52,6 +53,17 @@ export const productCategoryContent = {
   },
   headbands: {
     positioning: 'Private-label headband production with adjustable structure, comfort, fabric, decoration and packaging for fashion and occasion collections.',
+    sourcingOverview: {
+      intro: 'Start with the structure, then specify the cover fabric and finish. Custom production starts at 1,000 pieces for listed headbands. Allow about 15 days for a physical sample and confirm bulk timing separately.',
+      styles: [
+        { style: 'Padded', construction: 'Foam padding under a fabric cover builds a raised profile.', fit: 'Statement fashion ranges. Check padding height, symmetry and pressure at the ends.' },
+        { style: 'Knotted', construction: 'A fabric knot adds volume at the center of the band.', fit: 'Seasonal fashion assortments. Check the knot position, seam feel and band curve.' },
+        { style: 'Satin', construction: 'A smooth satin cover gives the band a lustrous finish. Specify the fabric fiber separately.', fit: 'Polished everyday or occasion collections. Review color, surface finish and lining grip.' },
+        { style: 'Velvet', construction: 'A pile fabric adds texture and can be wrapped or braided.', fit: 'Seasonal or gift ranges. Compare pile direction, color under your display lighting and seam placement.' },
+        { style: 'Stretch fabric', construction: 'Soft fabric and an elastic construction conform around the head.', fit: 'Everyday basics. Check relaxed dimensions, comfortable stretch and recovery on the sample.' },
+      ],
+      branding: 'For private label, send logo artwork and indicate a woven label, embroidery or logo plate position. Share hang card, sleeve or box dimensions so the branding, fit and presentation can be reviewed during sampling.',
+    },
     facts: [
       { label: 'Starting MOQ', value: '1,000 pcs', note: 'All listed headband styles' },
       { label: 'Production', value: 'Confirm separately', note: 'Schedule depends on specifications, quantity and sample approval' },
@@ -71,6 +83,7 @@ export const productCategoryContent = {
       { title: 'Retail programs', text: 'Balance padded statement designs with comfortable everyday satin and fabric styles.' },
     ],
     relatedGuides: [
+      { slug: 'custom-headbands-wholesale-buyer-guide', title: 'Custom Headbands Wholesale Guide', text: 'Compare structured and stretch headbands, then define the fit, labels and sample checks for a bulk order.' },
       { slug: 'velvet-vs-cotton-headbands', title: 'Headband Materials Compared', text: 'Compare velvet, cotton and silk by comfort, finish and brand positioning.' },
       { slug: 'why-headbands-hurt-or-slip', title: 'Why Headbands Hurt or Slip', text: 'Use fit, curvature and underside grip to reduce common comfort problems.' },
       { slug: 'private-label-hair-accessories-guide', title: 'Private-Label Hair Accessories Guide', text: 'Plan branding, samples and packaging before placing a production order.' },
@@ -99,6 +112,7 @@ export const productCategoryContent = {
       { title: 'Gift & subscription brands', text: 'Package coordinated color sets in branded pouches, cards or boxes.' },
     ],
     relatedGuides: [
+      { slug: 'wholesale-scrunchies-private-label-guide', title: 'Wholesale & Custom Scrunchies Guide', text: 'Choose the fiber, finished size, elastic and private-label details before sampling.' },
       { slug: 'silk-vs-satin-scrunchies', title: 'Silk vs Satin Scrunchies', text: 'Compare fiber, feel, care requirements and price positioning for a retail range.' },
       { slug: 'how-to-wash-scrunchies', title: 'Scrunchie Washing & Care Guide', text: 'Review finished-product care instructions and record sample changes after washing and drying.' },
       { slug: 'hair-accessories-moq-guide', title: 'Hair Accessories MOQ Guide', text: 'Understand what changes minimum quantities for fabric accessories.' },

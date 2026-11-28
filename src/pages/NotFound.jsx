@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 
 export default function NotFound() {
   useEffect(() => {
-    document.title = 'Page Not Found — WINCOME Hair Accessories';
+    document.title = 'Page Not Found | WINCOME';
     let robots = document.querySelector('meta[name="robots"]');
     if (!robots) {
       robots = document.createElement('meta');

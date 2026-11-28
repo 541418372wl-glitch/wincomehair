@@ -8,6 +8,7 @@ export const selectedProductStyles = {
         "id": "oversized",
         "group": "Scrunchies",
         "title": "Oversized Polyester Scrunchie",
+        "metaDescription": "Compare polyester scrunchies in solid fabric (13–14 cm outer diameter) or a larger satin option (16–18 cm). Production MOQ: 1,500 pcs.",
         "tag": "VOLUME & TEXTURE",
         "alt": "Solid-color oversized scrunchies arranged on a light background",
         "intro": "A gathered silhouette in solid colors, with regular fabric and larger satin options.",
@@ -47,6 +48,7 @@ export const selectedProductStyles = {
         "id": "silk",
         "group": "Scrunchies",
         "title": "Mulberry Silk Scrunchie",
+        "metaDescription": "Choose a 100% mulberry silk scrunchie in 2, 4, 6 or 8 cm widths, with respective outer diameters of about 6, 8, 12 or 16 cm. Production MOQ: 1,500 pcs.",
         "tag": "SILK & SIZE CHOICE",
         "alt": "Mulberry silk scrunchies in a selection of soft and neutral colors",
         "intro": "Mulberry silk with an elastic inner band, offered in four listed width options.",
@@ -94,6 +96,7 @@ export const selectedProductStyles = {
         "id": "rhinestone",
         "group": "Scrunchies",
         "title": "Rhinestone Satin Scrunchie",
+        "metaDescription": "Source a hot-fix rhinestone scrunchie in 100% polyester satin, with a 5 cm band and approx. 12–14 cm outer diameter. Production MOQ: 1,500 pcs.",
         "tag": "SATIN & SHIMMER",
         "alt": "Champagne-colored polyester satin scrunchie with rhinestone decoration on a plate",
         "intro": "Polyester charmeuse satin with hot-fix rhinestones for a decorative finish.",
@@ -129,6 +132,7 @@ export const selectedProductStyles = {
         "id": "ruched",
         "group": "Fabric headbands",
         "title": "Ruched Wide Fabric Headband",
+        "metaDescription": "Compare a wide ruched fabric headband with soft gathers and an elastic construction. Listed flat size: 24×14 cm. Production MOQ: 1,000 pcs.",
         "tag": "SOFT FABRIC · GATHERED SHAPE",
         "alt": "Black ruched fabric headband worn across the forehead, alongside black, white and grey styles",
         "intro": "A wide, gathered fabric design with an elastic construction and a soft draped appearance.",
@@ -152,6 +156,7 @@ export const selectedProductStyles = {
         "id": "stretch",
         "group": "Fabric headbands",
         "title": "Solid Stretch Fabric Headband",
+        "metaDescription": "Source a solid nylon-and-spandex headband with a fabric-covered black elastic inner band. Confirm color and stretch on samples. Production MOQ: 1,000 pcs.",
         "tag": "SOLID COLOR · ELASTIC INNER BAND",
         "alt": "Blue soft fabric headband with a black elastic joining section on a white background",
         "intro": "A solid-color nylon-and-spandex fabric headband with a black elastic inner band.",
@@ -190,6 +195,7 @@ selectedProductStyles['hair-claw-clips'] = {
   items: [
     {
       id: 'crossedClaw', group: 'Claw clips', title: 'Long Crossed Acrylic Claw Clip',
+      metaDescription: 'Wholesale 13×4×5 cm long crossed acrylic claw clip (16 g, 9 stock colors). Stock MOQ: 500 pcs per style per color. Logo and packaging quoted separately.',
       tag: 'LONG SHAPE · CROSSED DESIGN',
       alt: 'Clear acrylic claw clip with a long curved crossed design on a white background',
       intro: 'A long acrylic claw clip with a curved, crossed silhouette.',
@@ -201,6 +207,7 @@ selectedProductStyles['hair-claw-clips'] = {
     },
     {
       id: 'roundedClaw', group: 'Claw clips', title: 'Medium Rounded PC Claw Clip',
+      metaDescription: 'Source a rounded 9.5×5×4 cm polycarbonate (PC) claw clip, 23 g, in three translucent stock colors. Stock MOQ: 500 pcs per style per color.',
       tag: 'MEDIUM SIZE · ROUNDED PROFILE',
       alt: 'Transparent blue rounded polycarbonate claw clip on a light background',
       intro: 'A medium claw clip in PC (polycarbonate), with a rounded shell and rounded teeth.',
@@ -212,6 +219,7 @@ selectedProductStyles['hair-claw-clips'] = {
     },
     {
       id: 'openworkClaw', group: 'Claw clips', title: 'Openwork ABS Claw Clip',
+      metaDescription: 'Compare an 11×7×5.5 cm openwork ABS claw clip, 34 g, in seven stock colors. Stock MOQ: 500 pcs per style per color. Ask for a bulk quote and sample terms.',
       tag: 'OPENWORK SHAPE · ARCHED PROFILE',
       alt: 'Red ABS claw clip with an arched openwork design on a white background',
       intro: 'An ABS claw clip with an arched openwork silhouette, shown in red.',
@@ -230,6 +238,7 @@ selectedProductStyles['hair-bows'] = {
   items: [
     {
       id: 'texturedBow', group: 'Hair bows', title: 'Textured Long-Tail Bow Barrette',
+      metaDescription: 'Source a textured fabric bow with approx. 15×25 cm overall bow dimensions including tails and a spring barrette. Production MOQ: 1,500 pcs.',
       tag: 'TEXTURED FABRIC · LONG TAILS',
       alt: 'Khaki textured fabric bow with two long tails on a white background',
       intro: 'A textured fabric bow with long tails and a spring-barrette fastening.',
@@ -240,6 +249,7 @@ selectedProductStyles['hair-bows'] = {
     },
     {
       id: 'velvetBow', group: 'Hair bows', title: 'Long-Tail Velvet Bow Hair Clip',
+      metaDescription: 'Choose a long-tail polyester velvet bow with a duckbill fastening. Compare the red and black options for your range. Production MOQ: 1,500 pcs.',
       tag: 'VELVET FINISH · LONG TAILS',
       alt: 'Plain red velvet bow hair clip with long tails on a white background',
       intro: 'A polyester velvet bow with long tails and a duckbill clip, shown in red.',
@@ -249,6 +259,7 @@ selectedProductStyles['hair-bows'] = {
     },
     {
       id: 'layeredBow', group: 'Hair bows', title: 'Double-Layer Short-Tail Bow Hair Clip',
+      metaDescription: 'Source a double-layer fabric bow with compact short tails and a duckbill clip. Check the folded loop profile on a sample. Production MOQ: 1,500 pcs.',
       tag: 'LAYERED LOOPS · SHORT TAILS',
       alt: 'Black double-layer fabric bow hair clip held against a white background',
       intro: 'A double-layer fabric bow with short tails and a duckbill clip.',

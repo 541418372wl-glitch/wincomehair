@@ -100,6 +100,13 @@ function ProcurementCard({ card }) {
 
 function renderSection(s, i) {
   switch (s.t) {
+    case 'direct-answer':
+      return (
+        <section key={i} className="mb-8 border border-bronze/10 bg-sand/40 p-6">
+          <h2 className="text-display-md text-navy mb-3">{s.title}</h2>
+          <p className="text-bronze/80 leading-relaxed">{parseLinks(s.x)}</p>
+        </section>
+      );
     case 'h2':
       return <h2 key={i} className="text-display-md text-navy mt-12 mb-4 first:mt-0">{s.x}</h2>;
     case 'h3':
@@ -131,7 +138,7 @@ function renderSection(s, i) {
           <table className="w-full text-sm">
             <thead>
               <tr className="bg-navy text-white">
-                {s.head.map((h, j) => <th key={j} className="text-left font-medium px-5 py-4 whitespace-nowrap">{h}</th>)}
+                {s.head.map((h, j) => <th key={j} scope="col" className="text-left font-medium px-5 py-4 whitespace-nowrap">{h}</th>)}
               </tr>
             </thead>
             <tbody>
