@@ -53,11 +53,11 @@ try {
   assert.equal(scrollCalls.length, 4, 'replacement navigation starts at the top');
   app.navigate(-1); await flush();
   assert.equal(scrollCalls.length, 4, 'back navigation is left to browser restoration');
-  for (const route of ['/products/claw-acetate/invalid', '/products/category/hair-claw-clips/invalid', '/blog/unknown']) assert.equal(app.getSeoMeta(route), undefined);
+  for (const route of ['/products/claw-acetate/invalid', '/products/category/hair-claw-clips/invalid', '/blog/unknown', '/solutions/unknown', '/solutions/constructor', '/solutions/hair-salons/invalid']) assert.equal(app.getSeoMeta(route), undefined);
 
   // The host serves directory-style URLs too. Rendering a valid route with a
   // trailing slash must retain indexable metadata and its unsuffixed canonical.
-  for (const route of ['/products', '/contact', '/products/claw-acetate', '/products/category/hair-claw-clips', '/blog/' + articles[0].slug]) {
+  for (const route of ['/products', '/contact', '/products/claw-acetate', '/products/category/hair-claw-clips', '/solutions/hair-salons', '/blog/' + articles[0].slug]) {
     app.navigate(route + '/'); await flush();
     assert.match(meta('robots'), /^index/, 'Valid trailing-slash route must remain indexable: ' + route);
     assert.equal(canonical(), 'https://wincomehair.com' + route);

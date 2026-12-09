@@ -52,6 +52,24 @@
       "datePublished": "2026-11-28",
       "inLanguage": "en",
       "publisher": { "@id": "https://wincomehair.com/#organization" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://wincomehair.com/blog/custom-hair-bows-wholesale-buyer-guide#article",
+      "url": "https://wincomehair.com/blog/custom-hair-bows-wholesale-buyer-guide",
+      "headline": "Custom Hair Bows Wholesale Guide: Ribbon Fabrics, Clip Bases, Sizes & MOQ",
+      "datePublished": "2026-12-09",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://wincomehair.com/#organization" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://wincomehair.com/blog/wholesale-hair-clips-barrettes-oem-guide#article",
+      "url": "https://wincomehair.com/blog/wholesale-hair-clips-barrettes-oem-guide",
+      "headline": "Wholesale Hair Barrettes & Snap Clips OEM Guide: Closures, Plating, MOQ & QC",
+      "datePublished": "2026-12-09",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://wincomehair.com/#organization" }
     }
   ]
 }

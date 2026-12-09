@@ -6,6 +6,7 @@ import { scrunchieFitArticle } from './scrunchieFitArticle.js';
 import { redditArticles } from './redditArticles.js';
 import { redditTrendArticles } from './redditTrendArticles.js';
 import { wholesaleSourcingArticles } from './wholesaleSourcingArticles.js';
+import { pr66SourcingArticles } from './pr66SourcingArticles.js';
 
 const SOURCE_SETS = {
   sourcing: [
@@ -60,6 +61,7 @@ const SOURCE_SETS = {
 
 export const articles = [
   ...wholesaleSourcingArticles,
+  ...pr66SourcingArticles,
   scrunchieCareArticle,
   scrunchieFitArticle,
   ...redditTrendArticles,
@@ -217,7 +219,7 @@ export const articles = [
     title: 'Do Claw Clips Damage Hair? Dents, Breakage & How to Wear Them Safely',
     seoTitle: 'Do Claw Clips Damage Hair? Causes, Breakage Prevention & Safer Use | Wincome',
     date: '2026-08-04',
-    updatedDate: '2026-11-28',
+    updatedDate: '2026-12-09',
     category: 'Hair Care',
     readTime: '8 min read',
     image: '/assets/images/blog-do-claw-clips-damage.webp',
@@ -234,9 +236,10 @@ export const articles = [
       text: 'Compare the listed dimensions, materials and unit weights of three selected styles. Maximum opening, effective gripping length and tooth spacing are not yet available; evaluate fit on samples.',
       note: 'Stock orders for these three styles start at 500 pieces per style per color. Share your quantities, packaging and destination for a quote. Custom logos and packaging are quoted separately. A new mold requires a higher minimum agreed for the design.',
       links: [
-        { label: 'Compare Three Claw Clips', to: '/products/category/hair-claw-clips#selected-styles' },
+        { label: 'Compare the Three Stock Claw Clips', to: '/products/category/hair-claw-clips#selected-styles' },
+        { label: 'Read the Stock and Custom Logo Claw Clip Guide', to: '/blog/bulk-claw-clips-with-custom-logo-guide' },
         { label: 'Review Custom Clip Development', to: '/customization#claw-clips-barrettes' },
-        { label: 'Request a Style-Specific Quote', to: '/contact' },
+        { label: 'Request a Claw Clip Sample Quote', to: '/contact?category=hair-claw-clips#stock-inquiry' },
       ],
     },
     sections: [

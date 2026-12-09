@@ -1,13 +1,14 @@
 export const scrunchieFitArticle = {
   "slug": "scrunchie-too-loose-too-tight",
   "title": "Why Your Scrunchie Is Too Loose or Too Tight: Fit, Size & Elastic Explained",
-  "seoTitle": "Scrunchie Too Loose or Too Tight? Size & Elastic Guide",
+  "seoTitle": "Scrunchie Too Loose or Too Tight? 2-Wrap vs 3-Wrap Size & Elastic Fix",
   "date": "2026-09-27",
+  "updatedDate": "2026-12-09",
   "category": "Fit & Sourcing Guide",
   "readTime": "7 min read",
   "image": "/assets/images/product-scrunchie-velvet.webp",
   "excerpt": "Two wraps feel loose but three feel tight? Separate fabric size from elastic fit, compare finished samples and write a clearer sampling brief.",
-  "metaDescription": "Scrunchie loose at two wraps and tight at three? Compare fit, elastic tension and recovery, with a practical sample checklist for buyers and brands.",
+  "metaDescription": "Find out why two wraps slip and three pinch. Compare diameter, elastic tension and recovery, then use the buyer checklist to brief custom scrunchie samples.",
   "keywords": [
     "scrunchie too loose",
     "scrunchie too tight",
@@ -42,6 +43,16 @@ export const scrunchieFitArticle = {
       "url": "https://www.aad.org/public/diseases/hair-loss/causes/hairstyles"
     }
   ],
+  "procurementCard": {
+    "title": "Plan Scrunchie Samples Around Elastic Fit",
+    "text": "Set the outer fabric diameter and relaxed elastic loop size separately. Compare two- and three-wrap fit, pull and recovery on samples for the hairstyle your buyer wants.",
+    "note": "Custom scrunchie production starts at 1,500 pieces. Physical sampling takes about 15 days. Confirm color splits and the bulk schedule in writing.",
+    "links": [
+      { "label": "Browse Wholesale Scrunchies", "to": "/products/category/scrunchies" },
+      { "label": "Read the Private-Label Scrunchie Guide", "to": "/blog/wholesale-scrunchies-private-label-guide" },
+      { "label": "Request a Scrunchie Sample Quote", "to": "/contact?category=scrunchies#stock-inquiry" }
+    ]
+  },
   "sections": [
     {
       "t": "p",

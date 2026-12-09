@@ -304,7 +304,7 @@ export default function BlogPost() {
           <p className="section-label !text-champagne">Start Your Project</p>
           <h2 className="text-display-md mb-4">Ready to Talk to a <span className="text-champagne italic font-light">Factory Directly?</span></h2>
           <p className="text-white/60 text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
-            Free design mockup and factory-direct quote within 24 hours. Production MOQs vary by category; samples and in-stock items may be available below the custom minimum.
+            Share your product, quantities by color, logo and packaging requirements for a quote. Production minimums vary by category. Ask about the sample plan and availability for your selection.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <a
@@ -318,7 +318,7 @@ export default function BlogPost() {
               Chat on WhatsApp <span className="ml-1">→</span>
             </a>
             <Link to="/contact" className="btn-gold">
-              Request a Free Quote <span className="ml-1">→</span>
+              Request a Quote <span className="ml-1">→</span>
             </Link>
           </div>
         </div>

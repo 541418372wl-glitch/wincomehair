@@ -4,6 +4,8 @@ import path from 'node:path';
 import { JSDOM } from 'jsdom';
 import { selectedProducts, selectedProductPath } from '../src/data/selectedProductStyles.js';
 import { products as catalogProducts } from '../src/data/productCatalog.js';
+import { industrySolutions } from '../src/data/industrySolutions.js';
+import { WHATSAPP_NUMBER } from '../src/lib/whatsapp.js';
 
 const origin = 'https://wincomehair.com';
 const dist = path.resolve('dist');
@@ -24,6 +26,7 @@ for (const redirect of redirects) {
 }
 const titles = new Set();
 const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'));
+const buyerRoutes = new Map(Object.values(industrySolutions).map(solution => [solution.path, solution]));
 let links = 0;
 for (const route of routes) {
   const file = path.join(dist, route, 'index.html');
@@ -37,14 +40,19 @@ for (const route of routes) {
   if ([...doc.head.querySelectorAll('script[src]')].some(script => new URL(script.src).origin !== origin && !script.async && !script.defer && script.type !== 'module')) failures.push(route + ': blocking external script');
   if (doc.querySelectorAll('h1').length !== 1) failures.push(route + ': expected one H1');
   if (doc.querySelector('link[rel="canonical"]')?.href !== origin + route) failures.push(route + ': canonical mismatch');
+  const schema = [];
   for (const node of doc.querySelectorAll('script[type="application/ld+json"]')) {
-    try { JSON.parse(node.textContent); } catch { failures.push(route + ': invalid JSON-LD'); }
+    try {
+      const block = JSON.parse(node.textContent);
+      schema.push(...(block['@graph'] || [block]));
+    } catch { failures.push(route + ': invalid JSON-LD'); }
   }
   for (const img of doc.querySelectorAll('img')) if (!img.hasAttribute('alt')) failures.push(route + ': image lacks alt');
   const inquiryProduct = [...selectedProducts.map(product => product.slug), ...catalogProducts.map(product => product.id)]
     .find(slug => route === `/products/${slug}`);
   const article = route.startsWith('/blog/');
-  const routeModule = inquiryProduct ? 'ProductDetail' : article ? 'BlogPost' : route === '/contact' ? 'SelectedContactRoute' : null;
+  const solution = buyerRoutes.get(route);
+  const routeModule = inquiryProduct ? 'ProductDetail' : article ? 'BlogPost' : solution ? 'IndustrySolution' : route === '/contact' ? 'SelectedContactRoute' : null;
   if (routeModule) {
     const entry = manifest['src/pages/' + routeModule + '.jsx'];
     if (!entry || !doc.head.querySelector(`link[rel="modulepreload"][href="/${entry.file}"]`)) failures.push(route + ': route chunk missing from head');
@@ -57,6 +65,21 @@ for (const route of routes) {
       || preloads[0].getAttribute('imagesrcset') !== source.getAttribute('srcset')
       || preloads[0].getAttribute('imagesizes') !== source.getAttribute('sizes')) failures.push(route + ': hero and responsive preload must match');
   } else if (preloads.length !== (route === '/' ? 1 : 0)) failures.push(route + ': unexpected number of image preloads');
+  if (solution) {
+    const quote = `/contact?category=${solution.inquiryCategory}#stock-inquiry`;
+    const page = schema.find(item => item['@type'] === 'WebPage' && item.url === origin + route);
+    const faq = schema.find(item => item['@type'] === 'FAQPage');
+    const details = [...doc.querySelectorAll('main details')];
+    const chat = doc.querySelector('main a[data-analytics-location="solution_inquiry"]');
+    const whatsapp = chat ? new URL(chat.href) : null;
+    if (doc.querySelector('h1')?.textContent.trim() !== solution.title || title !== solution.seoTitle) failures.push(route + ': buyer page heading or title changed');
+    if (!doc.querySelector(`main a[href="${quote}"]`) || whatsapp?.origin !== 'https://api.whatsapp.com' || whatsapp.searchParams.get('phone') !== WHATSAPP_NUMBER) failures.push(route + ': buyer page inquiry links missing');
+    if (page?.publisher?.['@id'] !== origin + '/#organization' || page?.isPartOf?.['@id'] !== origin + '/#website') failures.push(route + ': buyer page entity references missing');
+    if (faq?.mainEntity?.length !== details.length || details.length < 3 || details.length > 4 || details.some((detail, index) => (
+      detail.querySelector('summary span')?.textContent !== faq.mainEntity[index].name
+      || detail.querySelector('p')?.textContent !== faq.mainEntity[index].acceptedAnswer?.text
+    ))) failures.push(route + ': buyer page FAQ must match its visible questions and answers');
+  }
   if (inquiryProduct) {
     const allProducts = [...selectedProducts.map(product => ({ id: product.slug, category: product.category })), ...catalogProducts];
     const category = allProducts.find(product => product.id === inquiryProduct)?.category;

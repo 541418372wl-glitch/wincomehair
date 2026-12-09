@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
 import { ORGANIZATION_ID, SITE, WEBSITE_ID } from '../components/SEO';
+import BuyerSourcingResources from '../components/BuyerSourcingResources';
+import BuyerTypeLinks from '../components/BuyerTypeLinks';
 
 const orderFacts = [
-  { label: 'Quote response', value: 'Within 24 hours', note: 'Based on a complete product brief' },
+  { label: 'Quotation', value: 'By project', note: 'Based on a complete product brief' },
   { label: 'Physical sample', value: 'About 15 days', note: 'Before bulk production; shipping is separate' },
   { label: 'Bulk production', value: 'Confirm separately', note: 'Based on specifications, quantity and packaging' },
   { label: 'Custom MOQ', value: 'By category', note: 'Review the product table below' },
@@ -143,6 +145,11 @@ export default function Sourcing() {
           </p>
         </div>
       </section>
+
+      <div className="container-site section-gap">
+        <BuyerSourcingResources className="mb-24" />
+        <BuyerTypeLinks />
+      </div>
 
       <section className="container-site section-gap">
         <p className="section-label">From Brief to Shipment</p>

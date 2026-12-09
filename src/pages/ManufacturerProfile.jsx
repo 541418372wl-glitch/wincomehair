@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import BuyerTypeLinks from '../components/BuyerTypeLinks';
 import {
   ORGANIZATION_ID,
   ORGANIZATION_SCHEMA,
@@ -150,6 +151,10 @@ export default function ManufacturerProfile() {
           ))}
         </div>
       </section>
+
+      <div className="container-site section-gap">
+        <BuyerTypeLinks />
+      </div>
 
       <section className="bg-navy text-white">
         <div className="container-site section-gap">

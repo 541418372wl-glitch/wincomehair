@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { waLink } from '../lib/whatsapp';
 import { openConsentPreferences } from '../lib/analytics';
+import { industrySolutions } from '../data/industrySolutions';
 
 const footerLinks = {
   Products: [
@@ -55,6 +56,19 @@ export default function Footer() {
             </div>
           ))}
         </div>
+
+        <nav aria-label="Buyer solutions" className="mt-10">
+          <h4 className="text-xs font-medium tracking-[0.15em] uppercase text-white/60 mb-4">By Buyer Type</h4>
+          <ul className="flex flex-wrap gap-5">
+            {Object.values(industrySolutions).map(({ path, label }) => (
+              <li key={path}>
+                <Link to={path} className="text-sm text-white/50 hover:text-champagne transition-colors duration-200">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="divider !bg-white/10 my-12" />
 
