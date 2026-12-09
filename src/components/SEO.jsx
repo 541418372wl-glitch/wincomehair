@@ -8,7 +8,8 @@ import { canonicalPath } from '../lib/canonicalPath';
 
 export const SITE = 'https://wincomehair.com';
 export const SITE_NAME = 'WINCOME Hair Accessories';
-export const OG_IMAGE = `${SITE}/og-image.png`;
+export const OG_IMAGE = `${SITE}/logo-512.png`;
+export const OG_IMAGE_ALT = 'WINCOME gold W logo on a navy background';
 export const ORGANIZATION_ID = SITE + '/#organization';
 export const WEBSITE_ID = SITE + '/#website';
 export const SEO_DESCRIPTION_MIN = 105;
@@ -25,6 +26,14 @@ export const ORGANIZATION_SCHEMA = {
   email: 'info@wincomehair.com',
   telephone: '+86-156-5801-3186',
   areaServed: 'Worldwide',
+  sameAs: [
+    'https://www.linkedin.com/company/wincome-hair-accessories/',
+    'https://www.facebook.com/61596749049723/',
+    'https://www.pinterest.com/541418372wl/',
+    'https://www.trustpilot.com/review/wincomehair.com',
+    'https://www.crunchbase.com/organization/wincome-hair-accessories',
+    'https://www.brownbook.net/business/56193163/wincome-hair-accessories',
+  ],
   knowsAbout: [
     'Custom hair accessories manufacturing',
     'Private-label hair accessories',
@@ -162,6 +171,7 @@ export function getSeoMeta(pathname) {
         title: `${(article.seoTitle || article.title).replace(BRAND_SUFFIX, '')} | WINCOME`,
         description: buildArticleDescription(article),
         image: `${SITE}${article.image}`,
+        imageAlt: article.imageAlt,
         type: 'article',
         publishedTime: article.date,
         modifiedTime: article.updatedDate || article.date,
@@ -175,7 +185,14 @@ export function getSeoMeta(pathname) {
     const [, , segment, categorySlug] = pathname.split('/');
     if (segment === 'category') {
       const category = Object.prototype.hasOwnProperty.call(productCategoryMeta, categorySlug) ? productCategoryMeta[categorySlug] : undefined;
-      if (category) meta = { title: category.seoTitle, description: category.description };
+      if (category) {
+        meta = {
+          title: category.seoTitle,
+          description: category.description,
+          ...(category.image ? { image: `${SITE}${category.image}` } : {}),
+          imageAlt: category.imageAlt,
+        };
+      }
       return meta;
     }
     const id = segment;
@@ -185,6 +202,7 @@ export function getSeoMeta(pathname) {
         title: pm.seoTitle || `Custom ${pm.name} Manufacturer | WINCOME`,
         description: pm.seoDescription,
         ...(pm.image ? { image: `${SITE}${pm.image}` } : {}),
+        imageAlt: pm.imageAlt,
       };
     }
   }
@@ -229,10 +247,10 @@ export default function SEO() {
       document.title = 'Page Not Found | WINCOME';
       setMeta('robots', 'noindex');
       document.querySelector('link[rel="canonical"]')?.remove();
-      for (const name of ['og:title', 'og:description', 'og:url', 'og:image', 'og:type', 'article:published_time', 'article:modified_time', 'article:section']) {
+      for (const name of ['og:title', 'og:description', 'og:url', 'og:image', 'og:image:alt', 'og:type', 'article:published_time', 'article:modified_time', 'article:section']) {
         document.querySelector(`meta[property="${name}"]`)?.remove();
       }
-      for (const name of ['description', 'twitter:title', 'twitter:description', 'twitter:image']) {
+      for (const name of ['description', 'twitter:title', 'twitter:description', 'twitter:image', 'twitter:image:alt']) {
         document.querySelector(`meta[name="${name}"]`)?.remove();
       }
       for (const id of ['org-jsonld', 'website-jsonld', 'product-jsonld']) clearScript(id);
@@ -245,6 +263,7 @@ export default function SEO() {
 
     const url = `${SITE}${pathname}`;
     const image = meta.image || OG_IMAGE;
+    const imageAlt = meta.image ? meta.imageAlt : OG_IMAGE_ALT;
 
     // Open Graph
     setMeta('og:title', meta.title, true);
@@ -269,6 +288,14 @@ export default function SEO() {
     setMeta('twitter:title', meta.title);
     setMeta('twitter:description', meta.description);
     setMeta('twitter:image', image);
+
+    if (imageAlt) {
+      setMeta('og:image:alt', imageAlt, true);
+      setMeta('twitter:image:alt', imageAlt);
+    } else {
+      document.querySelector('meta[property="og:image:alt"]')?.remove();
+      document.querySelector('meta[name="twitter:image:alt"]')?.remove();
+    }
 
     // Canonical
     let canonical = document.querySelector('link[rel="canonical"]');

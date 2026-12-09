@@ -4,6 +4,7 @@
   "@id": "https://wincomehair.com/#organization",
   "name": "WINCOME Hair Accessories",
   "url": "https://wincomehair.com",
+  "logo": "https://wincomehair.com/logo-192.png",
   "description": "Custom hair accessories manufacturer specializing in hair clips, claw clips, headbands, scrunchies, and private-label collections with category-specific production MOQs.",
   "address": {
     "@type": "PostalAddress",
@@ -12,11 +13,18 @@
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "sales",
-    "telephone": "+86-15658013186",
+    "telephone": "+86-156-5801-3186",
     "email": "info@wincomehair.com",
     "availableLanguage": ["English", "Chinese"]
   },
-  "sameAs": [],
+  "sameAs": [
+    "https://www.linkedin.com/company/wincome-hair-accessories/",
+    "https://www.facebook.com/61596749049723/",
+    "https://www.pinterest.com/541418372wl/",
+    "https://www.trustpilot.com/review/wincomehair.com",
+    "https://www.crunchbase.com/organization/wincome-hair-accessories",
+    "https://www.brownbook.net/business/56193163/wincome-hair-accessories"
+  ],
   "subjectOf": [
     {
       "@type": "Article",

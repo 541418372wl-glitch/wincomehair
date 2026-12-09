@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { responsivePhotoProps } from '../lib/responsivePhotos';
 import { Link } from 'react-router-dom';
 import { products as catalogProducts, productCategories } from '../data/productCatalog';
+import { productMeta } from '../data/productMeta';
 import { selectedProducts } from '../data/selectedProductStyles';
 
 const categoryLabels = {
@@ -27,6 +28,7 @@ const allProducts = [
   ...catalogProducts,
 ].map(product => ({
   ...product,
+  alt: productMeta[product.id]?.imageAlt || product.alt || product.name,
   category: categoryLabels[product.category],
 }));
 
@@ -109,7 +111,7 @@ export default function Products() {
               className="group bg-white overflow-hidden border border-bronze/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
               <div className="aspect-square overflow-hidden">
-                <img src={product.image} {...responsivePhotoProps(product.image)} alt={product.alt || product.name} width={product.imageWidth} height={product.imageHeight} loading="lazy" className={`w-full h-full ${product.selectedStyle ? 'object-contain' : 'object-cover'} transition-transform duration-700 group-hover:scale-105`} />
+                <img src={product.image} {...responsivePhotoProps(product.image)} alt={product.alt} width={product.imageWidth} height={product.imageHeight} loading="lazy" className={`w-full h-full ${product.selectedStyle ? 'object-contain' : 'object-cover'} transition-transform duration-700 group-hover:scale-105`} />
               </div>
               <div className="p-6">
                 <p className="text-[10px] tracking-wider uppercase text-tan mb-2">{product.category}</p>

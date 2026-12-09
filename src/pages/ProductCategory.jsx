@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { categoryMap, categoryProducts, productCategories } from '../data/productCatalog';
 import { productCategoryContent } from '../data/productCategoryContent';
 import { productCategoryMeta } from '../data/productCategoryMeta';
+import { productMeta } from '../data/productMeta';
 import { ORGANIZATION_ID, SITE, WEBSITE_ID } from '../components/SEO';
 import SelectedProductStyles from '../components/SelectedProductStyles';
 import BowSourcingGuide from '../components/BowSourcingGuide';
@@ -16,7 +17,7 @@ function ProductCard({ product }) {
       <div className="aspect-square overflow-hidden bg-sand">
         <img
           src={product.image}
-          alt={product.name}
+          alt={productMeta[product.id]?.imageAlt || product.name}
           loading="lazy"
           decoding="async"
           width="1024"

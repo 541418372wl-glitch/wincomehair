@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { build } from 'esbuild';
 import { JSDOM } from 'jsdom';
 import { articles } from '../src/data/articles.js';
+import { productCategoryMeta } from '../src/data/productCategoryMeta.js';
+import { productMeta } from '../src/data/productMeta.js';
 
 const dom = new JSDOM('<!doctype html><html><head></head><body><div id="root"></div></body></html>', { url: 'https://wincomehair.com/', pretendToBeVisual: true });
 globalThis.window = dom.window;
@@ -22,12 +24,15 @@ const bundle = await build({
 const app = await import('data:text/javascript;base64,' + Buffer.from(bundle.outputFiles[0].text).toString('base64'));
 const flush = () => new Promise(resolve => setTimeout(resolve, 50));
 const meta = name => document.querySelector('meta[name="' + name + '"]')?.content;
+const og = property => document.querySelector('meta[property="' + property + '"]')?.content;
 const canonical = () => document.querySelector('link[rel="canonical"]')?.href;
 try {
   app.mount(); await flush();
   assert.equal(scrollCalls.length, 0, 'initial history load does not reset scrolling');
   assert.match(meta('robots'), /^index/);
   assert.equal(canonical(), 'https://wincomehair.com/');
+  assert.equal(og('og:image'), 'https://wincomehair.com/logo-512.png');
+  assert.ok(og('og:image:alt'));
   app.navigate('/blog/' + articles[0].slug); await flush();
   assert.deepEqual(scrollCalls.at(-1), { top: 0, left: 0, behavior: 'instant' });
   assert.equal(scrollCalls.length, 1);
@@ -59,9 +64,21 @@ try {
     assert.equal(document.querySelector('meta[property="og:url"]').content, canonical());
     assert.deepEqual(app.getSeoMeta(route + '/'), app.getSeoMeta(route));
   }
+  for (const [route, share] of [
+    ['/products/claw-acetate', productMeta['claw-acetate']],
+    ['/products/category/scrunchies', productCategoryMeta.scrunchies],
+  ]) {
+    app.navigate(route); await flush();
+    assert.equal(og('og:image'), `https://wincomehair.com${share.image}`);
+    assert.equal(meta('twitter:image'), og('og:image'));
+    assert.equal(og('og:image:alt'), share.imageAlt);
+    assert.equal(meta('twitter:image:alt'), share.imageAlt);
+  }
   app.navigate('/products/not-a-product/'); await flush();
   assert.equal(meta('robots'), 'noindex', 'Normalization must not make unknown routes indexable');
   assert.equal(canonical(), undefined);
+  assert.equal(og('og:image:alt'), undefined);
+  assert.equal(meta('twitter:image:alt'), undefined);
   app.unmount();
   app.mountBlog('/blog/' + articles[0].slug + '/'); await flush();
   assert.match(meta('robots'), /^index/);
