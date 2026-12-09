@@ -1,4 +1,5 @@
 import { products } from './productCatalog.js';
+import { productMeta } from './productMeta.js';
 import { selectedProducts } from './selectedProductStyles.js';
 
 const navigationProducts = [
@@ -16,7 +17,7 @@ const navigationProducts = [
     name: product.name,
     category: product.category,
     image: product.image,
-    alt: product.name,
+    alt: productMeta[product.id]?.imageAlt || product.name,
     imageWidth: 1024,
     imageHeight: 1024,
   })),

@@ -1,7 +1,7 @@
 import { renderStream } from './lib/render-stream.js';
 import { StaticRouter } from 'react-router-dom';
 import { AppContent } from './App';
-import { getSeoMeta, OG_IMAGE, ORGANIZATION_SCHEMA, SITE, SITE_NAME, WEBSITE_SCHEMA } from './components/SEO';
+import { getSeoMeta, OG_IMAGE, OG_IMAGE_ALT, ORGANIZATION_SCHEMA, SITE, SITE_NAME, WEBSITE_SCHEMA } from './components/SEO';
 import { products } from './data/productCatalog';
 import { findSelectedProduct } from './data/selectedProductStyles';
 import { articles } from 'virtual:article-summaries';
@@ -27,6 +27,7 @@ function buildHead(pathname) {
 
   const url = `${SITE}${pathname}`;
   const image = meta.image || OG_IMAGE;
+  const imageAlt = meta.image ? meta.imageAlt : OG_IMAGE_ALT;
   const tags = [
     `<title>${escapeHtml(meta.title)}</title>`,
     `<meta name="description" content="${escapeHtml(meta.description)}">`,
@@ -42,6 +43,13 @@ function buildHead(pathname) {
     `<meta name="twitter:description" content="${escapeHtml(meta.description)}">`,
     `<meta name="twitter:image" content="${escapeHtml(image)}">`,
   ];
+
+  if (imageAlt) {
+    tags.push(
+      `<meta property="og:image:alt" content="${escapeHtml(imageAlt)}">`,
+      `<meta name="twitter:image:alt" content="${escapeHtml(imageAlt)}">`,
+    );
+  }
 
   if (meta.type === 'article') {
     tags.push(

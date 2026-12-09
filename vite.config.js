@@ -9,7 +9,7 @@ import { articles } from './src/data/articles.js';
 function articleSummaries(buildingSsr) {
   const id = 'virtual:article-summaries';
   const resolvedId = '\0' + id;
-  const keys = ['slug', 'title', 'seoTitle', 'metaDescription', 'image', 'date', 'updatedDate', 'category', 'readTime', 'excerpt'];
+  const keys = ['slug', 'title', 'seoTitle', 'metaDescription', 'image', 'imageAlt', 'date', 'updatedDate', 'category', 'readTime', 'excerpt'];
   return {
     name: 'article-summaries',
     resolveId(source) { if (source === id) return resolvedId; },

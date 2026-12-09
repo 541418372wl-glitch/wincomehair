@@ -2,6 +2,7 @@ import { useParams, Link } from 'react-router-dom';
 import { productQuoteWhatsAppUrl } from '../lib/whatsapp';
 import { trackProductInquiry } from '../lib/analytics';
 import { products as catalogProducts, categoryMap } from '../data/productCatalog';
+import { productMeta } from '../data/productMeta';
 import { findSelectedProduct } from '../data/selectedProductStyles';
 import SelectedProductDetail from './SelectedProductDetail';
 import RelatedProducts from '../components/RelatedProducts';
@@ -446,7 +447,7 @@ export default function ProductDetail() {
           <div className="aspect-square overflow-hidden border border-bronze/10">
             <OptimizedProductImage
               image={product.image}
-              alt={product.name}
+              alt={productMeta[id]?.imageAlt || product.name}
               priority
               pictureClassName="block w-full h-full"
               className="w-full h-full object-cover"
