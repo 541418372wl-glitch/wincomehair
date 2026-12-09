@@ -140,6 +140,7 @@ export const productCategoryContent = {
       { title: 'Events & gifting', text: 'Pair premium satin constructions with branded cards, pouches or presentation boxes.' },
     ],
     relatedGuides: [
+      { slug: 'custom-hair-bows-wholesale-buyer-guide', title: 'Custom Hair Bows Wholesale Guide', text: 'Specify ribbon, clip bases, finished dimensions and packaging before sampling.' },
       { slug: 'hair-bows-for-adults-style-guide', title: 'Hair Bows for Adults', text: 'Use proportion, fabric and placement to create a polished adult collection.' },
       { slug: 'private-label-hair-accessories-guide', title: 'Private-Label Hair Accessories Guide', text: 'Structure branding, samples and packaging before production.' },
       { slug: 'hair-accessories-moq-guide', title: 'Hair Accessories MOQ Guide', text: 'See how ribbon, hardware and branding affect order minimums.' },
@@ -172,6 +173,7 @@ export const productCategoryContent = {
       { title: 'Wholesalers & retailers', text: 'Balance accessible snap clips with premium barrettes across multiple price points.' },
     ],
     relatedGuides: [
+      { slug: 'wholesale-hair-clips-barrettes-oem-guide', title: 'Wholesale Hair Barrettes & Snap Clips OEM Guide', text: 'Compare closure fit, plating and the sample checks to put in a barrette brief.' },
       { slug: 'private-label-hair-accessories-guide', title: 'Private-Label Hair Accessories Guide', text: 'Prepare branding, samples and packaging before ordering.' },
     ],
   },

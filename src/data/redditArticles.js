@@ -5,19 +5,30 @@ export const redditArticles = [
   {
     slug: 'best-claw-clips-fine-thin-hair',
     title: 'Best Claw Clips for Fine, Thin Hair: Why They Slip and What Actually Holds',
-    seoTitle: 'Claw Clips for Fine, Thin Hair: What Actually Holds',
+    seoTitle: 'Best Claw Clips for Fine, Thin Hair: Sizes, Teeth & Grip Guide',
     date: '2026-08-12',
+    updatedDate: '2026-12-09',
     category: 'Buying Guide',
     readTime: '8 min read',
     image: '/images/blog/claw-clips-fine-thin-hair.webp',
     excerpt: 'A practical guide to lightweight clips, tooth patterns, grip surfaces and sizing for fine or silky hair, plus a test checklist for buyers and brands.',
-    metaDescription: 'Choose claw clips for fine, thin or silky hair by weight, tooth pattern, grip and size. Learn why clips slip and what buyers should test before ordering.',
+    metaDescription: 'Why do claw clips slip in fine, thin hair? Compare size, tooth spacing and grip, then use the buyer checklist to assess fit and hold on physical samples.',
     keywords: ['best claw clips for fine hair', 'claw clips for thin hair', 'claw clip keeps slipping', 'lightweight hair claw clip'],
     sources: [
       { label: 'r/finehair: attractive clips that do not hold fine hair', url: 'https://www.reddit.com/r/finehair/comments/1skdkq3/gen_z_styled_latest_claw_clips_would_you_wear_it/' },
       { label: 'r/finethinhair: heavy clips falling from fine, thin hair', url: 'https://www.reddit.com/r/finethinhair/comments/1k0n8yr/claw_clips_are_too_heavy_and_fall_out_of_my_hair/' },
       { label: 'r/finehair: size and double-tooth suggestions for fine hair', url: 'https://www.reddit.com/r/finehair/comments/1qv2sdq/fine_hair_claw_clips/' },
     ],
+    procurementCard: {
+      title: 'Choose Claw Clip Samples for a Fine-Hair Range',
+      text: 'Shortlist shapes and weights for the hairstyle you want to hold. Compare the three stock styles, then inspect tooth spacing, jaw opening and retention on physical samples.',
+      note: 'These three stock styles start at 500 pieces per style per color. Custom logos and packaging are quoted separately.',
+      links: [
+        { label: 'Browse Wholesale Claw Clips', to: '/products/category/hair-claw-clips' },
+        { label: 'Compare the Three Stock Claw Clips', to: '/products/category/hair-claw-clips#selected-styles' },
+        { label: 'Request a Claw Clip Sample Quote', to: '/contact?category=hair-claw-clips#stock-inquiry' },
+      ],
+    },
     sections: [
       { t: 'p', x: 'The best claw clip for fine, thin or very silky hair is usually lightweight, correctly sized and built with more contact points than a standard oversized clip. Look for a small-to-medium body, close tooth spacing, inner or double-row teeth, a balanced spring and a smooth but not glassy contact surface. A bigger or tighter clip is not automatically better: excess weight can pull the style down, while excessive spring pressure can concentrate force on a small area.' },
       { t: 'h2', x: 'Why Claw Clips Slide Out of Fine Hair' },

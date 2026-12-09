@@ -6,6 +6,8 @@ import { productCategories, products } from '../src/data/productCatalog.js';
 import { productCategoryMeta } from '../src/data/productCategoryMeta.js';
 import { productMeta } from '../src/data/productMeta.js';
 import { selectedProducts } from '../src/data/selectedProductStyles.js';
+import { industrySolutions } from '../src/data/industrySolutions.js';
+import { pr66SourcingArticles } from '../src/data/pr66SourcingArticles.js';
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distRoot = path.join(projectRoot, 'dist');
@@ -116,6 +118,9 @@ for (const { slug } of productCategories) {
     'Category share image must represent a product in that category: ' + slug);
   sharePages.set('/products/category/' + slug, meta);
 }
+const buyerRoutes = Object.values(industrySolutions).map(solution => [solution.path, solution]);
+const buyerGuideRoutes = pr66SourcingArticles.map(article => ['/blog/' + article.slug, article]);
+for (const [route, meta] of [...buyerRoutes, ...buyerGuideRoutes]) sharePages.set(route, meta);
 
 for (const [route, { image, imageAlt }] of sharePages) {
   assert.match(image, /^\/assets\/images\/[^?#]+\.(?:webp|png|jpe?g)$/i, 'Share image must be a local non-AVIF asset: ' + route);
@@ -138,6 +143,9 @@ const llmsRoutes = [...llms.matchAll(/https:\/\/wincomehair\.com(\/[^\s)\]]*)?/g
   .map((route) => route.replace(/[.,;:]$/, ''));
 
 assert.ok(llmsRoutes.length >= 20, 'llms.txt should expose primary company, product and buyer-guide URLs');
+for (const [route] of [...buyerRoutes, ...buyerGuideRoutes]) {
+  assert.ok(llmsRoutes.includes(route), 'llms.txt must include the buyer resource: ' + route);
+}
 
 for (const route of new Set(llmsRoutes)) {
   const canonical = site + route;
@@ -161,4 +169,4 @@ assert.ok(!/noindex/i.test(home + manufacturerProfile + sourcing + citedArticle)
 
 console.log('AI discovery checks passed: ' + new Set(llmsRoutes).size + ' llms.txt URLs, '
   + requiredCrawlerTokens.length + ' crawler directives, ' + approvedProfiles.length + ' public entity profiles, '
-  + sharePages.size + ' product and category share images and ' + rendered.size + ' Pinterest claim tags verified');
+  + sharePages.size + ' route-specific share images and ' + rendered.size + ' Pinterest claim tags verified');

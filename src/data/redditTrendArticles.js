@@ -269,7 +269,7 @@ export const redditTrendArticles = [
     title: 'Best Barrettes for Fine, Thin Hair: How to Stop Clips Sliding Out',
     seoTitle: 'Best Barrettes for Fine, Thin Hair: No-Slip Closures, Sizes & Grip Checklist | WINCOME',
     date: '2026-08-13',
-    updatedDate: '2026-11-28',
+    updatedDate: '2026-12-09',
     category: 'Buying Guide',
     readTime: '9 min read',
     image: '/images/blog/barrettes-fine-thin-hair.webp',
@@ -287,6 +287,16 @@ export const redditTrendArticles = [
       { label: 'r/GirlSurvivalGuide: why clips and barrettes slide out', url: 'https://www.reddit.com/r/GirlSurvivalGuide/comments/12re69d/getting_barrettes_or_clips_to_stay_in_my_hair/' },
       { label: 'r/beauty: clips and barrettes for slippery, thin hair', url: 'https://www.reddit.com/r/beauty/comments/1ax09l7/clips_and_barrettes_for_slippery_thin_fine_hair/' },
     ],
+    procurementCard: {
+      title: 'Prepare a Fine-Hair Barrette Sample Brief',
+      text: 'Use the intended hairstyle and hair section to specify the working closure, usable opening, finished weight and contact surface. Compare fit and retention on finished samples.',
+      note: 'Custom clips and barrettes start at 2,000 pieces per design per color. Physical sampling takes about 15 days. Confirm bulk timing in your written quote.',
+      links: [
+        { label: 'Browse Hair Clips and Barrettes', to: '/products/category/hair-clips-barrettes' },
+        { label: 'Read the Barrette and Snap Clip OEM Guide', to: '/blog/wholesale-hair-clips-barrettes-oem-guide' },
+        { label: 'Request a Hair Clip or Barrette Quote', to: '/contact?category=hair-clips-barrettes#stock-inquiry' },
+      ],
+    },
     sections: [
       { t: 'p', x: 'The best barrette for fine, thin or slippery hair is usually small, lightweight and sized so the closure still applies gentle pressure to the hair bundle. Look for a short French barrette or snap clip, a curved base that follows the head, smooth edges and a controlled-grip inner surface. Oversized hardware often slides because the hair does not fill its usable capacity.' },
       { t: 'h2', x: 'Why Barrettes Slide Out of Fine Hair' },

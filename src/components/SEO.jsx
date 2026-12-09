@@ -4,6 +4,7 @@ import { articles } from 'virtual:article-summaries';
 import { productMeta } from '../data/productMeta';
 import { productCategoryMeta } from '../data/productCategoryMeta';
 import { commercialLandingPages } from '../data/commercialLandingPages';
+import { industrySolutions } from '../data/industrySolutions';
 import { canonicalPath } from '../lib/canonicalPath';
 
 export const SITE = 'https://wincomehair.com';
@@ -88,8 +89,8 @@ const pageMeta = {
     description: commercialLandingPages.home.metaDescription,
   },
   '/products': {
-    title: 'Hair Accessories Wholesale Catalog — Bulk Clips, Headbands & Scrunchies | WINCOME',
-    description: 'Browse 40 wholesale hair accessories across claw clips, headbands, scrunchies, bows and barrettes. Compare materials, sizes and MOQs for bulk B2B orders.',
+    title: 'Wholesale Hair Accessories Catalog: 40 Styles & OEM | WINCOME',
+    description: 'Browse 40 wholesale styles. Selected stock claw clips start at 500 per style per color. Custom OEM MOQ: 1,000–2,000 pcs. Physical sampling: about 15 days.',
   },
   '/customization': {
     title: 'OEM/ODM Private Label Hair Accessories & Custom Packaging | WINCOME',
@@ -161,6 +162,18 @@ const BRAND_SUFFIX = /\s*(?:\||—|-)\s*WINCOME(?: Hair(?: Accessories)?)?$/i;
 export function getSeoMeta(pathname) {
   pathname = canonicalPath(pathname);
   let meta = Object.prototype.hasOwnProperty.call(pageMeta, pathname) ? pageMeta[pathname] : undefined;
+
+  if (!meta && /^\/solutions\/[a-z0-9-]+$/.test(pathname)) {
+    const slug = pathname.slice('/solutions/'.length);
+    if (!Object.prototype.hasOwnProperty.call(industrySolutions, slug)) return undefined;
+    const solution = industrySolutions[slug];
+    return {
+      title: solution.seoTitle,
+      description: solution.description,
+      image: `${SITE}${solution.image}`,
+      imageAlt: solution.imageAlt,
+    };
+  }
 
   // Dynamic meta for blog article pages
   if (!meta && /^\/blog\/[^/]+$/.test(pathname)) {

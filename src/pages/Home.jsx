@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { articles } from 'virtual:article-summaries';
 import { commercialLandingPages } from '../data/commercialLandingPages';
 import OptimizedProductImage from '../components/OptimizedProductImage';
+import BuyerTypeLinks from '../components/BuyerTypeLinks';
 
 const productCategories = [
   { name: 'Hair Claw Clips', slug: 'hair-claw-clips', image: '/assets/images/product-claw-butterfly.webp', desc: 'Acetate, metal, butterfly & more' },
@@ -167,6 +168,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <div className="container-site section-gap">
+        <BuyerTypeLinks />
+      </div>
 
       {/* Featured Products */}
       <section className="section-gap bg-sand/50">

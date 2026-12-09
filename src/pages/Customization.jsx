@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
+import BuyerSourcingResources from '../components/BuyerSourcingResources';
+import BuyerTypeLinks from '../components/BuyerTypeLinks';
 
 const capabilities = [
   { title: 'Logo & Branding', icon: 'M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5', desc: 'Discuss laser engraving, foil stamping, metal plates, woven labels or printed ribbon. The suitable method depends on the selected material, construction and logo placement.' },
   { title: 'Color Customization', icon: 'M12 22C6.5 22 2 17.5 2 12S6.5 2 12 2s10 4.5 10 10-4.5 10-10 10z', desc: 'Pantone color matching across all materials. Custom colors for acetate, fabric, metal plating, and embellishments.' },
   { title: 'Material Selection', icon: 'M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7', desc: 'Choose from cellulose acetate, zinc alloy, mulberry silk, premium satin, organic cotton, velvet, and more.' },
   { title: 'Packaging Design', icon: 'M20 12H4m16 0l-4-4m4 4l-4 4', desc: 'Custom packaging from individual cards to luxury gift boxes. Complete unboxing experience design.' },
-  { title: 'Size & Shape', icon: 'M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z', desc: 'Custom dimensions and shapes — standard sizes or bespoke molds for unique designs. Minimum mold fee applies for new shapes.' },
+  { title: 'Size & Shape', icon: 'M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z', desc: 'Discuss custom dimensions and shapes for the selected style. Confirm the need for new tooling, minimums and any fees in the quotation.' },
   { title: 'Quality Assurance', icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z', desc: 'Multi-stage QC inspection at raw material, in-process, and final stages. AQL 2.5 standard with final random inspection reports.' },
 ];
 
@@ -117,6 +119,9 @@ export default function Customization() {
             ))}
           </div>
         </section>
+
+        <BuyerSourcingResources className="mb-24" />
+        <BuyerTypeLinks className="mb-24" />
 
         <section id="headband-fit-options" aria-labelledby="headband-fit-title" className="scroll-mt-28 mb-24 border border-bronze/10 bg-sand/40 p-6 md:p-8">
           <p className="section-label">Headband Development Brief</p>

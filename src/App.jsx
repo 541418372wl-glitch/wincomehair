@@ -16,6 +16,7 @@ const ProductDetail = lazy(() => import('./pages/ProductDetail'));
 const ProductCategory = lazy(() => import('./pages/ProductCategory'));
 const Customization = lazy(() => import('./pages/Customization'));
 const Sourcing = lazy(() => import('./pages/Sourcing'));
+const IndustrySolution = lazy(() => import('./pages/IndustrySolution'));
 const About = lazy(() => import('./pages/About'));
 const ManufacturerProfile = lazy(() => import('./pages/ManufacturerProfile'));
 const Contact = lazy(() => import('./pages/SelectedContactRoute'));
@@ -54,6 +55,7 @@ export function AppContent() {
               <Route path="/products/:id" element={<ProductDetail />} />
               <Route path="/customization" element={<Customization />} />
               <Route path="/sourcing" element={<Sourcing />} />
+              <Route path="/solutions/:slug" element={<IndustrySolution />} />
               <Route path="/about" element={<About />} />
               <Route path="/manufacturer-profile" element={<ManufacturerProfile />} />
               <Route path="/contact" element={<Contact />} />

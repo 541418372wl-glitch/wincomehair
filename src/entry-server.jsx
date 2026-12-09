@@ -91,6 +91,8 @@ function routeAssets(pathname) {
     module = 'BlogPost';
     const article = articles.find(item => pathname === '/blog/' + item.slug);
     if (article?.image) lcpImage = { src: article.image, sizes: articleImageSizes };
+  } else if (pathname.startsWith('/solutions/')) {
+    module = 'IndustrySolution';
   }
   // Home is eager and already has a responsive hero preload in index.html.
   return { routeEntryModule: module ? 'src/pages/' + module + '.jsx' : null, lcpImage };

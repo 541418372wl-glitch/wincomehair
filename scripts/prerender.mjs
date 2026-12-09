@@ -9,6 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { productMeta } from '../src/data/productMeta.js';
 import { articles } from '../src/data/articles.js';
 import { productCategories } from '../src/data/productCatalog.js';
+import { industrySolutions } from '../src/data/industrySolutions.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -18,6 +19,7 @@ const routes = [
   '/', '/products', '/customization', '/sourcing', '/about', '/manufacturer-profile', '/contact', '/faq', '/quality', '/cases', '/blog', '/privacy', '/terms',
   ...Object.keys(productMeta).map((id) => `/products/${id}`),
   ...productCategories.map((category) => `/products/category/${category.slug}`),
+  ...Object.values(industrySolutions).map(({ path: route }) => route),
   ...articles.map((article) => `/blog/${article.slug}`),
 ];
 
