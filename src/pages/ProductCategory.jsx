@@ -58,6 +58,8 @@ export default function ProductCategory() {
   const url = SITE + '/products/category/' + category;
   const selection = selectedProductStyles[category];
   const fabricProgram = ['headbands', 'scrunchies', 'hair-bows'].includes(category);
+  // The full hair-claw-clips slug is reserved for the stock comparison.
+  const quoteCategory = category === 'hair-claw-clips' ? 'claw-clips' : category;
   const listedItems = [
     ...(selection?.items || []).map(product => ({ name: product.title, url: SITE + selectedProductPath(product) })),
     ...items.map(product => ({ name: product.name, url: SITE + '/products/' + product.id })),
@@ -103,7 +105,7 @@ export default function ProductCategory() {
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-tan">{data.intro}</p>
         <p className="mt-4 max-w-3xl leading-relaxed text-bronze/80">{content.positioning}</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Link to={fabricProgram ? `/contact?category=${category}#stock-inquiry` : '/contact'} className="btn-primary justify-center">{data.quoteLabel || 'Request a Category Quote'}</Link>
+          <Link to={`/contact?category=${quoteCategory}#stock-inquiry`} className="btn-primary justify-center">{data.quoteLabel || 'Request a Category Quote'}</Link>
           <Link to="/customization" className="btn-outline justify-center">Explore OEM / ODM</Link>
           {selection ? <a href="#selected-styles" className="btn-outline justify-center">View Selected Styles</a> : null}
         </div>

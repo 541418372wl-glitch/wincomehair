@@ -180,7 +180,7 @@ export const redditArticles = [
       links: [
         { label: 'Browse Headbands', to: '/products/category/headbands' },
         { label: 'Discuss Fit & Lining Options', to: '/customization#headband-fit-options' },
-        { label: 'Request a Sample & Quote', to: '/contact' },
+        { label: 'Request a Sample & Quote', to: '/contact?category=headbands#stock-inquiry' },
       ],
     },
     sections: [

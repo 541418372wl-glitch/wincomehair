@@ -36,15 +36,15 @@ const STOCK_CLAW_QUANTITY_OPTIONS = [
 
 const CUSTOM_MOQ_BY_PRODUCT_TYPE = {
   headbands: {
-    message: 'Custom production MOQ: 1,000 pcs. Samples and in-stock items can be discussed separately.',
+    message: 'Custom production MOQ: 1,000 pcs.',
     options: [SAMPLE_STOCK_OPTION, VOLUME_OPTIONS['1000-1999'], VOLUME_OPTIONS['2000-4999'], VOLUME_OPTIONS['5000+']],
   },
   scrunchies: {
-    message: 'Custom production MOQ: 1,500 pcs. Samples and in-stock items can be discussed separately.',
+    message: 'Custom production MOQ: 1,500 pcs.',
     options: [SAMPLE_STOCK_OPTION, VOLUME_OPTIONS['1500-1999'], VOLUME_OPTIONS['2000-4999'], VOLUME_OPTIONS['5000+']],
   },
   bows: {
-    message: 'Custom production MOQ: 1,500 pcs. Samples and in-stock items can be discussed separately.',
+    message: 'Custom production MOQ: 1,500 pcs.',
     options: [SAMPLE_STOCK_OPTION, VOLUME_OPTIONS['1500-1999'], VOLUME_OPTIONS['2000-4999'], VOLUME_OPTIONS['5000+']],
   },
   'claw-clips': {
@@ -64,10 +64,10 @@ const materialOptions = [
   ['acetate', 'Cellulose Acetate', /acetate/i],
   ['metal', 'Zinc Alloy / Metal', /zinc alloy|stainless|metal/i],
   ['silk', '100% Mulberry Silk', /silk/i],
-  ['satin', 'Polyester Satin', /satin/i],
+  ['satin', 'Polyester Satin', /\bpolyester\s+satin\b/i],
   ['cotton', 'Organic Cotton', /cotton/i],
   ['velvet', 'Velvet', /velvet/i],
-  ['polyester', 'Polyester / Stretch Fabric', /polyester|spandex|stretch/i],
+  ['polyester', 'Polyester / Stretch Fabric', /\bpolyester\b/i],
 ];
 
 function listedMaterial(product) {
@@ -77,7 +77,7 @@ function listedMaterial(product) {
 function productMaterial(product) {
   const specification = listedMaterial(product);
   if (!specification || specification.includes(' / ')) return '';
-  // A finish such as satin or velvet is more specific than its polyester base.
+  // Satin and stretch alone do not identify a fiber.
   return materialOptions.find(([, , pattern]) => pattern.test(specification))?.[0] || '';
 }
 

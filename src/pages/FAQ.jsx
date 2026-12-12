@@ -11,7 +11,7 @@ const faqData = [
   },
   {
     q: 'Do you provide physical samples before bulk production?',
-    a: 'Physical pre-production sampling takes about 15 days, with sample approval before bulk production begins. Sample shipping is separate and is via DHL/FedEx (1–3 days). Sample cost is typically credited toward your first bulk order.'
+    a: 'Physical pre-production sampling takes about 15 days. We begin bulk production after sample approval. Confirm sample fees, any credit toward your first order and shipping time to your destination in writing.'
   },
   {
     q: 'Can I use my own design / Pantone colors?',
@@ -47,7 +47,7 @@ const faqData = [
   },
   {
     q: 'How do I place my first order?',
-    a: 'Simply submit a quote request through our contact form with your product type, approximate quantity, and any reference images or design ideas. Our product specialist will respond within 24 hours with a free design mockup, material recommendations, and a detailed factory-direct quote. Once you approve the sample, we move to production.'
+    a: 'Use the quote form to share your product type, quantity by color, design requirements and destination. Include a reference link in your message or send images via WhatsApp. Confirm the quote and approve a physical sample before bulk production.'
   },
 ];
 

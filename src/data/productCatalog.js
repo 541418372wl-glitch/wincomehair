@@ -39,6 +39,7 @@ export const productCategories = [
     slug: 'hair-claw-clips',
     shortName: 'Hair Claw Clips',
     title: 'Bulk Claw Clips & Custom Logo Options',
+    quoteLabel: 'Request a Custom Quote',
     intro: 'WINCOME manufactures custom hair claw clips for fashion, beauty and private-label brands. Choose cellulose acetate, zinc alloy, ABS or resin constructions; refine size, tooth geometry and spring performance; then add custom colors, logos and retail-ready packaging.',
     buyerNotes: [
       'Record the intended hairstyle and hair profile, then request dimensions in millimeters rather than relying on small, medium or large labels.',
