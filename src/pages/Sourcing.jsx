@@ -44,7 +44,7 @@ const shippingOptions = [
 ];
 
 const faqs = [
-  { q: 'Can I order below the custom production MOQ?', a: 'Samples and in-stock items may be available below the production MOQ. Fully customized production follows the category minimum and is quoted per design per color.' },
+  { q: 'Can I order below the custom production MOQ?', a: 'Ask about samples or stock styles. The three featured stock claw clips start at 500 pieces per style per color. Custom claw clips, hair clips and barrettes have minimums per design per color. For headbands, scrunchies and bows, confirm the color split in your written quote.' },
   { q: 'What are the standard payment terms?', a: 'Standard terms are 30% deposit to begin production and 70% balance before shipment. T/T, PayPal and Alibaba Trade Assurance are supported. Qualified long-term clients may discuss credit terms after three successful orders.' },
   { q: 'When does the production lead time begin?', a: 'Bulk production timing is confirmed separately for each order. The quoted bulk-production period begins after the final physical sample and production details are approved and the required deposit is received.' },
   { q: 'Can colors be mixed within one order?', a: 'Hair claws and hair clips or barrettes are quoted per design per color, so every custom color must meet its production MOQ. Other categories retain their product-specific color and quantity rules, stated in the quotation.' },

@@ -204,7 +204,7 @@ export const articles = [
       { t: 'p', x: 'If you are buying wholesale, request exact millimeter dimensions, jaw opening, tooth geometry, finished weight and spring specification before sampling. If a dimension is not controlled, record it as a sample observation rather than presenting it as a guaranteed tolerance.' },
       { t: 'h2', x: 'What to Specify in a Wholesale Order' },
       { t: 'ul', items: ['Size breakdown: e.g. 40% small, 40% medium, 20% large', 'Clip length in mm and opening width', 'Material: acetate, ABS, or metal (see [acetate vs plastic](/blog/acetate-vs-plastic-claw-clips))', 'Interior grip: silicone lining or unlined', 'Spring type: stainless steel', 'Color/finish: matte, gloss, tortoiseshell, custom Pantone'] },
-      { t: 'p', x: 'Compare the [13 cm crossed acrylic clip](/products/long-crossed-acrylic-claw-clip), [9.5 cm rounded PC clip](/products/medium-rounded-pc-claw-clip) and [11 cm openwork ABS clip](/products/openwork-abs-claw-clip). These measurements describe the finished clips. Stock MOQ for these three styles is 500 pieces per style per color. Logo and packaging customization are quoted separately; new tooling requires a higher minimum to be agreed. Send the selected style, quantity per color and packaging requirements when you [request a quote](/contact).' },
+      { t: 'p', x: 'Compare the [13 cm crossed acrylic clip](/products/long-crossed-acrylic-claw-clip), [9.5 cm rounded PC clip](/products/medium-rounded-pc-claw-clip) and [11 cm openwork ABS clip](/products/openwork-abs-claw-clip). These measurements describe the finished clips. Stock MOQ for these three styles is 500 pieces per style per color. Logo and packaging customization are quoted separately; new tooling requires a higher minimum to be agreed. Send the selected style, quantity per color and packaging requirements when you [request a stock quote](/contact?category=hair-claw-clips#stock-inquiry).' },
       { t: 'faq', items: [
         { q: 'What size claw clip is best for fine thin hair?', a: 'Mini and small clips are useful starting samples because they are often lighter and close further around a small bundle. Compare weight, tooth geometry and optional grip inserts, and reject any fit that creates painful tension.' },
         { q: 'What size claw clip do I need for thick hair?', a: 'Large and extra-large clips are useful starting samples, but jaw capacity, tooth depth, spring force and the intended hairstyle matter more than the size label. Test whether the clip closes securely without painful pulling.' },
@@ -297,7 +297,7 @@ export const articles = [
         { label: 'View Mulberry Silk Scrunchie', to: '/products/mulberry-silk-scrunchie' },
         { label: 'View Rhinestone Satin Scrunchie', to: '/products/rhinestone-satin-scrunchie' },
         { label: 'Review MOQ & Private Label Options', to: '/customization#private-label-moq' },
-        { label: 'Request a Sample & Quote', to: '/contact' },
+        { label: 'Request a Sample & Quote', to: '/contact?category=scrunchies#stock-inquiry' },
       ],
     },
     sections: [

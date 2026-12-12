@@ -404,6 +404,11 @@ for (const product of [...selectedProducts, ...catalogProducts.map(item => findI
     assert.equal([...document.querySelectorAll('button')].find(button => button.textContent.includes('Remove product selection')).disabled, true, 'Product selection cannot change during an active submission');
     const { record } = JSON.parse(test.requests[0].options.body);
     assert.equal(record.product_slug, product.slug);
+    if (product.material === 'Premium Satin' || product.slug === 'solid-stretch-fabric-headband') {
+      assert.equal(record.material, null, 'A weave or stretch property cannot establish polyester content');
+    }
+    if (product.slug === 'rhinestone-satin-scrunchie') assert.equal(record.material, 'satin');
+    if (product.slug === 'oversized-polyester-scrunchie') assert.equal(record.material, 'polyester');
     assert.equal(record.ai_platform, aiEntry ? 'chatgpt' : null);
     assert.equal(record.landing_path, aiEntry ? '/products/medium-rounded-pc-claw-clip' : null);
     assert.equal(record.product_type, expectedCategory);
@@ -513,10 +518,14 @@ for (const clearBy of ['remove', 'category']) {
     assert.equal(document.getElementById('material').value, 'pc');
     await test.clickText('Add optional specs');
     await test.input('material', 'abs');
-    for (const [slug, value] of [['scrunchies', 'scrunchies'], ['hair-bows', 'bows'],
+    for (const [slug, value] of [['claw-clips', 'claw-clips'], ['scrunchies', 'scrunchies'], ['hair-bows', 'bows'],
       ['headbands', 'headbands'], ['hair-clips-barrettes', 'pins'], ['constructor', '']]) {
       test.app.navigate('/contact?category=' + slug); await flush();
       assert.equal(document.getElementById('productType').value, value);
+      if (slug === 'claw-clips') {
+        assert.equal(document.getElementById('claw-stock-terms'), null);
+        assert.match(document.querySelector('form').textContent, /1,000 pcs per design per color/);
+      }
       assert.equal(document.getElementById('material').value, 'abs');
       assert.equal(document.getElementById('name').value, 'Name to retain');
     }

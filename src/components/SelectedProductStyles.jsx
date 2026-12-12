@@ -72,7 +72,7 @@ export default function SelectedProductStyles({ category }) {
           <p>{selection.comparison?.quoteBrief || 'Share the style name, preferred colors, size option, quantity and destination. Availability, order quantities, customization and lead times are confirmed for the selected style.'}</p>
           {selection.comparison ? <p>{selection.comparison.timing}</p> : null}
         </div>
-        <Link to={clawComparison ? '/contact?category=hair-claw-clips#stock-inquiry' : '/contact'} className="btn-primary">{selection.comparison ? 'Prepare an Inquiry' : 'Discuss Your Selection'} <span aria-hidden="true">→</span></Link>
+        <Link to={`/contact?category=${category}#stock-inquiry`} className="btn-primary">{selection.comparison ? 'Prepare an Inquiry' : 'Discuss Your Selection'} <span aria-hidden="true">→</span></Link>
       </div>}
     </section>
   );

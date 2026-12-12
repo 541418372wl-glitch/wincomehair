@@ -115,6 +115,18 @@ for (const route of routes) {
     }
     if (card?.querySelector('dialog')) failures.push(route + ': selected style must open a detail page, not a dialog: ' + product.id);
   }
+  if (route.startsWith('/products/category/')) {
+    const category = route.split('/').at(-1);
+    const custom = category === 'hair-claw-clips' ? 'claw-clips' : category;
+    const firstQuote = doc.querySelector('main a[href^="/contact"]');
+    if (firstQuote?.getAttribute('href') !== `/contact?category=${custom}#stock-inquiry`) {
+      failures.push(route + ': missing custom quote category');
+    }
+    if (doc.querySelector('main a[href="/contact"]')) failures.push(route + ': missing inquiry context');
+  }
+  if (doc.querySelector('aside[aria-labelledby="procurement-card-title"] a[href="/contact"]')) {
+    failures.push(route + ': procurement card quote is missing its product category');
+  }
   if (route === '/products/category/hair-claw-clips' && !doc.querySelector('.selected-styles-brief a[href="/contact?category=hair-claw-clips#stock-inquiry"]')) {
     failures.push(route + ': comparison inquiry must retain the claw category');
   }
