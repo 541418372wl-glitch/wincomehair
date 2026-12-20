@@ -15,7 +15,7 @@ export const productCategoryMeta = {
   },
   headbands: {
     shortName: 'Headbands',
-    seoTitle: 'Custom Headbands & Bulk Wholesale Headband Manufacturer | WINCOME',
+    seoTitle: 'Wholesale Headbands & Bulk Custom Headband Supplier | WINCOME',
     description: 'Source custom and bulk headbands for private-label brands: padded, knotted, satin, velvet and stretch styles. Custom colors, logos and packaging from 1,000 pcs MOQ.',
     ...representativeImage('headband-braided'),
   },
