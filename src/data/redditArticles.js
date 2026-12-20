@@ -156,7 +156,7 @@ export const redditArticles = [
   {
     slug: 'why-headbands-hurt-or-slip',
     title: 'Why Headbands Hurt or Slip Off: A Comfort and Fit Guide',
-    seoTitle: 'Why Headbands Hurt Behind Ears or Slip Off: 5 Fit Fixes & Core Guide | WINCOME',
+    seoTitle: 'Why Headbands Hurt or Slip Off and How to Fix It | WINCOME',
     date: '2026-08-12',
     updatedDate: '2026-11-28',
     category: 'Fit Guide',

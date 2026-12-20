@@ -277,7 +277,7 @@ export const articles = [
   {
     slug: 'silk-vs-satin-scrunchies',
     title: 'Silk vs Satin Scrunchies: Which Fabric Is Better for Hair — and for Your Business?',
-    seoTitle: 'Silk vs. Satin Scrunchies (2026): Material Comparison, Care & Wholesale Guide | WINCOME',
+    seoTitle: "Silk vs Satin Scrunchies – What's the Difference? | WINCOME",
     date: '2026-08-04',
     updatedDate: '2026-11-28',
     category: 'Material Guide',

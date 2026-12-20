@@ -67,12 +67,24 @@ try {
   for (const [route, share] of [
     ['/products/claw-acetate', productMeta['claw-acetate']],
     ['/products/category/scrunchies', productCategoryMeta.scrunchies],
+    ['/products/category/hair-clips-barrettes', productCategoryMeta['hair-clips-barrettes']],
+    ['/products/category/headbands', productCategoryMeta.headbands],
   ]) {
-    app.navigate(route); await flush();
-    assert.equal(og('og:image'), `https://wincomehair.com${share.image}`);
-    assert.equal(meta('twitter:image'), og('og:image'));
-    assert.equal(og('og:image:alt'), share.imageAlt);
-    assert.equal(meta('twitter:image:alt'), share.imageAlt);
+    for (const path of [route, route + '/']) {
+      app.navigate(path); await flush();
+      assert.equal(canonical(), 'https://wincomehair.com' + route, path);
+      assert.equal(og('og:url'), canonical(), path);
+      assert.match(meta('robots'), /^index/, path);
+      if (route.startsWith('/products/category/')) {
+        assert.equal(document.title, share.seoTitle, path);
+        assert.equal(og('og:title'), share.seoTitle, path);
+        assert.equal(meta('twitter:title'), share.seoTitle, path);
+      }
+      assert.equal(og('og:image'), `https://wincomehair.com${share.image}`, path);
+      assert.equal(meta('twitter:image'), og('og:image'), path);
+      assert.equal(og('og:image:alt'), share.imageAlt, path);
+      assert.equal(meta('twitter:image:alt'), share.imageAlt, path);
+    }
   }
   app.navigate('/products/not-a-product/'); await flush();
   assert.equal(meta('robots'), 'noindex', 'Normalization must not make unknown routes indexable');
