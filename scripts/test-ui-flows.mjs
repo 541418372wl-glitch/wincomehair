@@ -61,6 +61,8 @@ async function harness({ siteKey = 'offline-unit-test-sitekey', hostname = 'winc
   const bundle = await build({
     stdin: {
       contents: 'import { h, render } from "preact"; import Contact from "./src/pages/Contact.jsx"; import InquiryChallenge from "./src/components/InquiryChallenge.jsx";'
+        + 'import InquiryForm from "./src/components/InquiryForm.jsx";'
+        + 'export const mountEmbedded = presetCategory => render(h(InquiryForm, { presetCategory, lazyChallenge: true, idPrefix: "cat-", formId: "category-inquiry-form" }), document.getElementById("root"));'
         + 'import AnalyticsTracker from "./src/components/AnalyticsTracker.jsx";'
         + 'export const mountTracker = () => render(h(MemoryRouter, null, h(AnalyticsTracker)), document.getElementById("root"));'
         + 'import { MemoryRouter, useNavigate } from "react-router-dom"; import SelectedContactRoute from "./src/pages/SelectedContactRoute.jsx";'
@@ -207,6 +209,38 @@ const rejected = { ok: false, accepted: false, submissionStatus: 'rejected' };
     assert.equal(window.dataLayer, undefined, 'Security does not grant analytics consent');
     assert.equal(document.getElementById('wincome-ga4-script'), null);
   } finally { test.cleanup(); }
+}
+
+// A category preset is not buyer interaction. Exercise both analytics consent paths offline.
+for (const consent of ['granted', 'denied']) {
+  const test = await harness();
+  try {
+    window.localStorage.setItem('wincome_analytics_consent_v1', consent);
+    test.app.mountEmbedded('scrunchies'); await flush();
+    const field = name => document.getElementById('cat-' + name);
+    assert.equal(field('productType').value, 'scrunchies');
+    assert.equal(test.pendingScripts.length, 0);
+    assert.deepEqual(Array.from(field('quantity').options, option => option.value).filter(Boolean),
+      ['sample-stock-below-moq', '1500-1999', '2000-4999', '5000+']);
+    field('name').focus(); await flush();
+    assert.equal(test.pendingScripts.length, 1);
+    await test.input('cat-quantity', '1500-1999');
+    await test.input('cat-productType', 'headbands');
+    assert.equal(field('quantity').value, '');
+    assert.match(document.body.textContent, /Custom production MOQ: 1,000 pcs/);
+    await test.input('cat-quantity', '1000-1999');
+    await test.input('cat-name', 'Offline QA');
+    await test.input('cat-email', 'offline@example.invalid');
+    await test.loadScript(); await test.verify();
+    test.submit();
+    assert.equal(test.requests.length, 1);
+    await test.respond(accepted('33333333-3333-4333-8333-333333333333'));
+    assert.match(document.body.textContent, /accepted for processing/);
+    const leads = (window.dataLayer || []).filter(call => call[1] === 'generate_lead');
+    assert.equal(leads.length, consent === 'granted' ? 1 : 0);
+  } finally {
+    test.cleanup();
+  }
 }
 
 // New accepted leads use a distinct measurement version and exclude PII.

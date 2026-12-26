@@ -271,7 +271,7 @@ export const articles = [
         { q: 'Can I wear a claw clip every day?', a: 'Daily use is less likely to create repeated stress when the clip fits comfortably, has smooth surfaces, and the placement varies. Take it out if the scalp becomes sore and avoid sleeping in a rigid clip.' },
         { q: 'What makes a claw clip more hair-friendly?', a: 'Rounded burr-free surfaces, appropriate capacity, low weight, smooth hardware and secure hold without excessive force are useful design features. Product claims should still avoid guaranteeing zero breakage.' },
       ]},
-      { t: 'p', x: 'Planning a claw clip range? Share the selected style, dimensions, quantity per color and packaging. Confirm the available construction and inspect representative samples for fit, surface finish and handling before ordering. [Request a quote](/contact).' },
+      { t: 'p', x: 'Planning a claw clip range? Share the selected style, dimensions, quantity per color and packaging. Confirm the available construction and inspect representative samples for fit, surface finish and handling before ordering. [Request a quote](/contact?category=claw-clips#stock-inquiry).' },
     ],
   },
   {
@@ -329,7 +329,7 @@ export const articles = [
         { q: 'Why are silk scrunchies so expensive?', a: 'Verified silk fiber, fabric weight, finishing, sewing, waste rate and order volume can raise cost relative to common polyester satin. Ask for fiber content and momme or fabric-weight specifications rather than relying on “6A” or “mulberry” wording alone.' },
         { q: 'Do silk scrunchies slip out of hair?', a: 'Silk can lack traction on very heavy or slippery hair, especially for high ponytails. If traction is an issue, choose a tighter satin weave or a silk scrunchie with a slightly textured outer layer.' },
       ]},
-      { t: 'p', x: 'Ready to compare options for your range? [Request a sample and quote](/contact) with your selected style, preferred size and color, quantity and destination. Ask for sample availability, charges, shipping and lead time to be confirmed before ordering.' },
+      { t: 'p', x: 'Ready to compare options for your range? [Request a sample and quote](/contact?category=scrunchies#stock-inquiry) with your selected style, preferred size and color, quantity and destination. Ask for sample availability, charges, shipping and lead time to be confirmed before ordering.' },
     ],
   },
   {

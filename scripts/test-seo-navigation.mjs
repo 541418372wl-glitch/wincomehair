@@ -66,6 +66,7 @@ try {
   }
   for (const [route, share] of [
     ['/products/claw-acetate', productMeta['claw-acetate']],
+    ['/products/scrunchie-silk', productMeta['scrunchie-silk']],
     ['/products/category/scrunchies', productCategoryMeta.scrunchies],
     ['/products/category/hair-clips-barrettes', productCategoryMeta['hair-clips-barrettes']],
     ['/products/category/headbands', productCategoryMeta.headbands],
@@ -75,6 +76,12 @@ try {
       assert.equal(canonical(), 'https://wincomehair.com' + route, path);
       assert.equal(og('og:url'), canonical(), path);
       assert.match(meta('robots'), /^index/, path);
+      if (route === '/products/scrunchie-silk') {
+        assert.equal(document.title, '12 cm Mulberry Silk Scrunchie — Custom Bulk OEM | WINCOME');
+      }
+      if (route === '/products/category/scrunchies') {
+        assert.equal(document.title, 'Wholesale Scrunchies & Silk Scrunchie Manufacturer | WINCOME');
+      }
       if (route.startsWith('/products/category/')) {
         assert.equal(document.title, share.seoTitle, path);
         assert.equal(og('og:title'), share.seoTitle, path);

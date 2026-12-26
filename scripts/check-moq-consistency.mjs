@@ -87,6 +87,7 @@ assert.match(productCategoryMeta['hair-claw-clips'].description, /1,000 (?:piece
 assert.match(commercialLandingPages.hairClips.metaDescription, /2,000 (?:pieces|pcs) per design per color/i);
 
 const contactSource = fs.readFileSync(path.join(projectRoot, 'src/pages/Contact.jsx'), 'utf8');
+const formSource = fs.readFileSync(path.join(projectRoot, 'src/components/InquiryForm.jsx'), 'utf8');
 for (const required of [
   'sample-stock-below-moq',
   'Custom production MOQ: 1,000 pcs per design per color.',
@@ -94,10 +95,10 @@ for (const required of [
   "'1000-1999'",
   "'2000-4999'",
 ]) {
-  assert.ok(contactSource.includes(required), `Contact form is missing MOQ policy text: ${required}`);
+  assert.ok(formSource.includes(required), `Contact form is missing MOQ policy text: ${required}`);
 }
 for (const obsolete of ['100-300', '300-1000', '1000-5000']) {
-  assert.ok(!contactSource.includes(obsolete), `Contact form still exposes obsolete quantity value: ${obsolete}`);
+  assert.ok(!contactSource.includes(obsolete) && !formSource.includes(obsolete), `Contact form still exposes obsolete quantity value: ${obsolete}`);
 }
 
 const publicPolicySources = [
@@ -115,6 +116,7 @@ const publicPolicySources = [
   'src/pages/Blog.jsx',
   'src/pages/BlogPost.jsx',
   'src/pages/Contact.jsx',
+  'src/components/InquiryForm.jsx',
   'src/pages/Customization.jsx',
   'src/pages/FAQ.jsx',
   'src/pages/Home.jsx',

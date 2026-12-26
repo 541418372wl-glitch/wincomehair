@@ -13,7 +13,7 @@ const regularProducts = {
   'headband-padded': { name: 'Padded Cushion Headbands', moq: '1,000 pcs', summary: 'Source foam-padded headbands with velvet or satin covers. Review the listed 38 cm circumference and specify padding and lining.', imageAlt: 'Padded headbands with smooth, patterned and pearl-trimmed finishes' },
   'headband-braided': { name: 'Braided Velvet Headbands', moq: '1,000 pcs', summary: 'Build a velvet headband range around a three-strand braid and a listed 38 cm circumference. Confirm the shade and braid profile.', imageAlt: 'Braided velvet headbands in black, burgundy, brown, cream, green and pink' },
   'headband-satin': { name: 'Satin Headbands', moq: '1,000 pcs', summary: 'Source high-sheen satin headbands with a listed 38 cm circumference. Specify the preferred profile, lining and branded packaging.', imageAlt: 'Smooth, gathered and pearl-trimmed headbands in charcoal, burgundy, green and beige' },
-  'scrunchie-silk': { name: 'Silk Scrunchies', moq: '1,500 pcs', summary: 'Source mulberry silk scrunchies with a listed 12 cm diameter. Confirm the fabric specification, elastic and care on the sample.', imageAlt: 'Four glossy silk scrunchies in champagne, blush, silver and ivory' },
+  'scrunchie-silk': { name: 'Silk Scrunchies', seoTitle: '12 cm Mulberry Silk Scrunchie — Custom Bulk OEM | WINCOME', moq: '1,500 pcs', summary: 'Source mulberry silk scrunchies with a listed 12 cm diameter. Confirm the fabric specification, elastic and care on the sample.', imageAlt: 'Four glossy silk scrunchies in champagne, blush, silver and ivory' },
   'scrunchie-velvet': { name: 'Velvet Scrunchies', moq: '1,500 pcs', summary: 'Order 12 cm velvet scrunchies with a soft pile for your seasonal range. Specify the shade, elastic feel and display packaging.', imageAlt: 'Gathered scrunchies with round or ribbon-tail profiles in soft and dark colors' },
   'scrunchie-cotton': { name: 'Cotton Hair Ties', moq: '1,500 pcs', summary: 'Source cotton hair ties in a listed 10 cm diameter. Confirm knit texture, elastic tension and the pack count for the order.', imageAlt: 'Gathered hair ties with plain or ribbon-tail profiles in blush, sage, cream, lavender and black' },
   'scrunchie-ruffled': { name: 'Ruffled Satin Scrunchies', moq: '1,500 pcs', summary: 'Choose 12 cm ruffled satin scrunchies with stacked gathers for a fuller silhouette. Specify the color, finish and inner elastic.', imageAlt: 'Layered ruffled scrunchies in cream, pink, green, lavender and black' },
@@ -51,6 +51,7 @@ export const productMeta = {
   }])),
   ...Object.fromEntries(Object.entries(regularProducts).map(([slug, product]) => [slug, {
     name: product.name,
+    ...(product.seoTitle ? { seoTitle: product.seoTitle } : {}),
     moq: product.moq,
     seoDescription: buildRegularProductDescription(product),
     image: `/assets/images/product-${slug}.webp`,

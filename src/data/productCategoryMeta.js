@@ -21,8 +21,8 @@ export const productCategoryMeta = {
   },
   scrunchies: {
     shortName: 'Scrunchies',
-    seoTitle: 'Custom Scrunchies & Bulk Wholesale Silk/Satin Scrunchies | WINCOME',
-    description: 'Wholesale 100% mulberry silk, polyester satin, velvet and rhinestone scrunchies with custom labels and packaging. Compare widths/diameters; production MOQ 1,500 pcs.',
+    seoTitle: 'Wholesale Scrunchies & Silk Scrunchie Manufacturer | WINCOME',
+    description: 'Wholesale mulberry silk, satin, velvet and cotton scrunchies with custom woven labels and retail sets. Compare widths and elastic fit; production MOQ 1,500 pcs.',
     ...representativeImage('scrunchie-velvet'),
   },
   'hair-bows': {
