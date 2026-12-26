@@ -3,9 +3,9 @@ import OptimizedProductImage from './OptimizedProductImage';
 const photos = {
   1: { file: 'factory-01-acetate-sheets.webp', alt: 'Stacks of tortoiseshell, marble and pastel cellulose acetate sheets', label: 'Acetate sheet selection' },
   2: { file: 'factory-02-heat-press-acetate.webp', alt: 'Three heat presses alongside stacked pink acetate sheets', label: 'Heat forming at a partner workshop' },
-  3: { file: 'factory-03-uv-coating-line.webp', alt: 'Hair clip bodies on a coating line conveyor', label: 'Coating and curing' },
-  4: { file: 'factory-04-cnc-machining-centers.webp', alt: 'Glazed safety door of an enclosed CNC machining center', label: 'CNC enclosure detail' },
-  5: { file: 'factory-05-dual-head-cnc-acetate.webp', alt: 'Two CNC cutting heads above a pink patterned acetate sheet', label: 'Dual-head acetate carving' },
+  3: { file: 'factory-03-uv-coating-line.webp', alt: 'Claw clip bodies moving along a partner coating and curing conveyor line', label: 'Coating and curing line' },
+  4: { file: 'factory-04-hand-finishing-qc.webp', alt: 'Hands wiping and inspecting patterned cellulose acetate claw clips at a finishing bench', label: 'Hand finishing and surface checks' },
+  5: { file: 'factory-05-dual-head-cnc-acetate.webp', alt: 'Row of dual-head CNC routers carving pink patterned cellulose acetate sheets', label: 'Dual-head CNC acetate carving' },
   6: { file: 'factory-06-acetate-sheet-cutting.webp', alt: 'Patterned acetate sheet on a CNC cutting table', label: 'Cutting sheet stock' },
   7: { file: 'factory-07-laser-logo-marking.webp', alt: 'Operator positioning marbled blue claw clips under a laser marking head', label: 'Laser logo marking' },
   8: { file: 'factory-08-gloved-assembly.webp', alt: 'Gloved hands assembling cream flower claw clips', label: 'Hand assembly' },
@@ -25,12 +25,14 @@ export function ProductionPhoto({ id, eager = false, sizes = '(min-width: 768px)
 }
 
 export function ProductionGallery({ ids, title = 'Inside Our Partner Production Lines', children }) {
-  const columns = ids.length === 6 ? 'md:grid-cols-3 md:max-w-[49rem]' : 'md:grid-cols-4 md:max-w-[66rem]';
+  const isSix = ids.length === 6;
+  const columns = isSix ? 'md:grid-cols-3' : 'md:grid-cols-2 lg:grid-cols-4';
+  const sizes = isSix ? '(min-width: 768px) 33vw, 50vw' : '(min-width: 1024px) 25vw, 50vw';
   return (
-    <section className="mx-auto my-16 border-y border-bronze/20 py-12">
+    <section className="my-16 border-y border-bronze/20 py-12">
       <h2 className="mb-8 text-center text-display-sm text-navy">{title}</h2>
-      <div className={`mx-auto grid max-w-[31rem] grid-cols-2 gap-5 md:gap-8 ${columns}`}>
-        {ids.map(id => <ProductionPhoto key={id} id={id} sizes="(min-width: 512px) 240px, 50vw" />)}
+      <div className={`grid grid-cols-2 gap-5 md:gap-8 ${columns}`}>
+        {ids.map(id => <ProductionPhoto key={id} id={id} sizes={sizes} />)}
       </div>
       {children}
     </section>

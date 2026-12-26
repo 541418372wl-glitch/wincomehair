@@ -77,25 +77,25 @@
     "fingerprint": "533cdd9126416f94b2950c87de5b74c73276e60665676f5332e21e5d4f7f643b"
   },
   "/assets/images/factory-03-uv-coating-line.webp": {
-    "width": 483,
-    "height": 216,
-    "avifSrcSet": "/assets/images/factory-03-uv-coating-line-320w.avif 320w, /assets/images/factory-03-uv-coating-line-480w.avif 480w, /assets/images/factory-03-uv-coating-line-483w.avif 483w",
-    "webpSrcSet": "/assets/images/factory-03-uv-coating-line-320w.webp 320w, /assets/images/factory-03-uv-coating-line-480w.webp 480w, /assets/images/factory-03-uv-coating-line.webp 483w",
-    "fingerprint": "0b0022ff18c61d14171ab971205e7ccd4011c7d054bf4877eb6902d9cad7a4fd"
+    "width": 880,
+    "height": 495,
+    "avifSrcSet": "/assets/images/factory-03-uv-coating-line-320w.avif 320w, /assets/images/factory-03-uv-coating-line-480w.avif 480w, /assets/images/factory-03-uv-coating-line-640w.avif 640w, /assets/images/factory-03-uv-coating-line-800w.avif 800w, /assets/images/factory-03-uv-coating-line-880w.avif 880w",
+    "webpSrcSet": "/assets/images/factory-03-uv-coating-line-320w.webp 320w, /assets/images/factory-03-uv-coating-line-480w.webp 480w, /assets/images/factory-03-uv-coating-line-640w.webp 640w, /assets/images/factory-03-uv-coating-line-800w.webp 800w, /assets/images/factory-03-uv-coating-line.webp 880w",
+    "fingerprint": "9dee83bcdda2250296389f043f26fe832905134521972b2e8a5d2550c4eeebb5"
   },
-  "/assets/images/factory-04-cnc-machining-centers.webp": {
-    "width": 342,
-    "height": 414,
-    "avifSrcSet": "/assets/images/factory-04-cnc-machining-centers-320w.avif 320w, /assets/images/factory-04-cnc-machining-centers-342w.avif 342w",
-    "webpSrcSet": "/assets/images/factory-04-cnc-machining-centers-320w.webp 320w, /assets/images/factory-04-cnc-machining-centers.webp 342w",
-    "fingerprint": "b4ef0fc707cfc556a4774d6a15aa5604b48f36bf8b53157682b738936be59beb"
+  "/assets/images/factory-04-hand-finishing-qc.webp": {
+    "width": 1129,
+    "height": 635,
+    "avifSrcSet": "/assets/images/factory-04-hand-finishing-qc-320w.avif 320w, /assets/images/factory-04-hand-finishing-qc-480w.avif 480w, /assets/images/factory-04-hand-finishing-qc-640w.avif 640w, /assets/images/factory-04-hand-finishing-qc-800w.avif 800w, /assets/images/factory-04-hand-finishing-qc-1024w.avif 1024w",
+    "webpSrcSet": "/assets/images/factory-04-hand-finishing-qc-320w.webp 320w, /assets/images/factory-04-hand-finishing-qc-480w.webp 480w, /assets/images/factory-04-hand-finishing-qc-640w.webp 640w, /assets/images/factory-04-hand-finishing-qc-800w.webp 800w, /assets/images/factory-04-hand-finishing-qc-1024w.webp 1024w",
+    "fingerprint": "760e1bab235842c6b741f04343835124503e4124de07dfff69c9da064a0330c1"
   },
   "/assets/images/factory-05-dual-head-cnc-acetate.webp": {
-    "width": 240,
-    "height": 202,
-    "avifSrcSet": "/assets/images/factory-05-dual-head-cnc-acetate-240w.avif 240w",
-    "webpSrcSet": "/assets/images/factory-05-dual-head-cnc-acetate.webp 240w",
-    "fingerprint": "39b45d48da4b7fea427fe90cd4867c07e231e8bc1f9b4605b60f69740ab7b5f6"
+    "width": 600,
+    "height": 338,
+    "avifSrcSet": "/assets/images/factory-05-dual-head-cnc-acetate-320w.avif 320w, /assets/images/factory-05-dual-head-cnc-acetate-480w.avif 480w, /assets/images/factory-05-dual-head-cnc-acetate-600w.avif 600w",
+    "webpSrcSet": "/assets/images/factory-05-dual-head-cnc-acetate-320w.webp 320w, /assets/images/factory-05-dual-head-cnc-acetate-480w.webp 480w, /assets/images/factory-05-dual-head-cnc-acetate.webp 600w",
+    "fingerprint": "43054da50546021f081d9847deaadd020af9de647e31b55c625923bef7a34735"
   },
   "/assets/images/factory-06-acetate-sheet-cutting.webp": {
     "width": 947,
@@ -126,11 +126,11 @@
     "fingerprint": "9db60c320bb6d5487e6d0524e2a53381520c61c7390cfd98e46f43123551360f"
   },
   "/assets/images/factory-10-fabric-sewing-line.webp": {
-    "width": 575,
-    "height": 240,
-    "avifSrcSet": "/assets/images/factory-10-fabric-sewing-line-320w.avif 320w, /assets/images/factory-10-fabric-sewing-line-480w.avif 480w, /assets/images/factory-10-fabric-sewing-line-575w.avif 575w",
-    "webpSrcSet": "/assets/images/factory-10-fabric-sewing-line-320w.webp 320w, /assets/images/factory-10-fabric-sewing-line-480w.webp 480w, /assets/images/factory-10-fabric-sewing-line.webp 575w",
-    "fingerprint": "b024d00e6ca77089cc75b45645f8ae651496070621456050014d955426d75692"
+    "width": 840,
+    "height": 473,
+    "avifSrcSet": "/assets/images/factory-10-fabric-sewing-line-320w.avif 320w, /assets/images/factory-10-fabric-sewing-line-480w.avif 480w, /assets/images/factory-10-fabric-sewing-line-640w.avif 640w, /assets/images/factory-10-fabric-sewing-line-800w.avif 800w, /assets/images/factory-10-fabric-sewing-line-840w.avif 840w",
+    "webpSrcSet": "/assets/images/factory-10-fabric-sewing-line-320w.webp 320w, /assets/images/factory-10-fabric-sewing-line-480w.webp 480w, /assets/images/factory-10-fabric-sewing-line-640w.webp 640w, /assets/images/factory-10-fabric-sewing-line-800w.webp 800w, /assets/images/factory-10-fabric-sewing-line.webp 840w",
+    "fingerprint": "d55ab6ac2630303034419a958cf1bb87901db5dc6788ce6646b83ca80f5c033b"
   },
   "/assets/images/product-bow-clip.webp": {
     "width": 1024,
