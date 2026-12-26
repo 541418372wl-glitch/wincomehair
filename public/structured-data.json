@@ -8,6 +8,8 @@
   "description": "Custom hair accessories manufacturer specializing in hair clips, claw clips, headbands, scrunchies, and private-label collections with category-specific production MOQs.",
   "address": {
     "@type": "PostalAddress",
+    "addressLocality": "Hangzhou",
+    "addressRegion": "Zhejiang",
     "addressCountry": "CN"
   },
   "contactPoint": {

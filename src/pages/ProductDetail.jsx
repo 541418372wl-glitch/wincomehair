@@ -16,10 +16,10 @@ const products = {
     logo: 'Laser engraving, gold foil stamping, metal plate', packaging: 'Individual polybag, custom card, gift box',
     description: [
       'Cellulose acetate claw clips are cut from plant-based acetate sheets — the same material used in premium eyewear frames — then heated and pressed into shape. The result is a clip that is visibly denser, smoother and more polished than injection-molded plastic, with a depth of color that cheap materials cannot reproduce.',
-      'For brands, acetate is the material that sells itself at a $10+ retail price point: it resists cracking and bending for years, feels substantial in the hand, and carries a genuine sustainability story (plant-based and biodegradable under industrial composting). Every clip is fitted with a stainless steel spring tested to 500+ open-close cycles, and all edges are polished to be snag-free.',
+      'Compare the pattern and polished edges of the plant-based cellulose acetate on a physical sample. Check the stainless steel spring for tension and smooth opening.',
       'We produce acetate claw clips in three sizes (6cm / 8cm / 11cm) with 20+ custom Pantone colors and signature tortoiseshell, marble, pearl and translucent effects. Custom production MOQ is 1,000 pcs per design per color; samples and in-stock items may be available below that minimum.',
     ],
-    details: ['Plant-based cellulose acetate (premium eyewear-grade)', 'Cut, heated and polished — denser than molded plastic', 'Stainless steel spring, 500+ open-close cycle tested', 'Glossy, burr-free polished edges', 'Tortoiseshell, marble, pearl & translucent patterns', '3 sizes: 6cm / 8cm / 11cm', '20+ custom Pantone colors', 'Lightweight yet durable', 'Biodegradable under industrial composting', 'Matte, gloss or custom finish'],
+    details: ['Plant-based cellulose acetate (premium eyewear-grade)', 'Cut, heated and polished — denser than molded plastic', 'Stainless steel spring checked for tension on samples', 'Glossy, burr-free polished edges', 'Tortoiseshell, marble, pearl & translucent patterns', '3 sizes: 6cm / 8cm / 11cm', '20+ custom Pantone colors', 'Lightweight yet durable', 'Matte, gloss or custom finish'],
     applications: ['Beauty & haircare brands', 'Boutique retailers', 'Beauty subscription boxes', 'Bridal & event collections', 'Eco-conscious product lines'],
     customization: ['Custom Pantone color matching', 'Tortoiseshell & marble pattern development', 'Laser engraving, foil stamping or metal plate logos', 'Custom packaging: polybag, display card, gift box', 'Order planning per design and color MOQ'],
   },
@@ -30,10 +30,10 @@ const products = {
     logo: 'Laser engraving, metal plate, charm tag', packaging: 'Individual polybag, display card, velvet pouch',
     description: [
       'Metal hair claw clips are die-cast from zinc alloy — the standard metal for hair accessories because it reproduces complex shapes (teeth, cutouts, filigree) at a fraction of the cost of solid-metal machining. Each clip is then electroplated in gold, silver, rose gold or gunmetal.',
-      'The plating is half the product: we use a two-layer process (base coat + top coat) so the color does not chip or fade to reveal the base metal, and the finish is tarnish-resistant for daily use. Springs are stainless steel, fatigue-tested to 500+ cycles, and every edge is polished to avoid snagging. Nickel-free plating is available and EU nickel directive compliant.',
+      'Review the plating color, edge finish and stainless steel spring on physical samples. Nickel-free plating options are available. Confirm destination-market testing by project.',
       'Available in 6cm / 8cm / 11cm sizes with custom plating colors and logo options. Custom production MOQ is 1,000 pcs per design per color; samples and in-stock items may be available below that minimum.',
     ],
-    details: ['Die-cast zinc alloy body — complex shapes at low cost', 'Two-layer electroplating (base + top coat)', 'Finishes: gold, silver, rose gold, gunmetal', 'Stainless steel spring, 500+ cycles tested', 'Tarnish-resistant and moisture-safe', 'Polished, burr-free edges', '3 sizes: 6cm / 8cm / 11cm', 'Nickel-free plating available (EU compliant)', 'Laser engraving, metal plate or charm tag', 'Velvet pouch or display card packaging'],
+    details: ['Die-cast zinc alloy body — complex shapes at low cost', 'Two-layer electroplating (base + top coat)', 'Finishes: gold, silver, rose gold, gunmetal', 'Stainless steel spring, checked on physical samples', 'Tarnish-resistant and moisture-safe', 'Polished, burr-free edges', '3 sizes: 6cm / 8cm / 11cm', 'Nickel-free plating option, subject to market testing', 'Laser engraving, metal plate or charm tag', 'Velvet pouch or display card packaging'],
     applications: ['Fashion jewelry & accessory brands', 'Boutique retail', 'Premium gift lines', 'Bridal and evening wear', 'Durability-focused product lines'],
     customization: ['Custom plating colors & finishes', 'Laser engraving or metal plate logos', 'Charm tag & pendant branding', 'Custom packaging: polybag, card, velvet pouch', 'Order planning per design and color MOQ'],
   },
@@ -113,11 +113,11 @@ const products = {
     sizes: 'Standard (12cm diameter)', finish: 'Matte / Satin sheen',
     logo: 'Woven label, custom printed care tag', packaging: 'Individual card, set box, gift wrap',
     description: [
-      'Our silk scrunchies are made from 100% grade 6A mulberry silk — a natural protein fiber so smooth it slides over hair instead of gripping it, which is why silk is the material hair-care communities recommend for breakage prevention and overnight wear.',
+      'Choose 100% mulberry silk and confirm the fabric weight, finish and care label on the physical sample.',
       'Silk is also breathable, sleeping cooler than polyester alternatives. Seams are reinforced so the scrunchie survives repeated washing, and the covered elastic never twists inside the casing. This is a $15-25 retail product supported by a real, verifiable material story.',
-      'Standard 12cm diameter in classic, slim or extra-large. MOQ from 1,500 pcs. Confirm the bulk production schedule separately. OEKO-TEX certified dyes available.',
+      'Standard 12cm diameter in classic, slim or extra-large. MOQ from 1,500 pcs. Confirm the bulk production schedule separately. Confirm fiber and dye testing requirements by destination market in writing.',
     ],
-    details: ['100% mulberry silk (grade 6A)', 'Ultra-smooth — reduces friction & breakage', 'Breathable natural fiber, sleeps cool', 'Reinforced seam — wash-safe', 'Covered elastic, no twisting', 'Standard 12cm diameter', 'Matte & satin sheen options', 'OEKO-TEX certified dyes', 'Woven silk label', 'Premium gift presentation'],
+    details: ['100% mulberry silk', 'Ultra-smooth — reduces friction & breakage', 'Breathable natural fiber, sleeps cool', 'Reinforced seam — wash-safe', 'Covered elastic, no twisting', 'Standard 12cm diameter', 'Matte & satin sheen options', 'Dye testing confirmed by project', 'Woven silk label', 'Premium gift presentation'],
     applications: ['Luxury beauty brands', 'Sleep & silk-care lines', 'Gift sets & subscription boxes', 'Bridal & bridesmaid gifts', 'Premium boutique retail'],
     customization: ['Custom colors & dye matching', 'Slim / classic / XL sizes', 'Woven label & care tag', 'Gift box & wrap', 'Multi-pack sets'],
   },
@@ -142,10 +142,10 @@ const products = {
     logo: 'Printed label, custom tag', packaging: 'Multi-pack, display card, bulk pack',
     description: [
       'Cotton hair ties are the everyday essential: soft knit cotton wrapped over a wide elastic core that holds without digging into fine or sensitive hair. Kids\' lines and subscription boxes run on these in bulk.',
-      'Choose 100% cotton or organic cotton with OEKO-TEX certified dyes — a requirement for EU and US markets that also gives your packaging a verifiable claim. Multi-pack options are available; confirm the bulk production schedule separately.',
+      'Choose 100% cotton or organic cotton. Confirm fiber documentation and destination-market dye testing by project. Multi-pack options are available. Confirm the production schedule separately.',
       'Standard 10cm diameter, slim or classic. MOQ from 1,500 pcs with bulk-friendly pricing.',
     ],
-    details: ['100% cotton or organic cotton', 'Soft & gentle on fine hair', 'Wide elastic core — no digging', 'OEKO-TEX certified dyes', 'Knit & jersey options', 'Standard 10cm diameter', 'Multi-pack friendly', 'Custom printed labels', 'Production schedule on request', 'Cost-effective for volume'],
+    details: ['100% cotton or organic cotton', 'Soft & gentle on fine hair', 'Wide elastic core — no digging', 'Dye testing confirmed by project', 'Knit & jersey options', 'Standard 10cm diameter', 'Multi-pack friendly', 'Custom printed labels', 'Production schedule on request', 'Cost-effective for volume'],
     applications: ['Everyday essentials brands', 'Kids\' & baby lines', 'Subscription boxes', 'Budget-friendly retail', 'Promotional packs'],
     customization: ['Organic cotton option', 'Colors & multi-packs', 'Printed label & tag', 'Bulk packaging', 'Custom size'],
   },
@@ -198,10 +198,10 @@ const products = {
     logo: 'Laser engraving, foil stamping', packaging: 'Individual polybag, display card, gift box',
     description: [
       'Rectangular claw clips bring a modern, architectural silhouette to the category: an open-frame design with a clean central cutout, made from cellulose acetate or resin in tortoiseshell, pearl, mint and matte black. The angular shape reads instantly contemporary in product photography.',
-      'Under the minimal look is the same engineering as our curved clips: a stainless steel spring tested to 500+ cycles, polished edges, and interlocking teeth that hold fine and medium hair securely. This is a fast-growing shape in the trend-driven segment — office-chic and social media styling.',
+      'Under the minimal look is the same engineering as our curved clips: a stainless steel spring checked on physical samples, polished edges, and interlocking teeth that hold fine and medium hair securely. This is a fast-growing shape in the trend-driven segment — office-chic and social media styling.',
       'Available in 7cm and 9cm sizes with custom Pantone colors, marble and tortoiseshell patterns. Custom production MOQ is 1,000 pcs per design per color; samples and in-stock items may be available below that minimum.',
     ],
-    details: ['Modern open-frame rectangular design', 'Cellulose acetate or resin body', 'Stainless steel spring, 500+ cycles tested', 'Polished, burr-free edges', 'Tortoiseshell, marble, pearl, mint & black', '2 sizes: 7cm / 9cm', 'Secure interlocking teeth', 'Custom Pantone colors', 'Laser engraving / foil stamping logos', 'Display card & gift box packaging'],
+    details: ['Modern open-frame rectangular design', 'Cellulose acetate or resin body', 'Stainless steel spring, checked on physical samples', 'Polished, burr-free edges', 'Tortoiseshell, marble, pearl, mint & black', '2 sizes: 7cm / 9cm', 'Secure interlocking teeth', 'Custom Pantone colors', 'Laser engraving / foil stamping logos', 'Display card & gift box packaging'],
     applications: ['Modern & minimalist brands', 'Office-chic styling', 'Social media-driven fashion', 'Boutique retail', 'Gift sets'],
     customization: ['Custom colors & marble patterns', 'Laser engraving or foil stamping', 'Sizing confirmed per design', 'Display card & gift box', 'Order planning per design and color MOQ'],
   },
@@ -585,7 +585,7 @@ export default function ProductDetail() {
           <p className="section-label !text-champagne">Start Your Project</p>
           <h2 className="text-display-md mb-4">Ready to Talk to a <span className="text-champagne italic font-light">Factory Directly?</span></h2>
           <p className="text-white/60 text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
-            Free design mockup and factory-direct quote within 24 hours. Production MOQs vary by category; samples and in-stock items may be available below the custom minimum.
+            Share your target style, quantity by color, branding and destination market for a written quotation and sample plan. Production MOQs vary by category; samples and in-stock items may be available below the custom minimum.
           </p>
           <Link
             to={`/contact?product=${encodeURIComponent(id)}#stock-inquiry`}

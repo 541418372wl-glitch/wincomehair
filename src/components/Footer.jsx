@@ -20,7 +20,7 @@ const footerLinks = {
   Company: [
     { to: '/about', label: 'About Us' },
     { to: '/manufacturer-profile', label: 'Manufacturer Profile' },
-    { to: '/about', label: 'Our Factory' },
+    { to: '/about', label: 'Production Lines' },
     { to: '/faq', label: 'FAQ' },
     { to: '/contact', label: 'Contact' },
   ],
@@ -37,7 +37,7 @@ export default function Footer() {
               <span className="text-[10px] tracking-[0.2em] uppercase text-white/50">Hair Accessories</span>
             </div>
             <p className="text-sm text-white/50 leading-relaxed max-w-xs">
-              Custom hair accessories manufacturer for global brands. OEM/ODM, category-specific MOQs, worldwide shipping.
+              Operated from Hangzhou, China with specialized partner production lines in China. OEM/ODM hair accessories, clear category MOQs and worldwide shipping.
             </p>
           </div>
 

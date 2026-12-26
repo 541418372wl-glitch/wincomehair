@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import BuyerSourcingResources from '../components/BuyerSourcingResources';
+import { ProductionGallery } from '../components/PartnerProduction';
 import BuyerTypeLinks from '../components/BuyerTypeLinks';
 
 const capabilities = [
@@ -8,11 +9,11 @@ const capabilities = [
   { title: 'Material Selection', icon: 'M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7', desc: 'Choose from cellulose acetate, zinc alloy, mulberry silk, premium satin, organic cotton, velvet, and more.' },
   { title: 'Packaging Design', icon: 'M20 12H4m16 0l-4-4m4 4l-4 4', desc: 'Custom packaging from individual cards to luxury gift boxes. Complete unboxing experience design.' },
   { title: 'Size & Shape', icon: 'M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z', desc: 'Discuss custom dimensions and shapes for the selected style. Confirm the need for new tooling, minimums and any fees in the quotation.' },
-  { title: 'Quality Assurance', icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z', desc: 'Multi-stage QC inspection at raw material, in-process, and final stages. AQL 2.5 standard with final random inspection reports.' },
+  { title: 'Quality Assurance', icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z', desc: 'Incoming material checks, in-process verification and pre-shipment inspection aligned with your approved sample and written tolerances.' },
 ];
 
 const materialsList = [
-  { name: 'Cellulose Acetate', use: 'Claw clips, barrettes, hair pins', eco: 'Plant-based, biodegradable option' },
+  { name: 'Cellulose Acetate', use: 'Claw clips, barrettes, hair pins', eco: 'Plant-based sheet material (confirm supporting claims before retail labeling)' },
   { name: 'Zinc Alloy', use: 'Metal clips, headband frames', eco: 'Recyclable metal' },
   { name: 'Mulberry Silk', use: 'Scrunchies, hair ties, ribbons', eco: 'Natural protein fiber' },
   { name: 'Premium Satin', use: 'Bows, ribbons, headband wraps', eco: 'Polyester or silk blend' },
@@ -101,6 +102,8 @@ export default function Customization() {
             ))}
           </div>
         </div>
+
+        <ProductionGallery ids={[1, 6, 5, 3, 7, 10]} />
 
         <section id="private-label-moq" aria-labelledby="private-label-title" className="scroll-mt-28 mb-24 grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
           <div>

@@ -54,7 +54,7 @@ export default function Products() {
             ['By category', 'Custom MOQ'],
             ['About 15 days', 'Physical sampling'],
             ['Confirm separately', 'Bulk production'],
-            ['50+ countries', 'Export experience'],
+            ['Worldwide', 'Export shipping by quote'],
           ].map(([value, label], index) => (
             <div key={label} className={`p-5 md:p-6 ${index < 3 ? 'md:border-r md:border-bronze/10' : ''} ${index < 2 ? 'border-b border-bronze/10 md:border-b-0' : ''} ${index % 2 === 0 ? 'border-r border-bronze/10 md:border-r' : ''}`}>
               <p className="font-display text-xl text-navy">{value}</p>

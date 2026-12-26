@@ -68,7 +68,7 @@ const sources = [];
 for (const directory of ['assets/images', 'images/blog']) {
   for (const file of await fs.readdir(path.join(publicDir, directory))) {
     if (!/\.(webp|jpe?g|png)$/i.test(file) || /-\d+w?\.[^.]+$/i.test(file)) continue;
-    if (directory === 'assets/images' && !/^(product|selected|blog|claw|clip|bow|scrunchie|headband)-/i.test(file)) continue;
+    if (directory === 'assets/images' && !/^(product|selected|blog|claw|clip|bow|scrunchie|headband|factory)-/i.test(file)) continue;
     sources.push('/' + directory + '/' + file);
   }
 }

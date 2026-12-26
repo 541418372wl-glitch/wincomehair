@@ -62,6 +62,76 @@
     "webpSrcSet": "/assets/images/blog-silk-vs-satin-320w.webp 320w, /assets/images/blog-silk-vs-satin-480w.webp 480w, /assets/images/blog-silk-vs-satin-640w.webp 640w, /assets/images/blog-silk-vs-satin-800w.webp 800w, /assets/images/blog-silk-vs-satin.webp 1024w",
     "fingerprint": "d8fa9e83d9ae9ffe9e6007e63c21b2910042cfc64c9d8f246c178b34292b49be"
   },
+  "/assets/images/factory-01-acetate-sheets.webp": {
+    "width": 913,
+    "height": 512,
+    "avifSrcSet": "/assets/images/factory-01-acetate-sheets-320w.avif 320w, /assets/images/factory-01-acetate-sheets-480w.avif 480w, /assets/images/factory-01-acetate-sheets-640w.avif 640w, /assets/images/factory-01-acetate-sheets-800w.avif 800w, /assets/images/factory-01-acetate-sheets-913w.avif 913w",
+    "webpSrcSet": "/assets/images/factory-01-acetate-sheets-320w.webp 320w, /assets/images/factory-01-acetate-sheets-480w.webp 480w, /assets/images/factory-01-acetate-sheets-640w.webp 640w, /assets/images/factory-01-acetate-sheets-800w.webp 800w, /assets/images/factory-01-acetate-sheets.webp 913w",
+    "fingerprint": "4245c93475588341d9c2480cc54e7ee00fe5e0cb8973e068fe612d78499b9792"
+  },
+  "/assets/images/factory-02-heat-press-acetate.webp": {
+    "width": 1400,
+    "height": 778,
+    "avifSrcSet": "/assets/images/factory-02-heat-press-acetate-320w.avif 320w, /assets/images/factory-02-heat-press-acetate-480w.avif 480w, /assets/images/factory-02-heat-press-acetate-640w.avif 640w, /assets/images/factory-02-heat-press-acetate-800w.avif 800w, /assets/images/factory-02-heat-press-acetate-1024w.avif 1024w",
+    "webpSrcSet": "/assets/images/factory-02-heat-press-acetate-320w.webp 320w, /assets/images/factory-02-heat-press-acetate-480w.webp 480w, /assets/images/factory-02-heat-press-acetate-640w.webp 640w, /assets/images/factory-02-heat-press-acetate-800w.webp 800w, /assets/images/factory-02-heat-press-acetate-1024w.webp 1024w",
+    "fingerprint": "533cdd9126416f94b2950c87de5b74c73276e60665676f5332e21e5d4f7f643b"
+  },
+  "/assets/images/factory-03-uv-coating-line.webp": {
+    "width": 880,
+    "height": 495,
+    "avifSrcSet": "/assets/images/factory-03-uv-coating-line-320w.avif 320w, /assets/images/factory-03-uv-coating-line-480w.avif 480w, /assets/images/factory-03-uv-coating-line-640w.avif 640w, /assets/images/factory-03-uv-coating-line-800w.avif 800w, /assets/images/factory-03-uv-coating-line-880w.avif 880w",
+    "webpSrcSet": "/assets/images/factory-03-uv-coating-line-320w.webp 320w, /assets/images/factory-03-uv-coating-line-480w.webp 480w, /assets/images/factory-03-uv-coating-line-640w.webp 640w, /assets/images/factory-03-uv-coating-line-800w.webp 800w, /assets/images/factory-03-uv-coating-line.webp 880w",
+    "fingerprint": "9dee83bcdda2250296389f043f26fe832905134521972b2e8a5d2550c4eeebb5"
+  },
+  "/assets/images/factory-04-hand-finishing-qc.webp": {
+    "width": 1129,
+    "height": 635,
+    "avifSrcSet": "/assets/images/factory-04-hand-finishing-qc-320w.avif 320w, /assets/images/factory-04-hand-finishing-qc-480w.avif 480w, /assets/images/factory-04-hand-finishing-qc-640w.avif 640w, /assets/images/factory-04-hand-finishing-qc-800w.avif 800w, /assets/images/factory-04-hand-finishing-qc-1024w.avif 1024w",
+    "webpSrcSet": "/assets/images/factory-04-hand-finishing-qc-320w.webp 320w, /assets/images/factory-04-hand-finishing-qc-480w.webp 480w, /assets/images/factory-04-hand-finishing-qc-640w.webp 640w, /assets/images/factory-04-hand-finishing-qc-800w.webp 800w, /assets/images/factory-04-hand-finishing-qc-1024w.webp 1024w",
+    "fingerprint": "760e1bab235842c6b741f04343835124503e4124de07dfff69c9da064a0330c1"
+  },
+  "/assets/images/factory-05-dual-head-cnc-acetate.webp": {
+    "width": 600,
+    "height": 338,
+    "avifSrcSet": "/assets/images/factory-05-dual-head-cnc-acetate-320w.avif 320w, /assets/images/factory-05-dual-head-cnc-acetate-480w.avif 480w, /assets/images/factory-05-dual-head-cnc-acetate-600w.avif 600w",
+    "webpSrcSet": "/assets/images/factory-05-dual-head-cnc-acetate-320w.webp 320w, /assets/images/factory-05-dual-head-cnc-acetate-480w.webp 480w, /assets/images/factory-05-dual-head-cnc-acetate.webp 600w",
+    "fingerprint": "43054da50546021f081d9847deaadd020af9de647e31b55c625923bef7a34735"
+  },
+  "/assets/images/factory-06-acetate-sheet-cutting.webp": {
+    "width": 947,
+    "height": 532,
+    "avifSrcSet": "/assets/images/factory-06-acetate-sheet-cutting-320w.avif 320w, /assets/images/factory-06-acetate-sheet-cutting-480w.avif 480w, /assets/images/factory-06-acetate-sheet-cutting-640w.avif 640w, /assets/images/factory-06-acetate-sheet-cutting-800w.avif 800w, /assets/images/factory-06-acetate-sheet-cutting-947w.avif 947w",
+    "webpSrcSet": "/assets/images/factory-06-acetate-sheet-cutting-320w.webp 320w, /assets/images/factory-06-acetate-sheet-cutting-480w.webp 480w, /assets/images/factory-06-acetate-sheet-cutting-640w.webp 640w, /assets/images/factory-06-acetate-sheet-cutting-800w.webp 800w, /assets/images/factory-06-acetate-sheet-cutting.webp 947w",
+    "fingerprint": "3b5503e7982eb90be8072a9a68dc564166f9ff904fe9183013e6b767ae247fa3"
+  },
+  "/assets/images/factory-07-laser-logo-marking.webp": {
+    "width": 699,
+    "height": 430,
+    "avifSrcSet": "/assets/images/factory-07-laser-logo-marking-320w.avif 320w, /assets/images/factory-07-laser-logo-marking-480w.avif 480w, /assets/images/factory-07-laser-logo-marking-640w.avif 640w, /assets/images/factory-07-laser-logo-marking-699w.avif 699w",
+    "webpSrcSet": "/assets/images/factory-07-laser-logo-marking-320w.webp 320w, /assets/images/factory-07-laser-logo-marking-480w.webp 480w, /assets/images/factory-07-laser-logo-marking-640w.webp 640w, /assets/images/factory-07-laser-logo-marking.webp 699w",
+    "fingerprint": "d1f222569bf7cf2871823e8d8d183339bc1491cc882db5d16e561b16cfabf862"
+  },
+  "/assets/images/factory-08-gloved-assembly.webp": {
+    "width": 664,
+    "height": 285,
+    "avifSrcSet": "/assets/images/factory-08-gloved-assembly-320w.avif 320w, /assets/images/factory-08-gloved-assembly-480w.avif 480w, /assets/images/factory-08-gloved-assembly-640w.avif 640w, /assets/images/factory-08-gloved-assembly-664w.avif 664w",
+    "webpSrcSet": "/assets/images/factory-08-gloved-assembly-320w.webp 320w, /assets/images/factory-08-gloved-assembly-480w.webp 480w, /assets/images/factory-08-gloved-assembly-640w.webp 640w, /assets/images/factory-08-gloved-assembly.webp 664w",
+    "fingerprint": "59735feb63c15d33610cc226426c19a30a61ee888703e976dab9cf57a724a80c"
+  },
+  "/assets/images/factory-09-claw-clip-qc-inspection.webp": {
+    "width": 1188,
+    "height": 740,
+    "avifSrcSet": "/assets/images/factory-09-claw-clip-qc-inspection-320w.avif 320w, /assets/images/factory-09-claw-clip-qc-inspection-480w.avif 480w, /assets/images/factory-09-claw-clip-qc-inspection-640w.avif 640w, /assets/images/factory-09-claw-clip-qc-inspection-800w.avif 800w, /assets/images/factory-09-claw-clip-qc-inspection-1024w.avif 1024w",
+    "webpSrcSet": "/assets/images/factory-09-claw-clip-qc-inspection-320w.webp 320w, /assets/images/factory-09-claw-clip-qc-inspection-480w.webp 480w, /assets/images/factory-09-claw-clip-qc-inspection-640w.webp 640w, /assets/images/factory-09-claw-clip-qc-inspection-800w.webp 800w, /assets/images/factory-09-claw-clip-qc-inspection-1024w.webp 1024w",
+    "fingerprint": "9db60c320bb6d5487e6d0524e2a53381520c61c7390cfd98e46f43123551360f"
+  },
+  "/assets/images/factory-10-fabric-sewing-line.webp": {
+    "width": 840,
+    "height": 473,
+    "avifSrcSet": "/assets/images/factory-10-fabric-sewing-line-320w.avif 320w, /assets/images/factory-10-fabric-sewing-line-480w.avif 480w, /assets/images/factory-10-fabric-sewing-line-640w.avif 640w, /assets/images/factory-10-fabric-sewing-line-800w.avif 800w, /assets/images/factory-10-fabric-sewing-line-840w.avif 840w",
+    "webpSrcSet": "/assets/images/factory-10-fabric-sewing-line-320w.webp 320w, /assets/images/factory-10-fabric-sewing-line-480w.webp 480w, /assets/images/factory-10-fabric-sewing-line-640w.webp 640w, /assets/images/factory-10-fabric-sewing-line-800w.webp 800w, /assets/images/factory-10-fabric-sewing-line.webp 840w",
+    "fingerprint": "d55ab6ac2630303034419a958cf1bb87901db5dc6788ce6646b83ca80f5c033b"
+  },
   "/assets/images/product-bow-clip.webp": {
     "width": 1024,
     "height": 1024,

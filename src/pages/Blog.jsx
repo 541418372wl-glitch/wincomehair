@@ -121,7 +121,7 @@ export default function Blog() {
           <div>
             <h2 className="text-display-md mb-3">Have a Project in Mind?</h2>
             <p className="text-white/60 text-lg max-w-xl">
-              Get a free design mockup and factory-direct quote within 24 hours. Production MOQs are listed by category.
+              Share your style, quantity by color, branding and destination market for a written quotation and sample plan. Production MOQs are listed by category.
             </p>
           </div>
           <Link to="/contact" className="btn-gold shrink-0">

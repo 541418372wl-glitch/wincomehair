@@ -1,34 +1,35 @@
 import { Link } from 'react-router-dom';
+import { ProductionPhoto } from '../components/PartnerProduction';
 
 const stages = [
   {
     title: 'Raw Material Inspection',
-    desc: 'All incoming materials — acetate sheets, metals, fabrics, pearls, and packaging — are inspected against our material specification sheets before entering production.',
-    items: ['Material certification verification', 'Color and texture matching against Pantone standards', 'Surface defect screening for scratches, bubbles, unevenness', 'Metal plating thickness and adhesion testing'],
+    desc: 'Compare incoming materials with the approved specifications before cutting or assembly.',
+    items: ['Review agreed material documentation', 'Compare color and texture with the reference swatch', 'Check sheets for scratches and bubbles', 'Confirm plating requirements'],
   },
   {
     title: 'In-Process Quality Control',
-    desc: 'Dedicated QC inspectors monitor every production stage. We check 5-10 samples per batch at each workstation before the next stage begins.',
+    desc: 'In-process checkpoints verify dimensions, finish, spring function and assembly against the approved pre-production sample across production stages.',
     items: ['Spring mechanism tension and durability testing', 'Edge finishing and burr inspection', 'Adhesive strength for embellished and multi-part products', 'Dimensional accuracy against approved sample specs'],
   },
   {
-    title: 'Final Random Inspection',
-    desc: 'Before shipment, every order undergoes AQL 2.5 random sampling inspection. A detailed inspection report is provided upon request.',
-    items: ['AQL 2.5 Level II sampling standard', 'Visual appearance, color consistency, logo accuracy', 'Packaging integrity and labeling verification', 'Pull test, drop test, and functional checks as applicable'],
+    title: 'Pre-Shipment Inspection',
+    desc: 'Before shipment, finished goods are inspected against the approved sample and written order tolerances (visual finish, color consistency, logo placement, function and carton packing). Agreed inspection criteria or third-party inspection arrangements are confirmed before bulk production.',
+    items: ['Agreed sampling plan', 'Color, surface and logo checks', 'Packaging and labeling review', 'Functional checks by product'],
   },
   {
     title: 'Pre-Shipment Documentation',
-    desc: 'We provide complete documentation for every order — inspection reports, compliance certificates, and shipping documents.',
-    items: ['Third-party testing reports (available on request)', 'REACH, RoHS compliance documentation', 'OEKO-TEX certification for textile products', 'FSC-certified packaging documentation'],
+    desc: "Order-specific inspection summaries, commercial shipping documents and project-arranged third-party lab testing (such as U.S. Prop 65, CPSIA for children's products, or EU REACH where applicable) are confirmed before sampling.",
+    items: ['Inspection summary', 'Shipping documents', 'Agreed test scope and laboratory reports'],
   },
 ];
 
 const testItems = [
-  { category: 'Metal Clips', tests: 'Spring fatigue test (500+ cycles), plating adhesion, nickel release (EU compliant), edge sharpness' },
-  { category: 'Acetate Claws', tests: 'Drop test (1m), color fastness, dimensional stability, surface scratch resistance' },
-  { category: 'Fabric Accessories', tests: 'Color fastness to washing/rubbing, seam strength, dye safety (OEKO-TEX), shrinkage' },
-  { category: 'Pearl & Rhinestone', tests: 'Adhesion strength, tarnish resistance, lead & heavy metal content, setting security' },
-  { category: 'Packaging', tests: 'Print registration accuracy, glue adhesion, fold endurance, moisture resistance' },
+  { category: 'Metal Clips', tests: 'Spring tension, plating finish, edge smoothness and any agreed nickel testing' },
+  { category: 'Acetate Claws', tests: 'Tooth alignment, smooth opening, polished edges and dimensions' },
+  { category: 'Fabric Accessories', tests: 'Seam strength, elastic recovery, color transfer and care instructions' },
+  { category: 'Pearl & Rhinestone', tests: 'Setting security, placement and agreed material tests' },
+  { category: 'Packaging', tests: 'Print alignment, barcode placement and carton packing' },
 ];
 
 export default function Quality() {
@@ -38,10 +39,13 @@ export default function Quality() {
         <p className="section-label">Quality Assurance</p>
         <h1 className="text-display-lg text-navy mb-4">Hair Accessories <span className="text-gold">Quality Control & Compliance</span></h1>
         <p className="text-tan text-lg max-w-3xl mb-16 leading-relaxed">
-          Every order moves through incoming-material inspection, in-process checks, AQL 2.5 final random inspection and pre-shipment documentation. Product-specific tests and destination-market requirements are agreed before sampling so the approved sample becomes the production reference.
+          Approve a physical sample and written tolerances before bulk production. Our partner lines use them to check incoming materials, work in progress and finished pieces before shipment.
         </p>
 
-        {/* QC Stages */}
+        <div className="mb-16 max-w-3xl">
+          <ProductionPhoto id={9} eager sizes="(min-width: 768px) 768px, 100vw" />
+          <p className="mt-2 text-sm text-tan">At a partner workshop, the inspector closes the clip to compare tooth spacing and checks the spring by hand.</p>
+        </div>
         <div className="space-y-16 mb-24">
           {stages.map((stage, i) => (
             <div key={stage.title} className="grid md:grid-cols-12 gap-8">
@@ -68,7 +72,7 @@ export default function Quality() {
 
         {/* Test Standards Table */}
         <div className="mb-24">
-          <h2 className="text-display-sm text-navy mb-8">Testing <span className="text-gold">Standards</span> by Product Category</h2>
+          <h2 className="text-display-sm text-navy mb-8">Sample Checks by Product Category</h2>
           <div className="border border-bronze/10">
             {testItems.map((item, i) => (
               <div key={item.category} className={`grid md:grid-cols-5 gap-4 p-6 ${i < testItems.length - 1 ? 'border-b border-bronze/10' : ''}`}>
@@ -83,16 +87,15 @@ export default function Quality() {
           </div>
         </div>
 
-        {/* Certifications */}
+
         <div className="bg-navy text-white p-12 md:p-20 mb-24">
-          <p className="text-xs font-medium tracking-[0.15em] uppercase text-champagne mb-4">Certifications</p>
-          <h2 className="text-display-sm mb-8">Built to <span className="text-champagne italic font-light">Global Standards</span></h2>
+          <h2 className="text-display-sm mb-8">Destination-Market Compliance &amp; Pre-Shipment Verification</h2>
           <div className="grid md:grid-cols-4 gap-6">
             {[
-              { name: 'BSCI', desc: 'Social compliance audited — ethical manufacturing' },
-              { name: 'ISO 9001', desc: 'Quality management system certified' },
-              { name: 'OEKO-TEX', desc: 'Textiles tested for harmful substances' },
-              { name: 'REACH / RoHS', desc: 'EU chemical safety compliance' },
+              { name: 'Approved Reference Sample', desc: 'Record approved materials, dimensions and tolerances before production.' },
+              { name: 'U.S. Market (Prop 65 / CPSIA)', desc: 'Identify the intended age group and confirm any applicable testing with the buyer and lab.' },
+              { name: 'EU & UK (REACH / Nickel)', desc: 'Confirm the destination, contact materials and applicable nickel testing before sampling.' },
+              { name: 'Third-Party Inspection', desc: 'Agree on scope, fees and timing with the inspection provider before bulk production.' },
             ].map(cert => (
               <div key={cert.name} className="border border-white/10 p-6 text-center">
                 <svg className="w-10 h-10 text-champagne mx-auto mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
