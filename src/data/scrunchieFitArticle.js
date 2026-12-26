@@ -266,7 +266,7 @@ export const scrunchieFitArticle = {
     },
     {
       "t": "p",
-      "x": "Explore our [scrunchies and hair ties](/products/category/scrunchies), or [send WINCOME your sampling brief](/contact) to discuss available options."
+      "x": "Explore our [scrunchies and hair ties](/products/category/scrunchies), or [send WINCOME your sampling brief](/contact?category=scrunchies#stock-inquiry) to discuss available options."
     }
   ]
 };

@@ -72,7 +72,7 @@ export const productCategories = [
   {
     slug: 'scrunchies',
     shortName: 'Scrunchies',
-    title: 'Custom Scrunchies for Wholesale Buyers',
+    title: 'Wholesale Scrunchies & Custom Scrunchie Manufacturer',
     intro: 'Compare scrunchie styles by fabric, finished size and decorative detail. Start with the selected styles below, then send your preferred colors, quantities and destination for an availability check and quote.',
     buyerNotes: [
       'Mulberry silk and satin for smooth premium or sleep-focused positioning.',

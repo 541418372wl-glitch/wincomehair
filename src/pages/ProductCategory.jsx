@@ -5,6 +5,9 @@ import { productCategoryMeta } from '../data/productCategoryMeta';
 import { productMeta } from '../data/productMeta';
 import { ORGANIZATION_ID, SITE, WEBSITE_ID } from '../components/SEO';
 import SelectedProductStyles from '../components/SelectedProductStyles';
+import InquiryForm from '../components/InquiryForm';
+import { inquiryProductCategory } from '../data/productInquiry';
+import { waLink } from '../lib/whatsapp';
 import BowSourcingGuide from '../components/BowSourcingGuide';
 import { selectedProductStyles, selectedProductPath } from '../data/selectedProductStyles';
 
@@ -37,6 +40,32 @@ function ProductCard({ product }) {
         </span>
       </div>
     </Link>
+  );
+}
+
+function OemSpecTable({ table }) {
+  return (
+    <section className="container-site section-gap" aria-labelledby={table.id}>
+      <h2 id={table.id} className="text-display-sm text-navy">{table.title}</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-tan">{table.intro}</p>
+      <div role="region" aria-labelledby={table.id} tabIndex={0} className="mt-6 overflow-x-auto border border-bronze/20">
+        <table className="w-full min-w-[42rem] border-collapse text-left text-sm leading-relaxed">
+          <caption className="sr-only">{table.caption}</caption>
+          <thead className="bg-navy text-white">
+            <tr>{table.headers.map(header => <th key={header} scope="col" className="p-4 font-medium">{header}</th>)}</tr>
+          </thead>
+          <tbody>
+            {table.rows.map(([fabric, ...cells]) => (
+              <tr key={fabric} className="border-t border-bronze/10 align-top even:bg-sand/40">
+                <th scope="row" className="w-1/5 p-4 text-navy">{fabric}</th>
+                {cells.map((cell, i) => <td key={table.headers[i + 1]} className="p-4 text-tan last:whitespace-nowrap">{cell}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-4 text-sm leading-relaxed text-tan">{table.note}</p>
+    </section>
   );
 }
 
@@ -158,6 +187,8 @@ export default function ProductCategory() {
           <p className="mt-6 max-w-3xl leading-relaxed text-tan">{content.sourcingOverview.branding}</p>
         </section>
       ) : null}
+
+      {content.oemSpecTable && <OemSpecTable table={content.oemSpecTable} />}
 
       <section className="border-y border-bronze/10 bg-sand/40">
         <div className="container-site py-10 md:py-14">
@@ -308,6 +339,24 @@ export default function ProductCategory() {
               <p className="px-6 pb-6 text-sm leading-relaxed text-tan">{item.a}</p>
             </details>
           ))}
+        </div>
+      </section>
+
+      <section id="category-inquiry" className="border-t border-bronze/10 bg-white">
+        <div className="container-site section-gap grid gap-8 lg:grid-cols-[2fr_3fr] lg:gap-16">
+          <div className="min-w-0 space-y-5 leading-relaxed text-tan">
+            <h2 className="text-display-sm text-navy">Request a {data.shortName} Quote</h2>
+            <p>WINCOME Hair Accessories · Operated from Hangzhou, China (cooperating with specialized China production lines).</p>
+            {category === 'hair-claw-clips' && (
+              <p>Three listed stock claw clip styles start at 500 pcs per style per color (<a href="#selected-styles" className="underline">compare stock styles above</a>); custom production starts at 1,000 pcs per design per color.</p>
+            )}
+            <div className="flex flex-wrap gap-x-5 gap-y-2 text-navy underline">
+              <a href={waLink('Hello WINCOME, I would like a quote for ' + data.shortName + '.')} target="_blank" rel="noopener noreferrer" data-analytics-location="category_inquiry_whatsapp">WhatsApp</a>
+              <a href="mailto:info@wincomehair.com" data-analytics-location="category_inquiry_email">info@wincomehair.com</a>
+            </div>
+          </div>
+          <InquiryForm key={category} presetCategory={inquiryProductCategory({ category })}
+            idPrefix="cat-" formId="category-inquiry-form" lazyChallenge />
         </div>
       </section>
 

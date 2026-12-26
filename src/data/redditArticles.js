@@ -74,7 +74,7 @@ export const redditArticles = [
         'Check that decorative parts and grip inserts remain bonded after warm and humid storage.',
         'Approve a size chart using usable capacity and target hairstyle, not length alone.',
       ] },
-      { t: 'p', x: 'For lightweight custom options, compare [cellulose acetate claw clips](/products/claw-acetate) with [engineered plastic claw clips](/products/claw-plastic). Buyers developing a fine-hair collection can [request a design review and sample quote](/contact) with their target size, weight and tooth layout.' },
+      { t: 'p', x: 'For lightweight custom options, compare [cellulose acetate claw clips](/products/claw-acetate) with [engineered plastic claw clips](/products/claw-plastic). Buyers developing a fine-hair collection can [request a design review and sample quote](/contact?category=claw-clips#stock-inquiry) with their target size, weight and tooth layout.' },
       { t: 'faq', items: [
         { q: 'What type of claw clip is best for fine hair?', a: 'A lightweight small-to-medium clip with close tooth spacing, inner or double-row teeth and a jaw that still applies light pressure around the twist is a strong starting point.' },
         { q: 'Why does my claw clip keep sliding down?', a: 'The common causes are excess clip weight, a jaw that is too large for the hair bundle, too few tooth contact points or a very slick inner surface.' },
@@ -239,7 +239,7 @@ export const redditArticles = [
         'Check elastic recovery or core symmetry after repeated wear and warm storage.',
         'Use claim language such as “soft padded ends” only when the production inspection can verify it.',
       ] },
-      { t: 'p', x: 'Compare [custom padded headbands](/products/headband-padded), [braided headbands](/products/headband-braided) and [satin headbands](/products/headband-satin) for different comfort and grip directions. Brands can [request a fit-focused sample consultation](/contact) with target dimensions, fabric and decoration requirements.' },
+      { t: 'p', x: 'Compare [custom padded headbands](/products/headband-padded), [braided headbands](/products/headband-braided) and [satin headbands](/products/headband-satin) for different comfort and grip directions. Brands can [request a fit-focused sample consultation](/contact?category=headbands#stock-inquiry) with target dimensions, fabric and decoration requirements.' },
       { t: 'p', x: 'Build a fit assortment from the [custom headband collection](/products/category/headbands). If the brief calls for a decorative piece with no full band, compare the backings in the [hair bow collection](/products/category/hair-bows). The [China sourcing guide](/blog/how-to-source-hair-accessories-from-china) explains how to document the approved sample and its tolerances before bulk production.' },
       { t: 'faq', items: [
         { q: 'Why do headbands hurt behind my ears?', a: 'The band ends may concentrate too much pressure on a small area. A wider curve, softer rounded tips, lower tension and lighter decoration can improve comfort.' },

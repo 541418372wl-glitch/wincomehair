@@ -90,6 +90,40 @@ export const productCategoryContent = {
     ],
   },
   scrunchies: {
+    oemSpecTable: {
+      id: 'scrunchie-oem-spec-table',
+      title: 'Scrunchie OEM Material & Specification Matrix',
+      intro: 'Compare the four core scrunchie fabrics, listed widths and sample checks before requesting a quotation. Coordinated from Hangzhou, China with specialized cut-and-sew production lines; confirm final color splits, pack formats and sample charges in writing.',
+      caption: 'Compare mulberry silk, polyester satin, velvet and cotton scrunchies by width, branding and packaging options, sample checks and production MOQ.',
+      headers: ['Fabric Option', 'Listed Widths & Diameters', 'Branding, Sets & Sample Checks', 'Production MOQ'],
+      rows: [
+        [
+          '100% Mulberry Silk',
+          '2, 4, 6 and 8 cm listed widths (~6, 8, 12 and 16 cm outer diameters); 12 cm catalog style; 1 cm skinny width and custom diameters quoted on request',
+          'Woven labels (including compact / micro-tab placement), hang tags, gift boxes or coordinated sets; confirm fabric hand-feel, seam finish, elastic recovery and care label on ~15-day sample',
+          '1,500 pcs',
+        ],
+        [
+          'Polyester Satin (incl. Charmeuse / Ruffled / Bow)',
+          '12 cm ruffled and bow styles, 12–14 cm rhinestone satin, 16–18 cm oversized satin; custom diameters on request',
+          'Salon bulk packs or retail display cards and pouches; check sheen, gather fullness, hot-fix stone adhesion and cold hand-wash care instructions on sample',
+          '1,500 pcs',
+        ],
+        [
+          'Velvet',
+          '12 cm listed outer diameter; custom mini to oversized widths on request',
+          'Seasonal retail palettes, woven labels, cards or gift multi-packs; verify pile direction, seam closure and 2-wrap vs 3-wrap elastic tension on sample',
+          '1,500 pcs',
+        ],
+        [
+          'Cotton',
+          '10 cm listed outer diameter; custom widths and knit textures on request',
+          'Everyday, kids or multi-pack retail assortments; verify knit texture, relaxed elastic loop and post-wash recovery on sample',
+          '1,500 pcs',
+        ],
+      ],
+      note: 'Samples and available stock below 1,500 pcs are confirmed separately. Bulk unit pricing, mixed-size/color allocations and salon-bulk versus retail gift-box packaging are quoted by project.',
+    },
     eyebrow: 'Wholesale Scrunchie Sourcing',
     positioning: 'Production MOQ is 1,500 pcs for all listed scrunchies, including selected styles. Samples and in-stock items can be discussed separately. Confirm availability and delivery timing for your selection.',
     faqTitle: 'Questions About Custom Scrunchie Programs',
