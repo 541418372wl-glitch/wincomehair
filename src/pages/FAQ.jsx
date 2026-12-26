@@ -15,7 +15,7 @@ const faqData = [
   },
   {
     q: 'Can I use my own design / Pantone colors?',
-    a: 'Absolutely. We work with your design files (AI, PDF, PSD) and physical Pantone swatches. Our in-house design team can also create your design from scratch at no charge. We match Pantone colors with precision across all materials.'
+    a: 'We work with your design files (AI, PDF, PSD), reference photos and Pantone swatches, and advise on feasible constructions and artwork placement before sampling. Any custom tooling or specialized design development fees are confirmed in writing before work begins.'
   },
   {
     q: 'What customization options are available?',
@@ -23,23 +23,23 @@ const faqData = [
   },
   {
     q: 'What materials do you work with?',
-    a: 'Our material library includes: cellulose acetate (eco-friendly, plant-based), zinc alloy (metal clips and frames), mulberry silk, premium satin, organic cotton (GOTS available), velvet, grosgrain ribbon, ABS plastic, and faux pearls. We source globally and can accommodate custom material requests.'
+    a: 'Our material library includes: cellulose acetate (plant-based sheet material), zinc alloy (metal clips and frames), mulberry silk, premium satin, organic cotton (confirm fiber documentation by project), velvet, grosgrain ribbon, ABS plastic, and faux pearls. We source globally and can accommodate custom material requests.'
   },
   {
     q: 'What are your payment terms?',
-    a: 'Standard terms are 30% deposit to start production + 70% balance before shipment. We accept T/T (bank transfer), PayPal, and Trade Assurance via Alibaba. Long-term clients may qualify for net-30 credit terms after 3 successful orders.'
+    a: 'We accept T/T (bank transfer) and PayPal. Deposit and pre-shipment balance milestones are confirmed in writing on your quotation and proforma invoice.'
   },
   {
     q: 'Do you ship worldwide? What about customs?',
-    a: 'Yes — we ship to 50+ countries via sea freight (most cost-effective for large orders, 18–25 days) or air express (DHL/FedEx/UPS, 3–5 days) for smaller urgent shipments. We provide all necessary export documentation including commercial invoice, packing list, and certificates of origin. Amazon FBA direct shipment is supported.'
+    a: 'Yes — we coordinate international shipping via air express (DHL/FedEx/UPS), air freight or sea freight. Transit time, carton dimensions, trade terms (EXW, FOB or DDP) and customs and duty responsibilities are confirmed in your written quotation alongside standard export documents (commercial invoice and packing list). Amazon FBA carton/FNSKU labeling and delivery to designated warehouses or freight forwarders can be arranged by written quote.'
   },
   {
     q: 'Can you do eco-friendly or sustainable products?',
-    a: 'Yes. We offer FSC-certified packaging materials, plant-based cellulose acetate, GOTS-certified organic cotton, OEKO-TEX certified dyes, and recycled material options. Sustainable options are available on all product types with no change to MOQ or lead time.'
+    a: 'We offer plant-based cellulose acetate and recyclable or lower-waste packaging options upon request. Any specific material or packaging certification—and its effect on MOQ, unit cost or lead time—is confirmed in writing before sampling.'
   },
   {
     q: 'What is your quality control process?',
-    a: 'We follow a three-stage QC protocol: (1) incoming raw material inspection, (2) in-process quality checks at each production stage, and (3) final AQL 2.5 random sampling inspection before shipment. Inspection reports are available upon request. Our facility is BSCI and ISO 9001 certified.'
+    a: 'We coordinate incoming material checks, in-process production checks and pre-shipment inspection against your approved pre-production sample across our partner production lines in China. Inspection criteria and optional third-party testing (such as U.S. Prop 65, CPSIA or EU REACH) are confirmed per project before production.'
   },
   {
     q: 'Do you offer private label services?',

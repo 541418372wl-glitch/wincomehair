@@ -36,16 +36,18 @@ const quoteInputs = [
   ['Compliance', 'Required testing, certificates, labeling and destination-market requirements'],
 ];
 
+const paymentTerms = 'We accept T/T (bank transfer) and PayPal. Deposit and balance milestones, trade terms (EXW, FOB or DDP), customs clearance and duty responsibilities and freight schedules are confirmed in writing on each quotation.';
+
 const shippingOptions = [
-  { title: 'Express courier', time: 'Typically 3–5 days', fit: 'Samples and smaller urgent shipments via DHL, FedEx or UPS.' },
+  { title: 'Express courier', time: 'Quoted by destination', fit: 'Samples and smaller urgent shipments via DHL, FedEx or UPS.' },
   { title: 'Air freight', time: 'Quoted by shipment', fit: 'Time-sensitive bulk orders that are too large for normal courier service.' },
-  { title: 'Sea freight', time: 'Typically 18–25 days', fit: 'Larger orders where freight efficiency is more important than speed.' },
-  { title: 'Amazon FBA', time: 'Route-specific', fit: 'Direct delivery supported when carton, label and appointment requirements are confirmed.' },
+  { title: 'Sea freight', time: 'Quoted by port & volume', fit: 'Larger orders where freight efficiency is more important than speed.' },
+  { title: 'Amazon FBA', time: 'Route-specific', fit: 'FNSKU/carton labeling and delivery to designated warehouses or freight forwarders confirmed by written quote.' },
 ];
 
 const faqs = [
   { q: 'Can I order below the custom production MOQ?', a: 'Ask about samples or stock styles. The three featured stock claw clips start at 500 pieces per style per color. Custom claw clips, hair clips and barrettes have minimums per design per color. For headbands, scrunchies and bows, confirm the color split in your written quote.' },
-  { q: 'What are the standard payment terms?', a: 'Standard terms are 30% deposit to begin production and 70% balance before shipment. T/T, PayPal and Alibaba Trade Assurance are supported. Qualified long-term clients may discuss credit terms after three successful orders.' },
+  { q: 'What are the standard payment terms?', a: paymentTerms },
   { q: 'When does the production lead time begin?', a: 'Bulk production timing is confirmed separately for each order. The quoted bulk-production period begins after the final physical sample and production details are approved and the required deposit is received.' },
   { q: 'Can colors be mixed within one order?', a: 'Hair claws and hair clips or barrettes are quoted per design per color, so every custom color must meet its production MOQ. Other categories retain their product-specific color and quantity rules, stated in the quotation.' },
   { q: 'Which documents are supplied for shipping?', a: 'Commercial invoices, packing lists and the agreed export or compliance documents are provided. Requirements should be confirmed before sampling so they can be included in the production plan.' },
@@ -195,7 +197,7 @@ export default function Sourcing() {
         <p className="section-label">Payment & Logistics</p>
         <h2 className="text-display-md text-navy">Plan the Commercial Terms Before Production</h2>
         <p className="mt-5 max-w-3xl leading-relaxed text-tan">
-          Standard payment terms are 30% deposit and 70% balance before shipment. T/T, PayPal and Alibaba Trade Assurance are supported. Long-term clients may discuss net-30 terms after three successful orders.
+          {paymentTerms}
         </p>
         <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {shippingOptions.map((option) => (

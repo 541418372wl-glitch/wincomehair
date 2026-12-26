@@ -15,6 +15,7 @@ const quickFacts = [
   ['Sampling', 'About 15 days after the specification is confirmed; shipping is separate'],
   ['Bulk production', 'Confirmed separately based on specifications, quantity and packaging'],
   ['Customization', 'Materials, Pantone colors, dimensions, logos, labels and retail packaging'],
+  ['Operations base', 'Hangzhou, China (coordinating specialized partner production lines in China)'],
   ['Service area', 'Worldwide shipping from China'],
 ];
 
@@ -42,7 +43,7 @@ const buyerFit = [
 const verificationItems = [
   ['Factory capability', 'Request current workshop, equipment, sampling, production and QC photos or a live video walkthrough.'],
   ['Certifications', 'Ask for the current certificate, certificate holder, scope and expiry date relevant to the proposed order.'],
-  ['Materials and testing', 'Confirm the material specification and request the applicable REACH, RoHS, OEKO-TEX or other test documentation.'],
+  ['Materials and testing', 'Confirm the material specification and request the applicable REACH, RoHS, OEKO-TEX, U.S. Prop 65, CPSIA (for children’s items) or other test documentation.'],
   ['Quality plan', 'Approve a signed sample and written tolerances, then request the final inspection record before shipment.'],
   ['Commercial terms', 'Confirm MOQ, sample cost, tooling ownership, payment milestones, Incoterms and delivery target in the quotation.'],
 ];
@@ -76,7 +77,7 @@ const profileSchema = {
       url: `${SITE}/manufacturer-profile`,
       name: 'WINCOME Hair Accessories Manufacturer Profile',
       description: 'Buyer-focused manufacturer facts, product scope, order requirements, verification steps and direct contact details for WINCOME Hair Accessories.',
-      dateModified: '2026-09-09T19:22:12+08:00',
+      dateModified: '2026-12-26T13:24:00+08:00',
       inLanguage: 'en',
       isPartOf: { '@id': WEBSITE_ID },
       mainEntity: { '@id': ORGANIZATION_ID },

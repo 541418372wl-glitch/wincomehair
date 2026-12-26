@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { articles } from 'virtual:article-summaries';
 import { commercialLandingPages } from '../data/commercialLandingPages';
 import OptimizedProductImage from '../components/OptimizedProductImage';
+import { ProductionGallery } from '../components/PartnerProduction';
 import BuyerTypeLinks from '../components/BuyerTypeLinks';
 
 const productCategories = [
@@ -37,13 +38,7 @@ const processSteps = [
   { step: '01', title: 'Send Requirements', desc: 'Share your product idea, reference image, or design brief. No design files needed to start.', details: ['Approx. dimensions', 'Product type & quantity', 'Target material & color'] },
   { step: '02', title: 'Review the Design & Quote', desc: 'Confirm the construction, branding, packaging and quotation for the selected style.', details: ['Material & finish options', 'Order quantity by color', 'Sample terms'] },
   { step: '03', title: 'Approve Sample', desc: 'Review a physical pre-production sample before committing to bulk production.', details: ['Sampling takes about 15 days', 'Confirm revision and sample freight terms'] },
-  { step: '04', title: 'Production & Delivery', desc: 'We manufacture, you track. Every production milestone is documented with photo updates.', details: ['Bulk timing confirmed separately', 'Sea freight or air shipping', 'Amazon FBA direct supported'] },
-];
-
-const testimonials = [
-  { quote: 'WINCOME exceeded every expectation. The acetate clips arrived perfectly finished and on schedule. Our buyers specifically commented on the quality.', author: 'Sarah Mitchell', role: 'Founder, Bloom Accessories', country: 'US' },
-  { quote: 'After trying 3 other manufacturers, WINCOME is in a different league. Consistent quality, excellent communication, and they handled our custom colors perfectly.', author: 'James Chen', role: 'Procurement Manager, StyleHouse EU', country: 'UK' },
-  { quote: 'We order quarterly and WINCOME has never missed a deadline. Their design team is fast and professional. The price-quality ratio is unmatched.', author: 'Amina Rashid', role: 'Supply Chain Director, LuxeBeauty ME', country: 'UAE' },
+  { step: '04', title: 'Production & Delivery', desc: 'Request photo updates at agreed production milestones.', details: ['Bulk timing confirmed separately', 'Sea freight or air shipping', 'Amazon FBA carton & label prep by quote'] },
 ];
 
 export default function Home() {
@@ -215,15 +210,15 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center mb-16 md:mb-24">
             <div>
               <p className="text-xs font-medium tracking-[0.15em] uppercase text-champagne mb-4">Why WINCOME</p>
-              <h2 className="text-display-lg mb-6">Factory-Direct.<br /><span className="text-champagne italic font-light">Zero Middlemen.</span></h2>
+              <h2 className="text-display-lg mb-6">Direct Production Coordination.<br /><span className="text-champagne italic font-light">Built for Hair Brands.</span></h2>
               <p className="text-white/60 text-lg leading-relaxed mb-8">
-                When you work with WINCOME, you work directly with the people making your products — no agents, no markups, no surprises.
+                Work directly with our Hangzhou product development team and specialized partner lines in China. Confirm category MOQs, physical samples and pricing in writing.
               </p>
               <ul className="space-y-4 md:space-y-6">
                 {[
                   { title: 'Design Development', desc: 'Review material, construction and artwork requirements when you request a quote.' },
                   { title: 'Product Documentation', desc: 'Discuss documentation and inspection requirements for the selected product and destination.' },
-                  { title: 'Real-Time Updates', desc: 'Photo and video proof at every production milestone.' },
+                  { title: 'Production Updates', desc: 'Agree on milestones for photo and video updates.' },
                   { title: 'Clear MOQ, Direct Planning', desc: 'See the production minimum for each category before sampling and quotation.' },
                 ].map(item => (
                   <li key={item.title} className="flex gap-4">
@@ -237,14 +232,14 @@ export default function Home() {
               </ul>
             </div>
             <div className="bg-white/5 p-6 md:p-8">
-              <h3 className="text-lg font-display mb-6 md:mb-8 text-white">WINCOME vs. Generic Platforms</h3>
+              <h3 className="text-lg font-display mb-6 md:mb-8 text-white">What to Check in a Supplier Quote</h3>
               <div className="space-y-4">
                 {[
-                  { win: 'Wholesale Factory Pricing', lose: '30-50% platform markup' },
-                  { win: 'Bespoke Customization — any size, any material', lose: 'Limited template designs' },
-                  { win: '1-on-1 Design Expert Support', lose: 'Bot or generic customer service' },
-                  { win: 'Factory-direct logistics at trade rates', lose: 'Standard carrier rates, no negotiation' },
-                  { win: 'Physical sampling: about 15 days', lose: 'Confirm the sample schedule with each supplier' },
+                  { win: 'Written category MOQ and itemized unit prices', lose: 'Unclear minimums or bundled charges' },
+                  { win: 'Material and artwork review', lose: 'Unconfirmed finishes or logo placement' },
+                  { win: 'Physical sample tracking with our Hangzhou team', lose: 'No named project contact' },
+                  { win: 'EXW, FOB or DDP terms and carton specs by quote', lose: 'Unverified freight estimates' },
+                  { win: 'Physical sampling in about 15 days', lose: 'Sampling and bulk timelines combined' },
                 ].map((row, i) => (
                   <div key={i} className="flex items-start gap-4 py-3 border-b border-white/10">
                     <div className="flex-1">
@@ -290,31 +285,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="section-gap bg-sand/50">
-        <div className="container-site">
-          <p className="section-label">Client Reviews</p>
-          <h2 className="text-display-lg text-navy mb-4">What Our <span className="text-gold">Clients Say</span></h2>
-          <p className="text-tan text-lg max-w-xl mb-10 md:mb-12">Real feedback from brands who trust WINCOME for their hair accessories manufacturing.</p>
-
-          <div className="mobile-card-strip md:grid-cols-3 md:gap-8" role="region" aria-label="Client reviews" tabIndex="0">
-            {testimonials.map((t, i) => (
-              <div key={i} className="bg-white p-6 md:p-8 border border-bronze/10">
-                <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, j) => (
-                    <svg key={j} className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                  ))}
-                </div>
-                <p className="text-base md:text-sm text-bronze/80 leading-relaxed mb-6 italic">&ldquo;{t.quote}&rdquo;</p>
-                <div className="border-t border-bronze/10 pt-4">
-                  <p className="text-sm font-medium text-navy">{t.author}</p>
-                  <p className="text-xs text-tan">{t.role} <span className="ml-1">({t.country})</span></p>
-                </div>
-              </div>
-            ))}
+      <div className="container-site">
+        <ProductionGallery ids={[1, 5, 7, 9]}>
+          <div className="mt-6 flex flex-wrap justify-center gap-6 text-sm text-navy underline">
+            <Link to="/about">Meet our production partners</Link>
+            <Link to="/quality">See sample and shipment checks</Link>
           </div>
-        </div>
-      </section>
+        </ProductionGallery>
+      </div>
 
       {/* Final CTA */}
       <section className="section-gap bg-white">

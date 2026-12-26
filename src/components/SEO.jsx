@@ -46,6 +46,8 @@ export const ORGANIZATION_SCHEMA = {
   ],
   address: {
     '@type': 'PostalAddress',
+    addressLocality: 'Hangzhou',
+    addressRegion: 'Zhejiang',
     addressCountry: 'CN',
   },
   contactPoint: {
@@ -118,11 +120,11 @@ const pageMeta = {
   },
   '/quality': {
     title: 'Hair Accessories Quality Control | WINCOME',
-    description: 'Review WINCOME hair accessories quality control: material checks, in-process QC, AQL 2.5 inspection, testing and compliance documentation.',
+    description: 'Review WINCOME hair accessories quality control: incoming material checks, sample-matched production checks, pre-shipment inspection and market testing.',
   },
   '/cases': {
     title: 'Hair Accessories Case Studies | WINCOME',
-    description: 'Explore real custom hair accessory projects, from acetate claw clips and scrunchies to bridal headbands, with timelines, challenges and results.',
+    description: 'Explore example custom hair accessory programs — acetate claw clips, scrunchies, headbands and bows — covering specs, sampling, branding and packaging.',
   },
   '/blog': {
     title: 'Hair Accessories Blog — Sourcing Guides | WINCOME',
